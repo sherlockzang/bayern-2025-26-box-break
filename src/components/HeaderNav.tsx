@@ -92,13 +92,13 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             onClick={() => onTabChange('config')}
           >
             <SlidersHorizontal size={16} />
-            <span>卡池与存档</span>
+            <span>卡池存档</span>
           </button>
         </nav>
 
         <div className="header-actions">
           <div className="stat-chip" title="独立卡号收集进度">
-            <span>图鉴收集</span>
+            <span className="stat-chip-label">图鉴收集</span>
             <strong>
               {uniqueOwned} / {totalCatalog}
             </strong>

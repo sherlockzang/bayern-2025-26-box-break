@@ -152,6 +152,8 @@ textarea {
   background: rgba(220, 5, 45, 0.2);
   color: #ffffff;
   border: 1px solid rgba(220, 5, 45, 0.55);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-sub {
@@ -168,18 +170,26 @@ textarea {
   padding: 4px;
   border-radius: 12px;
   border: 1px solid var(--border-subtle);
+  max-width: 100%;
 }
 
 .nav-tab {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 7px;
   padding: 8px 14px;
   border-radius: 9px;
   font-size: 0.87rem;
   font-weight: 600;
   color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: all 0.18s ease;
+}
+
+.nav-tab svg {
+  flex-shrink: 0;
 }
 
 .nav-tab:hover {
@@ -199,12 +209,14 @@ textarea {
   padding: 1px 6px;
   border-radius: 999px;
   background: rgba(0, 0, 0, 0.28);
+  white-space: nowrap;
 }
 
 .header-actions {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .stat-chip {
@@ -216,6 +228,7 @@ textarea {
   border: 1px solid var(--border-subtle);
   border-radius: 10px;
   font-size: 0.82rem;
+  white-space: nowrap;
 }
 
 .stat-chip strong {
@@ -232,12 +245,99 @@ textarea {
   display: grid;
   place-items: center;
   color: var(--text-secondary);
+  flex-shrink: 0;
   transition: all 0.16s ease;
 }
 
 .icon-btn:hover {
   color: var(--text-primary);
   border-color: var(--border-strong);
+}
+
+/* Mobile Responsive Header & Layout */
+@media (max-width: 960px) {
+  .header-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .brand-block {
+    order: 1;
+    gap: 10px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .header-actions {
+    order: 2;
+    gap: 6px;
+  }
+
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    padding: 3px;
+  }
+
+  .nav-tab {
+    flex-direction: column;
+    gap: 3px;
+    padding: 7px 4px;
+    font-size: 0.74rem;
+    border-radius: 8px;
+  }
+
+  .nav-pill {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .club-crest-img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand-titles {
+    min-width: 0;
+  }
+
+  .brand-titles h1 {
+    font-size: 0.94rem;
+    gap: 6px;
+    white-space: nowrap;
+  }
+
+  .season-tag {
+    display: none;
+  }
+
+  .brand-sub {
+    display: block;
+    font-size: 0.62rem;
+    margin-top: 1px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .stat-chip {
+    padding: 5px 8px;
+    gap: 4px;
+    font-size: 0.74rem;
+  }
+
+  .stat-chip-label {
+    display: none;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+  }
 }
 
 .main-container {
@@ -1809,4 +1909,36 @@ textarea {
   font-weight: 600;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid var(--border-subtle);
+}
+
+/* Mobile Layout Spacing & Grid Overrides */
+@media (max-width: 640px) {
+  .main-container {
+    padding: 14px 12px 32px;
+  }
+
+  .box-panel,
+  .pack-tray-section,
+  .rip-stage,
+  .binder-progress-panel,
+  .panel-card {
+    padding: 14px;
+  }
+
+  .binder-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-left {
+    padding: 14px;
+  }
+
+  .modal-right {
+    padding: 16px;
+  }
 }
