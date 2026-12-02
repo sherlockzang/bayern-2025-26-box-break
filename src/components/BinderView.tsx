@@ -1,0 +1,453 @@
+import React, { useMemo, useState } from 'react';
+import { BookOpen, CheckCircle2, Search, Sparkles } from 'lucide-react';
+import {
+  formatSerial,
+  SERIES_LIST,
+  SERIES_MAP,
+  VARIANT_MAP,
+} from '../config/poolConfig';
+import { getBinderCardTotalCount } from '../engine/packEngine';
+import type {
+  BinderCardEntry,
+  CardDefinition,
+  SeriesId,
+  VariantId,
+} from '../types/game';
+import { TradingCard } from './TradingCard';
+import { assetUrl } from '../utils/assetUrl';
+
+interface BinderViewProps {
+  catalog: CardDefinition[];
+  binder: Record<number, BinderCardEntry>;
+  onInspectCard: (cardNo: number) => void;
+}
+
+type OwnershipFilter = 'all' | 'owned' | 'missing';
+type RarityFilter =
+  | 'all'
+  | 'has_parallel'
+  | 'has_auto'
+  | 'has_relic'
+  | 'has_numbered'
+  | 'has_1_of_1'
+  | 'eligible_1_of_1';
+type SortMode = 'cardNo' | 'count_desc' | 'rarity_desc';
+
+function getHighestOwnedVariant(entry?: BinderCardEntry): VariantId {
+  if (!entry) return 'base';
+  let best: VariantId = 'base';
+  let bestRank = entry.baseCount > 0 ? 1 : 0;
+
+  for (const [vId, cnt] of Object.entries(entry.parallelCounts)) {
+    if (cnt <= 0) continue;
+    const rank = VARIANT_MAP[vId as VariantId]?.rarityRank ?? 0;
+    if (rank > bestRank) {
+      bestRank = rank;
+      best = vId as VariantId;
+    }
+  }
+
+  for (const nc of entry.numberedCopies) {
+    const rank = VARIANT_MAP[nc.variantId]?.rarityRank ?? 0;
+    if (rank > bestRank) {
+      bestRank = rank;
+      best = nc.variantId;
+    }
+  }
+  return best;
+}
+
+function getBestSerialForDisplay(entry?: BinderCardEntry) {
+  if (!entry || entry.numberedCopies.length === 0) return undefined;
+  return [...entry.numberedCopies].sort(
+    (a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank
+  )[0];
+}
+
+export const BinderView: React.FC<BinderViewProps> = ({
+  catalog,
+  binder,
+  onInspectCard,
+}) => {
+  const [search, setSearch] = useState('');
+  const [seriesFilter, setSeriesFilter] = useState<SeriesId | 'all'>('all');
+  const [ownershipFilter, setOwnershipFilter] = useState<OwnershipFilter>('all');
+  const [rarityFilter, setRarityFilter] = useState<RarityFilter>('all');
+  const [sortMode, setSortMode] = useState<SortMode>('cardNo');
+
+  const uniqueOwnedCount = useMemo(
+    () => catalog.filter((c) => Boolean(binder[c.cardNo])).length,
+    [catalog, binder]
+  );
+
+  const seriesProgress = useMemo(() => {
+    return SERIES_LIST.map((s) => {
+      const cardsInSeries = catalog.filter((c) => c.series === s.id);
+      const ownedInSeries = cardsInSeries.filter((c) => Boolean(binder[c.cardNo]));
+      return {
+        ...s,
+        total: cardsInSeries.length,
+        owned: ownedInSeries.length,
+      };
+    });
+  }, [catalog, binder]);
+
+  const filteredCards = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    const list = catalog.filter((card) => {
+      const entry = binder[card.cardNo];
+      const isOwned = Boolean(entry);
+
+      if (seriesFilter !== 'all' && card.series !== seriesFilter) return false;
+      if (ownershipFilter === 'owned' && !isOwned) return false;
+      if (ownershipFilter === 'missing' && isOwned) return false;
+
+      if (rarityFilter === 'has_parallel') {
+        const hasP =
+          entry &&
+          Object.values(entry.parallelCounts).some((cnt) => cnt > 0);
+        if (!hasP) return false;
+      } else if (rarityFilter === 'has_auto') {
+        const hasA =
+          entry &&
+          ((entry.parallelCounts.auto ?? 0) > 0 ||
+            entry.numberedCopies.some((nc) => VARIANT_MAP[nc.variantId].isAuto));
+        if (!hasA) return false;
+      } else if (rarityFilter === 'has_relic') {
+        const hasR =
+          entry &&
+          ((entry.parallelCounts.relic ?? 0) > 0 ||
+            entry.numberedCopies.some((nc) => VARIANT_MAP[nc.variantId].isRelic));
+        if (!hasR) return false;
+      } else if (rarityFilter === 'has_numbered') {
+        if (!entry || entry.numberedCopies.length === 0) return false;
+      } else if (rarityFilter === 'has_1_of_1') {
+        if (!entry || !entry.numberedCopies.some((nc) => nc.printRun === 1)) {
+          return false;
+        }
+      } else if (rarityFilter === 'eligible_1_of_1') {
+        if (!card.numberedTiers.includes(1)) return false;
+      }
+
+      if (q) {
+        const haystack = [
+          card.code,
+          String(card.cardNo),
+          card.title,
+          card.subtitle,
+          card.subject,
+          card.description,
+          ...(card.players ?? []),
+          card.matchMeta?.opponent ?? '',
+          card.matchMeta?.event ?? '',
+          card.matchMeta?.date ?? '',
+          card.legendMeta?.era ?? '',
+          card.trophyMeta?.competition ?? '',
+        ]
+          .join(' ')
+          .toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+
+      return true;
+    });
+
+    if (sortMode === 'count_desc') {
+      list.sort(
+        (a, b) =>
+          getBinderCardTotalCount(binder[b.cardNo]) -
+          getBinderCardTotalCount(binder[a.cardNo])
+      );
+    } else if (sortMode === 'rarity_desc') {
+      list.sort((a, b) => {
+        const rA = binder[a.cardNo]
+          ? VARIANT_MAP[getHighestOwnedVariant(binder[a.cardNo])].rarityRank
+          : 0;
+        const rB = binder[b.cardNo]
+          ? VARIANT_MAP[getHighestOwnedVariant(binder[b.cardNo])].rarityRank
+          : 0;
+        if (rB !== rA) return rB - rA;
+        return a.cardNo - b.cardNo;
+      });
+    } else {
+      list.sort((a, b) => a.cardNo - b.cardNo);
+    }
+
+    return list;
+  }, [catalog, binder, search, seriesFilter, ownershipFilter, rarityFilter, sortMode]);
+
+  const progressPct = catalog.length
+    ? Math.round((uniqueOwnedCount / catalog.length) * 1000) / 10
+    : 0;
+
+  return (
+    <div>
+      <section className="binder-progress-panel">
+        <div
+          style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: '16px',
+            flexWrap: 'wrap',
+          }}
+        >
+          <div>
+            <h2 style={{ margin: '0 0 4px', fontSize: '1.35rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <BookOpen size={20} color="#DC052D" />
+              全卡册收藏进度（独立卡号）
+            </h2>
+            <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
+              已点亮 <strong style={{ color: 'var(--champ-gold)' }}>{uniqueOwnedCount}</strong> / {catalog.length} 个独立卡号（{progressPct}%），尚缺{' '}
+              <strong>{catalog.length - uniqueOwnedCount}</strong> 张卡完成全图鉴。
+            </p>
+          </div>
+
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              className={search === '凯恩' ? 'btn-gold' : 'btn-secondary'}
+              onClick={() => setSearch((prev) => (prev === '凯恩' ? '' : '凯恩'))}
+            >
+              凯恩专栏
+            </button>
+            <button
+              type="button"
+              className={ownershipFilter === 'missing' ? 'btn-primary' : 'btn-secondary'}
+              onClick={() =>
+                setOwnershipFilter((prev) => (prev === 'missing' ? 'all' : 'missing'))
+              }
+            >
+              {ownershipFilter === 'missing' ? '查看全部卡号' : `只看缺卡 (${catalog.length - uniqueOwnedCount})`}
+            </button>
+          </div>
+        </div>
+
+        <div className="box-progress-bar" style={{ marginTop: '14px' }}>
+          <div className="box-progress-fill" style={{ width: `${progressPct}%` }} />
+        </div>
+
+        <div className="series-progress-grid">
+          {seriesProgress.map((sp) => {
+            const pct = sp.total ? Math.round((sp.owned / sp.total) * 100) : 0;
+            const active = seriesFilter === sp.id;
+            return (
+              <button
+                key={sp.id}
+                type="button"
+                className={`series-stat-card ${active ? 'active' : ''}`}
+                onClick={() =>
+                  setSeriesFilter((prev) => (prev === sp.id ? 'all' : sp.id))
+                }
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    marginBottom: '6px',
+                  }}
+                >
+                  <span style={{ fontSize: '0.82rem', fontWeight: 700, color: sp.accentColor }}>
+                    {sp.name}
+                  </span>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
+                    {sp.owned}/{sp.total}
+                  </span>
+                </div>
+                <div
+                  style={{
+                    height: '5px',
+                    borderRadius: '999px',
+                    background: 'rgba(255,255,255,0.08)',
+                    overflow: 'hidden',
+                  }}
+                >
+                  <div
+                    style={{
+                      width: `${pct}%`,
+                      height: '100%',
+                      background: sp.accentColor,
+                    }}
+                  />
+                </div>
+                <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', marginTop: '6px' }}>
+                  缺 {sp.total - sp.owned} 张
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      <div className="filter-toolbar">
+        <div className="search-input-wrap">
+          <Search size={16} />
+          <input
+            type="search"
+            className="search-input"
+            placeholder="搜索球员、卡号(如 FCB-001)、比赛对手、年代或夺冠赛事…"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+        </div>
+
+        <select
+          className="filter-select"
+          value={seriesFilter}
+          onChange={(e) => setSeriesFilter(e.target.value as SeriesId | 'all')}
+          aria-label="按系列筛选"
+        >
+          <option value="all">全部系列 (280)</option>
+          {SERIES_LIST.map((s) => (
+            <option key={s.id} value={s.id}>
+              {s.name}
+            </option>
+          ))}
+        </select>
+
+        <select
+          className="filter-select"
+          value={ownershipFilter}
+          onChange={(e) => setOwnershipFilter(e.target.value as OwnershipFilter)}
+          aria-label="按拥有状态筛选"
+        >
+          <option value="all">全部状态</option>
+          <option value="owned">已拥有 ({uniqueOwnedCount})</option>
+          <option value="missing">未拥有 / 缺卡 ({catalog.length - uniqueOwnedCount})</option>
+        </select>
+
+        <select
+          className="filter-select"
+          value={rarityFilter}
+          onChange={(e) => setRarityFilter(e.target.value as RarityFilter)}
+          aria-label="按稀有度筛选"
+        >
+          <option value="all">全部版本/工艺</option>
+          <option value="has_auto">已拥签字卡 (Auto)</option>
+          <option value="has_relic">已拥物料卡 (Relic)</option>
+          <option value="has_parallel">已拥平行卡</option>
+          <option value="has_numbered">已拥带编卡</option>
+          <option value="has_1_of_1">已拥 1/1 Foilfractor</option>
+          <option value="eligible_1_of_1">卡池含 1/1 档位</option>
+        </select>
+
+        <select
+          className="filter-select"
+          value={sortMode}
+          onChange={(e) => setSortMode(e.target.value as SortMode)}
+          aria-label="排序方式"
+        >
+          <option value="cardNo">卡号正序 (001→280)</option>
+          <option value="count_desc">持有总数最多</option>
+          <option value="rarity_desc">最高稀有度优先</option>
+        </select>
+      </div>
+
+      <div style={{ marginBottom: '12px', fontSize: '0.82rem', color: 'var(--text-secondary)', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px' }}>
+        <span>
+          当前筛选显示 <strong>{filteredCards.length}</strong> 张独立卡号（点击任意卡面可预览平行/签字/物料工艺与高清大图）
+        </span>
+      </div>
+
+      {filteredCards.length === 0 ? (
+        <div className="panel-card" style={{ textAlign: 'center', padding: '48px 20px' }}>
+          <p style={{ margin: '0 0 12px', color: 'var(--text-secondary)' }}>
+            当前筛选条件下没有匹配的卡片。
+          </p>
+          <button
+            type="button"
+            className="btn-secondary"
+            onClick={() => {
+              setSearch('');
+              setSeriesFilter('all');
+              setOwnershipFilter('all');
+              setRarityFilter('all');
+            }}
+          >
+            重置所有筛选条件
+          </button>
+        </div>
+      ) : (
+        <div className="binder-grid">
+          {filteredCards.map((card) => {
+            const entry = binder[card.cardNo];
+            if (!entry) {
+              const s = SERIES_MAP[card.series];
+              return (
+                <button
+                  key={card.cardNo}
+                  type="button"
+                  className="binder-slot-unowned"
+                  onClick={() => onInspectCard(card.cardNo)}
+                >
+                  <img
+                    src={assetUrl(card.photoPath)}
+                    alt=""
+                    loading="lazy"
+                    className="binder-slot-ghost-img"
+                  />
+                  <div style={{ position: 'relative', zIndex: 1, display: 'flex', justifyContent: 'space-between', width: '100%' }}>
+                    <span className="badge-code">{card.code}</span>
+                    <span style={{ fontSize: '0.68rem', color: 'var(--text-muted)', fontWeight: 700 }}>
+                      未拥有
+                    </span>
+                  </div>
+                  <div style={{ position: 'relative', zIndex: 1 }}>
+                    <span
+                      className="series-pill"
+                      style={{
+                        color: s.accentColor,
+                        border: `1px solid ${s.accentColor}44`,
+                        display: 'inline-block',
+                        marginBottom: '6px',
+                      }}
+                    >
+                      {s.name}
+                    </span>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#cbd5e1' }}>
+                      {card.title}
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: '2px' }}>
+                      {card.subject} · {card.subtitle}
+                    </div>
+                    {card.numberedTiers.length > 0 && (
+                      <div style={{ fontSize: '0.68rem', color: 'var(--champ-gold)', marginTop: '6px', display: 'flex', alignItems: 'center', gap: 4 }}>
+                        <Sparkles size={11} />
+                        含带编：{card.numberedTiers.map((t) => (t === 1 ? '1/1' : `/${t}`)).join(' ')}
+                      </div>
+                    )}
+                  </div>
+                </button>
+              );
+            }
+
+            const highestVariant = getHighestOwnedVariant(entry);
+            const bestSerial = getBestSerialForDisplay(entry);
+            const totalCount = getBinderCardTotalCount(entry);
+
+            return (
+              <div key={card.cardNo} className="binder-owned-wrap">
+                <TradingCard
+                  card={card}
+                  variantId={highestVariant}
+                  serialNumber={bestSerial?.serialNumber}
+                  printRun={bestSerial?.printRun}
+                  revealed={true}
+                  onInspect={() => onInspectCard(card.cardNo)}
+                  compact
+                />
+                <span className="binder-count-chip" title="累计拥有张数">
+                  <CheckCircle2 size={10} color="#4ade80" style={{ verticalAlign: 'middle', marginRight: 3 }} />
+                  {bestSerial
+                    ? `${formatSerial(bestSerial.serialNumber, bestSerial.printRun)} · 共${totalCount}张`
+                    : `×${totalCount}`}
+                </span>
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+};

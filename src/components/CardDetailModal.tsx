@@ -1,0 +1,539 @@
+import React, { useEffect, useState } from 'react';
+import {
+  Award,
+  Calendar,
+  Camera,
+  ExternalLink,
+  Layers,
+  MapPin,
+  PenTool,
+  RotateCw,
+  Shirt,
+  Trophy,
+  Users,
+  X,
+} from 'lucide-react';
+import {
+  formatSerial,
+  getCardNumberedVariants,
+  SERIES_MAP,
+  VARIANT_MAP,
+} from '../config/poolConfig';
+import { getBinderCardTotalCount, getRemainingSerials } from '../engine/packEngine';
+import { ToppsCardFront } from './TradingCard';
+import { assetUrl } from '../utils/assetUrl';
+import type {
+  BinderCardEntry,
+  CardDefinition,
+  VariantId,
+} from '../types/game';
+
+interface CardDetailModalProps {
+  card: CardDefinition | null;
+  binderEntry?: BinderCardEntry;
+  issuedSerials: Record<string, number[]>;
+  onClose: () => void;
+}
+
+export const CardDetailModal: React.FC<CardDetailModalProps> = ({
+  card,
+  binderEntry,
+  issuedSerials,
+  onClose,
+}) => {
+  const [previewVariant, setPreviewVariant] = useState<VariantId>('base');
+  const [showCardBack, setShowCardBack] = useState(false);
+
+  useEffect(() => {
+    if (!card) return;
+    setShowCardBack(false);
+    if (binderEntry?.numberedCopies.length) {
+      const sorted = [...binderEntry.numberedCopies].sort(
+        (a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank
+      );
+      setPreviewVariant(sorted[0].variantId);
+    } else if (binderEntry) {
+      const ownedP = Object.entries(binderEntry.parallelCounts)
+        .filter(([, count]) => count > 0)
+        .sort(
+          (a, b) =>
+            VARIANT_MAP[b[0] as VariantId].rarityRank -
+            VARIANT_MAP[a[0] as VariantId].rarityRank
+        )
+        .map(([v]) => v as VariantId);
+      setPreviewVariant(ownedP[0] ?? 'base');
+    } else {
+      setPreviewVariant('base');
+    }
+  }, [card, binderEntry]);
+
+  useEffect(() => {
+    if (!card) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [card, onClose]);
+
+  if (!card) return null;
+
+  const series = SERIES_MAP[card.series];
+  const totalOwned = getBinderCardTotalCount(binderEntry);
+
+  const numberedVars = getCardNumberedVariants(card);
+  const allConfiguredVariants: VariantId[] = [
+    'base',
+    ...card.availableParallels.filter((v) => v !== 'base'),
+    ...(card.supportsRelic ? (['relic'] as VariantId[]) : []),
+    ...(card.supportsAuto ? (['auto'] as VariantId[]) : []),
+    ...numberedVars.map((v) => v.id),
+  ];
+
+  const pvCfg = VARIANT_MAP[previewVariant];
+  const showAuto = Boolean(pvCfg.isAuto && card.supportsAuto && card.signaturePath);
+  const showRelic = Boolean(pvCfg.isRelic && card.supportsRelic);
+
+  const specialParallelIds: VariantId[] = [
+    ...card.availableParallels.filter((v) => v !== 'base'),
+    ...(card.supportsRelic ? (['relic'] as VariantId[]) : []),
+    ...(card.supportsAuto ? (['auto'] as VariantId[]) : []),
+  ];
+
+  return (
+    <div
+      className="modal-backdrop"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+      role="dialog"
+      aria-modal="true"
+      aria-label={`${card.code} ${card.title} 详情`}
+    >
+      <div className="modal-panel">
+        <div className="modal-left">
+          {!showCardBack ? (
+            <div className="modal-card-preview-box">
+              <ToppsCardFront
+                card={card}
+                variantId={previewVariant}
+                interactive={true}
+                onClick={() => setShowCardBack(true)}
+                titleHint="点击翻转查看 Topps 实体卡背"
+              />
+            </div>
+          ) : (
+            <div
+              className="topps-editorial-back"
+              onClick={() => setShowCardBack(false)}
+              title="点击翻回卡面正面"
+            >
+              <div className="topps-editorial-back-inner">
+                <div className="ed-back-top">
+                  <span className="ed-back-no">{card.code}</span>
+                  <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '20px' }} />
+                  <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '24px', height: '24px', objectFit: 'contain' }} />
+                </div>
+                <div className="ed-back-hero">
+                  <div>
+                    <div className="ed-back-title">{card.title}</div>
+                    <div className="ed-back-sub">{card.subtitle}</div>
+                  </div>
+                </div>
+                <div className="ed-back-bio">{card.description}</div>
+                {(showAuto || showRelic) && (
+                  <div className="ed-back-cert">
+                    CONGRATULATIONS! You have pulled an authentic FC Bayern{' '}
+                    {showAuto && showRelic
+                      ? 'Autograph & Match-Worn Relic'
+                      : showAuto
+                      ? 'Topps Certified Autograph'
+                      : 'Match-Worn Memorabilia Relic'}{' '}
+                    card.
+                  </div>
+                )}
+                <div className="ed-back-meta">
+                  <div><span>SERIES</span><strong>{series.englishName}</strong></div>
+                  <div><span>CLUB</span><strong>FC Bayern München</strong></div>
+                  {card.matchMeta && (
+                    <div><span>SCORE</span><strong>{card.matchMeta.opponent} {card.matchMeta.score}</strong></div>
+                  )}
+                  {card.legendMeta && (
+                    <div><span>ERA</span><strong>{card.legendMeta.era}</strong></div>
+                  )}
+                  {card.trophyMeta && (
+                    <div><span>DATE</span><strong>{card.trophyMeta.liftDate}</strong></div>
+                  )}
+                </div>
+                <div className="ed-back-foot">
+                  <span>OFFICIAL FC BAYERN 2025–26</span>
+                  <span>TOPPS AUTHENTIC</span>
+                </div>
+              </div>
+            </div>
+          )}
+
+          <div style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+              {showCardBack ? 'Topps 实体卡背' : 'Topps NOW 卡面工艺预览'}
+            </span>
+            <button
+              type="button"
+              className="btn-secondary"
+              style={{ padding: '5px 10px', fontSize: '0.75rem' }}
+              onClick={() => setShowCardBack((v) => !v)}
+            >
+              <RotateCw size={13} />
+              <span>{showCardBack ? '查看正面' : '翻转看卡背'}</span>
+            </button>
+          </div>
+
+          <div style={{ width: '100%' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+              {allConfiguredVariants.map((vId) => {
+                const v = VARIANT_MAP[vId];
+                const isActive = previewVariant === vId;
+                return (
+                  <button
+                    key={vId}
+                    type="button"
+                    onClick={() => {
+                      setShowCardBack(false);
+                      setPreviewVariant(vId);
+                    }}
+                    style={{
+                      padding: '4px 8px',
+                      borderRadius: '6px',
+                      fontSize: '0.72rem',
+                      fontWeight: 700,
+                      border: `1px solid ${isActive ? v.badgeColor : 'var(--border-subtle)'}`,
+                      background: isActive ? `${v.badgeColor}22` : 'rgba(255,255,255,0.03)',
+                      color: isActive ? v.badgeColor : 'var(--text-secondary)',
+                    }}
+                  >
+                    {v.shortLabel}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        <div className="modal-right">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '12px' }}>
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', marginBottom: '6px' }}>
+                <span className="badge-code" style={{ position: 'static', fontSize: '0.78rem' }}>
+                  {card.code} / 280
+                </span>
+                <span
+                  className="series-pill"
+                  style={{
+                    color: series.accentColor,
+                    border: `1px solid ${series.accentColor}44`,
+                    fontSize: '0.76rem',
+                    padding: '2px 8px',
+                  }}
+                >
+                  {series.name} · {series.englishName}
+                </span>
+                {card.supportsAuto && (
+                  <span className="tag-chip" style={{ color: '#60A5FA', borderColor: '#60A5FA44' }}>
+                    <PenTool size={12} /> 含签字版
+                  </span>
+                )}
+                {card.supportsRelic && (
+                  <span className="tag-chip" style={{ color: '#FB923C', borderColor: '#FB923C44' }}>
+                    <Shirt size={12} /> 含物料版
+                  </span>
+                )}
+                <span className="tag-chip">
+                  {totalOwned > 0 ? `已收集 ${totalOwned} 张` : '尚未收集'}
+                </span>
+              </div>
+              <h2 style={{ margin: '0 0 4px', fontSize: '1.45rem' }}>{card.title}</h2>
+              <div style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+                {card.subject} · {card.subtitle}
+              </div>
+            </div>
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={onClose}
+              aria-label="关闭卡片详情"
+            >
+              <X size={18} />
+            </button>
+          </div>
+
+          <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.65, color: '#d8dde9' }}>
+            {card.description}
+          </p>
+
+          {card.matchMeta && (
+            <div className="detail-section">
+              <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Calendar size={14} color="#F59E0B" /> 比赛档案
+              </h4>
+              <div className="meta-grid">
+                <div className="meta-item">
+                  <label>日期</label>
+                  <span>{card.matchMeta.date}</span>
+                </div>
+                <div className="meta-item">
+                  <label>赛事</label>
+                  <span>{card.matchMeta.competition}</span>
+                </div>
+                <div className="meta-item">
+                  <label>对手与比分</label>
+                  <span>{card.matchMeta.opponent} ({card.matchMeta.score})</span>
+                </div>
+                <div className="meta-item">
+                  <label>赛况</label>
+                  <span>{card.matchMeta.event}</span>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {card.legendMeta && (
+            <div className="detail-section">
+              <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Award size={14} color="#A78BFA" /> 名宿档案
+              </h4>
+              <div className="meta-grid">
+                <div className="meta-item">
+                  <label>效力年代</label>
+                  <span>{card.legendMeta.era}</span>
+                </div>
+                <div className="meta-item">
+                  <label>位置</label>
+                  <span>{card.legendMeta.position}</span>
+                </div>
+                <div className="meta-item" style={{ gridColumn: '1 / -1' }}>
+                  <label>荣誉</label>
+                  <span>{card.legendMeta.honors}</span>
+                </div>
+                {card.legendMeta.matchDate && (
+                  <div className="meta-item" style={{ gridColumn: '1 / -1' }}>
+                    <label>代表战役</label>
+                    <span>
+                      {card.legendMeta.matchDate} · {card.legendMeta.opponent} ({card.legendMeta.score})
+                    </span>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {card.trophyMeta && (
+            <div className="detail-section">
+              <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Trophy size={14} color="#D8B05B" /> 冠军档案
+              </h4>
+              <div className="meta-grid">
+                <div className="meta-item">
+                  <label>赛事</label>
+                  <span>{card.trophyMeta.competition}</span>
+                </div>
+                <div className="meta-item">
+                  <label>赛季</label>
+                  <span>{card.trophyMeta.season}</span>
+                </div>
+                <div className="meta-item">
+                  <label>捧杯日期</label>
+                  <span>{card.trophyMeta.liftDate}</span>
+                </div>
+                <div className="meta-item">
+                  <label>球场 / 地点</label>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                    <MapPin size={13} /> {card.trophyMeta.venue}
+                  </span>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {card.players && card.players.length > 0 && (
+            <div className="detail-section">
+              <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Users size={14} color="#38BDF8" /> 出镜人物
+              </h4>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                {card.players.map((p) => (
+                  <span key={p} className="tag-chip">
+                    {p}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <div className="detail-section">
+            <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <Layers size={14} color="#DC052D" /> 已拥有版本与编号
+            </h4>
+
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '8px', marginBottom: '12px' }}>
+              <div
+                style={{
+                  padding: '9px 11px',
+                  borderRadius: '9px',
+                  background: 'rgba(255,255,255,0.03)',
+                  border: '1px solid var(--border-subtle)',
+                }}
+              >
+                <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>普通版 Base</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '1.05rem', marginTop: '2px' }}>
+                  × {binderEntry?.baseCount ?? 0}
+                </div>
+              </div>
+
+              {specialParallelIds.map((pId) => {
+                const cfg = VARIANT_MAP[pId];
+                const count = binderEntry?.parallelCounts[pId] ?? 0;
+                return (
+                  <div
+                    key={pId}
+                    style={{
+                      padding: '9px 11px',
+                      borderRadius: '9px',
+                      background: count > 0 ? `${cfg.badgeColor}14` : 'rgba(255,255,255,0.02)',
+                      border: `1px solid ${count > 0 ? cfg.badgeColor : 'var(--border-subtle)'}`,
+                    }}
+                  >
+                    <div style={{ fontSize: '0.74rem', color: cfg.badgeColor, fontWeight: 600 }}>
+                      {cfg.name}
+                    </div>
+                    <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '1.05rem', marginTop: '2px' }}>
+                      × {count}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            {numberedVars.length > 0 && (
+              <div>
+                <div style={{ fontSize: '0.76rem', color: 'var(--text-secondary)', marginBottom: '6px' }}>
+                  带编档位余量与收藏编号：
+                </div>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '10px' }}>
+                  {numberedVars.map((vCfg) => {
+                    const remaining = getRemainingSerials(
+                      issuedSerials,
+                      card.cardNo,
+                      vCfg.id,
+                      vCfg.printRun!
+                    ).length;
+                    return (
+                      <span
+                        key={vCfg.id}
+                        className="tag-chip"
+                        style={{ borderColor: `${vCfg.badgeColor}66`, color: vCfg.badgeColor }}
+                      >
+                        {vCfg.shortLabel} · 剩 {remaining}/{vCfg.printRun}
+                      </span>
+                    );
+                  })}
+                </div>
+
+                {binderEntry && binderEntry.numberedCopies.length > 0 ? (
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
+                    {binderEntry.numberedCopies.map((nc) => {
+                      const cfg = VARIANT_MAP[nc.variantId];
+                      return (
+                        <div
+                          key={nc.instanceId}
+                          style={{
+                            padding: '6px 10px',
+                            borderRadius: '8px',
+                            background: `${cfg.badgeColor}1c`,
+                            border: `1px solid ${cfg.badgeColor}`,
+                            fontSize: '0.78rem',
+                          }}
+                        >
+                          <strong style={{ fontFamily: 'var(--font-mono)', color: cfg.badgeColor }}>
+                            {cfg.name} · {formatSerial(nc.serialNumber, nc.printRun)}
+                          </strong>
+                          <span style={{ color: 'var(--text-secondary)', marginLeft: '6px' }}>
+                            第 {nc.boxNumber} 盒 · 第 {nc.packNumber} 包
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                ) : (
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                    暂未抽中带编版本
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+
+          {binderEntry && binderEntry.pullLogs.length > 0 && (
+            <div className="detail-section">
+              <h4>拆包记录（最近 {Math.min(binderEntry.pullLogs.length, 8)} 次）</h4>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxHeight: '140px', overflowY: 'auto' }}>
+                {binderEntry.pullLogs.slice(0, 8).map((log) => {
+                  const v = VARIANT_MAP[log.variantId];
+                  return (
+                    <div
+                      key={log.instanceId}
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        fontSize: '0.78rem',
+                        color: 'var(--text-secondary)',
+                      }}
+                    >
+                      <span>
+                        第 {log.boxNumber} 盒 · 第 {log.packNumber} 包 ·{' '}
+                        <strong style={{ color: v.badgeColor }}>
+                          {log.serialNumber && log.printRun
+                            ? `${v.name} (${formatSerial(log.serialNumber, log.printRun)})`
+                            : v.name}
+                        </strong>
+                      </span>
+                      <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem' }}>
+                        {new Date(log.pulledAt).toLocaleString('zh-CN')}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          <div className="detail-section">
+            <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <Camera size={14} color="#34D399" /> 照片出处
+            </h4>
+            <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
+              <div>来源：{card.photoSource.provider} · 摄影：{card.photoSource.credit}</div>
+              <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginTop: '6px' }}>
+                <a
+                  href={card.photoSource.originPage}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ color: '#38bdf8', display: 'inline-flex', alignItems: 'center', gap: 4, textDecoration: 'none' }}
+                >
+                  原页面 <ExternalLink size={12} />
+                </a>
+                <a
+                  href={card.photoSource.sourceUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{ color: 'var(--champ-gold)', display: 'inline-flex', alignItems: 'center', gap: 4, textDecoration: 'none' }}
+                >
+                  原图链接 <ExternalLink size={12} />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};

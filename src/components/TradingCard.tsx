@@ -1,0 +1,222 @@
+import React from 'react';
+import {
+  formatSerial,
+  SERIES_MAP,
+  VARIANT_MAP,
+} from '../config/poolConfig';
+import type { CardDefinition, NumberedTier, VariantId } from '../types/game';
+import { assetUrl } from '../utils/assetUrl';
+
+interface ToppsCardFrontProps {
+  card: CardDefinition;
+  variantId: VariantId;
+  serialNumber?: number;
+  printRun?: NumberedTier;
+  isNewCardNo?: boolean;
+  compact?: boolean;
+  interactive?: boolean;
+  onClick?: () => void;
+  titleHint?: string;
+}
+
+export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
+  card,
+  variantId,
+  serialNumber,
+  printRun,
+  isNewCardNo,
+  compact = false,
+  interactive = true,
+  onClick,
+  titleHint,
+}) => {
+  const variant = VARIANT_MAP[variantId];
+
+  const serialLabel =
+    printRun && serialNumber !== undefined
+      ? formatSerial(serialNumber, printRun)
+      : variant.isSpecial
+      ? variant.shortLabel
+      : null;
+
+  const showAuto = Boolean(variant.isAuto && card.supportsAuto && card.signaturePath);
+  const showRelic = Boolean(variant.isRelic && card.supportsRelic);
+  const useGoldInk = variantId === 'num_1' || variantId === 'auto_relic_5';
+  const isTrophyOrOne = card.series === 'trophies' || variantId === 'num_1';
+
+  return (
+    <div
+      className={`card-face card-front variant-${variantId} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''}`}
+      onClick={() => onClick && onClick()}
+      role={onClick ? 'button' : undefined}
+      tabIndex={onClick && interactive ? 0 : -1}
+      onKeyDown={(e) => {
+        if (onClick && interactive && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          onClick();
+        }
+      }}
+      title={titleHint}
+      aria-label={`${card.code} ${card.title} (${variant.name})`}
+    >
+      <div className="card-inner-frame">
+        <img
+          src={assetUrl(card.photoPath)}
+          alt={`${card.title} - ${card.subject}`}
+          loading="lazy"
+          className="card-fullbleed-photo"
+        />
+        {variantId !== 'base' && (
+          <div className={`foil-overlay foil-${variantId}`} />
+        )}
+
+        {/* Top Photo Header: Topps NOW Lockup (Left) + Foil Stamp Serial (Right) */}
+        <div className="topps-front-header">
+          <img
+            src={assetUrl('/assets/topps-now-logo.svg')}
+            alt="topps NOW"
+            className="topps-front-logo"
+          />
+
+          <div className="topps-front-right">
+            {serialLabel && (
+              <span
+                className="topps-foil-stamp"
+                style={{ color: variant.badgeColor }}
+              >
+                {serialLabel}
+              </span>
+            )}
+            {isNewCardNo && <span className="badge-new">NEW</span>}
+          </div>
+        </div>
+
+        {/* Bottom Hits + Layered White/Red Topps NOW Nameplate */}
+        <div className="topps-front-bottom-stack">
+          {(showAuto || showRelic) && (
+            <div className="topps-hits-row">
+              {showAuto && card.signaturePath && (
+                <div className={`topps-auto-strip ${useGoldInk ? 'ink-gold' : ''}`}>
+                  <img
+                    src={assetUrl(card.signaturePath)}
+                    alt={`${card.subject} autograph`}
+                    className="sig-img"
+                  />
+                </div>
+              )}
+
+              {showRelic && (
+                <div className="topps-relic-window">
+                  <div className={`relic-swatch relic-${card.relicStyle ?? 'home_red'}`} />
+                </div>
+              )}
+            </div>
+          )}
+
+          <div className={`topps-now-bar ${isTrophyOrOne ? 'is-gold-bar' : ''}`}>
+            <div className="topps-bar-crest-wrap">
+              <img
+                src={assetUrl('/assets/fcb-crest.png')}
+                alt="FC Bayern München"
+                className="topps-bar-crest"
+              />
+            </div>
+
+            <div className="topps-bar-ribbons">
+              <div className="topps-bar-upper">
+                <h4 className="topps-headline">{card.title}</h4>
+              </div>
+              <div className="topps-bar-lower">
+                <p className="topps-subline">{card.subtitle}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+interface TradingCardProps {
+  card: CardDefinition;
+  variantId: VariantId;
+  serialNumber?: number;
+  printRun?: NumberedTier;
+  revealed: boolean;
+  isNewCardNo?: boolean;
+  onFlip?: () => void;
+  onInspect?: () => void;
+  compact?: boolean;
+  spotlight?: boolean;
+}
+
+export const TradingCard: React.FC<TradingCardProps> = ({
+  card,
+  variantId,
+  serialNumber,
+  printRun,
+  revealed,
+  isNewCardNo,
+  onFlip,
+  onInspect,
+  compact = false,
+  spotlight = false,
+}) => {
+  const series = SERIES_MAP[card.series];
+
+  return (
+    <div
+      className={`card-flip-scene ${spotlight ? 'is-spotlight' : ''}`}
+      data-series={series.id}
+    >
+      <div className={`card-flip-inner ${revealed ? 'is-flipped' : ''}`}>
+        {/* Authentic Topps Print-Stock Card Back (Unflipped Pack State) */}
+        <button
+          type="button"
+          className="card-face card-back"
+          onClick={() => onFlip && onFlip()}
+          aria-label={`翻开 ${card.code}`}
+        >
+          <div className="topps-back-inner">
+            <div className="topps-back-header">
+              <img
+                src={assetUrl('/assets/topps-now-logo.svg')}
+                alt="topps NOW"
+                className="topps-back-logo"
+              />
+              <span className="topps-back-season">2025–26</span>
+            </div>
+
+            <div className="topps-back-center">
+              <div className="topps-back-ring">
+                <img
+                  src={assetUrl('/assets/fcb-crest.png')}
+                  alt="FC Bayern München"
+                  className="topps-back-crest"
+                />
+              </div>
+              <div className="topps-back-club">FC BAYERN MÜNCHEN</div>
+              <div className="topps-back-set">TEAM SET · MIA SAN MIA</div>
+            </div>
+
+            <div className="topps-back-footer">
+              <span>OFFICIAL TRADING CARD</span>
+              <span>TOPPS AUTHENTIC</span>
+            </div>
+          </div>
+        </button>
+
+        <ToppsCardFront
+          card={card}
+          variantId={variantId}
+          serialNumber={serialNumber}
+          printRun={printRun}
+          isNewCardNo={isNewCardNo}
+          compact={compact}
+          interactive={revealed}
+          onClick={onInspect}
+        />
+      </div>
+    </div>
+  );
+};
