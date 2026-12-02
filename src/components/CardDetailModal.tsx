@@ -129,45 +129,138 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
               title="点击翻回卡面正面"
             >
               <div className="topps-editorial-back-inner">
-                <div className="ed-back-top">
-                  <span className="ed-back-no">{card.code}</span>
-                  <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '20px' }} />
-                  <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '24px', height: '24px', objectFit: 'contain' }} />
-                </div>
-                <div className="ed-back-hero">
-                  <div>
+                {/* Authentic Topps Solid Navy + Bayern Red Header Band */}
+                <div className="ed-back-band">
+                  <div className="ed-back-band-left">
+                    <span className="ed-back-no">{card.code}</span>
                     <div className="ed-back-title">{card.title}</div>
                     <div className="ed-back-sub">{card.subtitle}</div>
                   </div>
+                  <img
+                    src={assetUrl('/assets/fcb-crest.png')}
+                    alt="FC Bayern München"
+                    className="ed-back-crest"
+                  />
                 </div>
-                <div className="ed-back-bio">{card.description}</div>
-                {(showAuto || showRelic) && (
-                  <div className="ed-back-cert">
-                    CONGRATULATIONS! You have pulled an authentic FC Bayern{' '}
-                    {showAuto && showRelic
-                      ? 'Autograph & Match-Worn Relic'
-                      : showAuto
-                      ? 'Topps Certified Autograph'
-                      : 'Match-Worn Memorabilia Relic'}{' '}
-                    card.
+
+                {/* Classic Topps 3-Column Printed Spec Strip */}
+                <div className="ed-back-stats">
+                  {card.matchMeta ? (
+                    <>
+                      <div className="ed-stat-cell">
+                        <span>DATE</span>
+                        <strong>{card.matchMeta.date}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>OPPONENT</span>
+                        <strong>{card.matchMeta.opponent}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>RESULT</span>
+                        <strong>{card.matchMeta.score}</strong>
+                      </div>
+                    </>
+                  ) : card.legendMeta ? (
+                    <>
+                      <div className="ed-stat-cell">
+                        <span>ERA</span>
+                        <strong>{card.legendMeta.era.split(',')[0]}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>POSITION</span>
+                        <strong>{card.legendMeta.position}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>CLUB</span>
+                        <strong>FC BAYERN</strong>
+                      </div>
+                    </>
+                  ) : card.trophyMeta ? (
+                    <>
+                      <div className="ed-stat-cell">
+                        <span>SEASON</span>
+                        <strong>{card.trophyMeta.season}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>DATE</span>
+                        <strong>{card.trophyMeta.liftDate.split(' ')[0]}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>VENUE</span>
+                        <strong>{card.trophyMeta.venue.split(' ')[0]}</strong>
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <div className="ed-stat-cell">
+                        <span>{card.jerseyNo ? 'NUMBER' : 'SERIES'}</span>
+                        <strong>{card.jerseyNo ? `#${card.jerseyNo}` : series.name}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>{card.position ? 'POSITION' : 'SUBJECT'}</span>
+                        <strong>{card.position || card.subject}</strong>
+                      </div>
+                      <div className="ed-stat-cell">
+                        <span>SEASON</span>
+                        <strong>2025–26</strong>
+                      </div>
+                    </>
+                  )}
+                </div>
+
+                {/* Clean Editorial Write-Up with Subtle Crest Watermark */}
+                <div className="ed-back-body">
+                  <img
+                    src={assetUrl('/assets/fcb-crest.png')}
+                    alt=""
+                    aria-hidden="true"
+                    className="ed-back-watermark"
+                  />
+                  <div className="ed-back-kicker">
+                    {card.matchMeta
+                      ? 'TOPPS NOW® MATCH ARCHIVE'
+                      : card.legendMeta
+                      ? 'CLUB LEGEND PROFILE'
+                      : card.trophyMeta
+                      ? 'CHAMPIONSHIP RECORD'
+                      : '2025–26 TEAM SET PROFILE'}
                   </div>
-                )}
-                <div className="ed-back-meta">
-                  <div><span>SERIES</span><strong>{series.englishName}</strong></div>
-                  <div><span>CLUB</span><strong>FC Bayern München</strong></div>
-                  {card.matchMeta && (
-                    <div><span>SCORE</span><strong>{card.matchMeta.opponent} {card.matchMeta.score}</strong></div>
-                  )}
+                  <p className="ed-back-bio">{card.description}</p>
+
                   {card.legendMeta && (
-                    <div><span>ERA</span><strong>{card.legendMeta.era}</strong></div>
+                    <div className="ed-back-honors">{card.legendMeta.honors}</div>
                   )}
-                  {card.trophyMeta && (
-                    <div><span>DATE</span><strong>{card.trophyMeta.liftDate}</strong></div>
+
+                  {(showAuto || showRelic) && (
+                    <div className="ed-back-cert">
+                      <strong>
+                        {showAuto && showRelic
+                          ? 'TOPPS CERTIFIED AUTOGRAPH & RELIC'
+                          : showAuto
+                          ? 'TOPPS CERTIFIED AUTOGRAPH ISSUE'
+                          : 'MATCH-WORN MEMORABILIA RELIC'}
+                      </strong>
+                      <span>
+                        Congratulations! This card features an authentic FC Bayern{' '}
+                        {showAuto && showRelic
+                          ? 'autograph and match-worn memorabilia piece'
+                          : showAuto
+                          ? 'player autograph'
+                          : 'match-worn jersey swatch'}
+                        .
+                      </span>
+                    </div>
                   )}
                 </div>
+
+                {/* Crisp Topps Print Footer */}
                 <div className="ed-back-foot">
-                  <span>OFFICIAL FC BAYERN 2025–26</span>
-                  <span>TOPPS AUTHENTIC</span>
+                  <img
+                    src={assetUrl('/assets/topps-now-logo.svg')}
+                    alt="topps NOW"
+                    className="ed-back-foot-logo"
+                  />
+                  <span>© FC BAYERN MÜNCHEN · 2025–26</span>
                 </div>
               </div>
             </div>
