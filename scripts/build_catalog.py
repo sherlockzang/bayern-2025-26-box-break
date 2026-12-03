@@ -235,6 +235,8 @@ GLOBAL_REJECT_FRAGMENTS = (
     "gettyimages-621211476-lahmmuelleralaba.jpg",
     "1520095-scaled-e1631817744706.jpg",
     "1-fc-koln-v-fc-bayern-munchen-bundesliga-12-scaled.jpg",
+    "fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-2-1-scaled.jpg",
+    "fc-bayern-munchen-v-rb-leipzig-bundesliga-18-scaled.jpg",
     # Previous visual-audit exclusions
     "paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-scaled.jpg",
     "fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-1-5-scaled-e1778052320148.jpg",
@@ -676,6 +678,44 @@ def main():
         "Vincent Kompany": "拜仁慕尼黑主教练，以极具侵略性的高位压迫与流畅进攻足球率队豪取 2025–26 赛季国内双冠王。",
     }
 
+    SQUAD_EXCLUDE_FRAGMENTS = (
+        "fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-2-1-scaled.jpg",
+        "rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled.jpg",
+        "fc-bayern-munchen-v-rb-leipzig-bundesliga-18-scaled.jpg",
+        "fbl-ger-cup-leipzig-bayern-munich.jpg",
+        "rb-leipzig-v-fc-bayern-munchen-bundesliga-2.jpg",
+    )
+
+    def is_primary_squad_subject(it: dict, eng_name: str, keys: list[str]) -> bool:
+        hay_all = item_text(it)
+        if any(frag in hay_all for frag in SQUAD_EXCLUDE_FRAGMENTS):
+            return False
+        raw_cap = html.unescape(it.get("caption") or it.get("description") or "")
+        low_cap = norm_ascii(raw_cap)
+        # Never pick solo cards where player is absent, hidden, conceding, or technical placeholder
+        if any(bad in low_cap for bad in (
+            "not pictured", "obscured", "fails to make a save", "according to dfb rules",
+            "final appearance for hamburg", "representing hamburg", "while sitting",
+        )):
+            return False
+
+        # Bare credit captions (IMAGO/Getty without sentence): rely cleanly on alt + mediaTitle + slug
+        stripped_cap = low_cap.strip()
+        if not stripped_cap or stripped_cap.startswith(("photo:", "foto:", "imago", "getty")):
+            meta_txt = norm_ascii(" ".join([it.get("alt") or "", it.get("mediaTitle") or "", it.get("slug") or ""]))
+            return any(k in meta_txt for k in keys)
+
+        # Full Getty/editorial sentence: verify player is the leading grammatical subject before verbs/prepositions
+        m = re.search(r"[A-Z]{3,}[A-Z0-9,\-\s\u2013\u2014]+:\s*(.+)", raw_cap)
+        body = norm_ascii(m.group(1) if m else raw_cap)
+        gram_subj = re.split(
+            r"\b(celebrates|celebrate|scores|scoring|runs|controls|shoots|gestures|reacts|looks|applauds|waves|hugs|speaks|talks|poses|lifts|battles|challenges|tackles|is challenged|is fouled|vies|competes|duels|in action|during|walks|claps|kicks|passes|heads|blocks|saves|dives)\b",
+            body,
+        )[0]
+        # Only match the FIRST person named before "and" / "," so "Kimmich (L) and Luis Diaz" doesn't assign to Luis Diaz
+        gram_first = re.split(r"\band\b|,", gram_subj)[0]
+        return any(k in gram_first for k in keys)
+
     def squad_candidates(eng_name: str, require_recent: bool = True) -> list[dict]:
         keys = SQUAD_KEYS.get(eng_name, [norm_ascii(eng_name)])
         hits = []
@@ -691,27 +731,20 @@ def main():
             ]))
             if "bayern" not in cap_text and "munchen" not in cap_text and "muenchen" not in cap_text:
                 continue
-            # Prefer solo/action over teammate group frames so DUOS_TEAM stays deep
             if any(t in cap_text for t in ("team photograph", "team photo")):
                 continue
-            matched = False
-            for k in keys:
-                if k in cap_text:
-                    if eng_name == "Jonathan Tah" and "of bayer" in cap_text:
-                        continue
-                    if eng_name == "Luis Díaz" and "of liverpool" in cap_text:
-                        continue
-                    if eng_name == "Tom Bischof" and "of tsg" in cap_text:
-                        continue
-                    matched = True
-                    break
-            if not matched:
+            if not is_primary_squad_subject(it, eng_name, keys):
                 continue
-            if any(bad in cap_text for bad in ("final appearance for hamburg", "representing hamburg", "while sitting")):
+            if eng_name == "Jonathan Tah" and "of bayer" in cap_text:
+                continue
+            if eng_name == "Luis Díaz" and "of liverpool" in cap_text:
+                continue
+            if eng_name == "Tom Bischof" and "of tsg" in cap_text:
                 continue
             hits.append(it)
         hits.sort(key=lambda x: (
-            0 if any(d in item_text(x) for d in ("celebrates with", "with teammate", "players celebrate")) else 1,
+            # Strongly prioritize true solo hero portraits/celebrations over multi-player teammate huddles
+            1 if not any(d in item_text(x) for d in ("with his team mate", "with team mate", "with teammate", "teammates", "team mates", "players celebrate")) else 0,
             score_matchday_drama(x),
             x.get("date", ""),
         ), reverse=True)

@@ -412,10 +412,10 @@
     "photoPath": "/cards/FCB-011.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Alex Grimm/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-16-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/3-things-bundesliga-md13/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-25/",
-      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-bundesliga-16-scaled.jpg"
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-1-2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-matchday-5-review-10-goal-game-historic-records-crucial-wins-protests-and-more/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-1-2-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -439,7 +439,7 @@
       "Harry Kane",
       "哈里·凯恩"
     ],
-    "photoPosition": "56% 20%"
+    "photoPosition": "52% 20%"
   },
   {
     "cardNo": 12,
@@ -450,46 +450,6 @@
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
     "photoPath": "/cards/FCB-012.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-1-2-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-matchday-5-review-10-goal-game-historic-records-crucial-wins-protests-and-more/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-1-2-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "52% 20%"
-  },
-  {
-    "cardNo": 13,
-    "code": "FCB-013",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-013.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -511,7 +471,7 @@
     "baseWeight": 1.35,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "gold_patch",
+    "relicStyle": "away_white",
     "signaturePath": "/signatures/harry-kane.svg",
     "jerseyNo": 9,
     "position": "前锋 ST",
@@ -522,14 +482,14 @@
     "photoPosition": "70% 20%"
   },
   {
-    "cardNo": 14,
-    "code": "FCB-014",
+    "cardNo": 13,
+    "code": "FCB-013",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-014.jpg",
+    "photoPath": "/cards/FCB-013.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -551,7 +511,7 @@
     "baseWeight": 1.35,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "away_white",
+    "relicStyle": "gold_patch",
     "signaturePath": "/signatures/harry-kane.svg",
     "jerseyNo": 9,
     "position": "前锋 ST",
@@ -562,14 +522,14 @@
     "photoPosition": "22% 20%"
   },
   {
-    "cardNo": 15,
-    "code": "FCB-015",
+    "cardNo": 14,
+    "code": "FCB-014",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-015.jpg",
+    "photoPath": "/cards/FCB-014.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -591,7 +551,7 @@
     "baseWeight": 1.35,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "home_red",
+    "relicStyle": "away_white",
     "signaturePath": "/signatures/harry-kane.svg",
     "jerseyNo": 9,
     "position": "前锋 ST",
@@ -602,14 +562,14 @@
     "photoPosition": "74% 20%"
   },
   {
-    "cardNo": 16,
-    "code": "FCB-016",
+    "cardNo": 15,
+    "code": "FCB-015",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-016.jpg",
+    "photoPath": "/cards/FCB-015.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alex Grimm/Getty Images",
@@ -631,7 +591,7 @@
     "baseWeight": 1.35,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "gold_patch",
+    "relicStyle": "home_red",
     "signaturePath": "/signatures/harry-kane.svg",
     "jerseyNo": 9,
     "position": "前锋 ST",
@@ -640,6 +600,46 @@
       "哈里·凯恩"
     ],
     "photoPosition": "37% 20%"
+  },
+  {
+    "cardNo": 16,
+    "code": "FCB-016",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-016.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-2-7-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-preview-augsburg-vs-bayern-munich-both-clubs-look-to-maintain-100-percent-record/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-bundesliga-2-7-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "70% 20%"
   },
   {
     "cardNo": 17,
@@ -653,9 +653,9 @@
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-2-7-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-preview-augsburg-vs-bayern-munich-both-clubs-look-to-maintain-100-percent-record/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-bundesliga-2-7-scaled.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-10-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/harry-kane-bundesliga-record/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-10-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -679,7 +679,7 @@
       "Harry Kane",
       "哈里·凯恩"
     ],
-    "photoPosition": "70% 20%"
+    "photoPosition": "44% 20%"
   },
   {
     "cardNo": 18,
@@ -690,86 +690,6 @@
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
     "photoPath": "/cards/FCB-018.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Adam Pretty/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/fc-bayern-munchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-1-1-scaled.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-podcast-msr-436-bestia-negra/fc-bayern-muenchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-3/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-1-1-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "37% 20%"
-  },
-  {
-    "cardNo": 19,
-    "code": "FCB-019",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-019.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-10-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/harry-kane-bundesliga-record/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-10-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "44% 20%"
-  },
-  {
-    "cardNo": 20,
-    "code": "FCB-020",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-020.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -802,60 +722,20 @@
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 21,
-    "code": "FCB-021",
+    "cardNo": 19,
+    "code": "FCB-019",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-021.jpg",
+    "photoPath": "/cards/FCB-019.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
       "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-8-scaled.jpg",
       "originPage": "https://www.getfootballnewsgermany.com/2026/harry-kane-lewandowski/",
       "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-8-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "31% 20%"
-  },
-  {
-    "cardNo": 22,
-    "code": "FCB-022",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-022.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alex Grimm/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-2-3-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/preview-bayern-munich-vs-sporting-cp-team-news-boost-for-bayern-as-sporting-face-multiple-injuries/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-29/",
-      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-bundesliga-2-3-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -879,63 +759,23 @@
       "Harry Kane",
       "哈里·凯恩"
     ],
-    "photoPosition": "50% 20%"
+    "photoPosition": "31% 20%"
   },
   {
-    "cardNo": 23,
-    "code": "FCB-023",
+    "cardNo": 20,
+    "code": "FCB-020",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-023.jpg",
+    "photoPath": "/cards/FCB-020.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
       "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-11-scaled.jpg",
       "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-matchday-7-review-harry-kanes-der-klassiker-leverkusen-and-stuttgart-are-back-leipzig-look-strong-and-more/",
       "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-11-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "65% 20%"
-  },
-  {
-    "cardNo": 24,
-    "code": "FCB-024",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-024.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/3-things-bayern-dortmund/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -959,17 +799,57 @@
       "Harry Kane",
       "哈里·凯恩"
     ],
-    "photoPosition": "38% 20%"
+    "photoPosition": "65% 20%"
   },
   {
-    "cardNo": 25,
-    "code": "FCB-025",
+    "cardNo": 21,
+    "code": "FCB-021",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-025.jpg",
+    "photoPath": "/cards/FCB-021.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/3-things-bayern-dortmund/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "38% 20%"
+  },
+  {
+    "cardNo": 22,
+    "code": "FCB-022",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-022.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Adam Pretty/Getty Images",
@@ -1002,6 +882,126 @@
     "photoPosition": "53% 20%"
   },
   {
+    "cardNo": 23,
+    "code": "FCB-023",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-023.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-4-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/psg-bayern-munich-predicted-line-ups-champions-league/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-4-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "43% 20%"
+  },
+  {
+    "cardNo": 24,
+    "code": "FCB-024",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-024.jpg",
+    "photoSource": {
+      "provider": "FCBinside DE / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.de/wp-content/uploads/2025/05/imago1061883236-1.jpg",
+      "originPage": "https://fcbinside.de/2025/05/10/eine-bayern-legende-sagt-servus-der-mueller-abschied-im-liveticker/fc-bayern-muenchen-v-borussia-moenchengladbach-bundesliga-37/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1061883236-1.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "11% 20%"
+  },
+  {
+    "cardNo": 25,
+    "code": "FCB-025",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-025.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Ian MacNicol/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/what-joshua-kimmich-said-to-harry-kane-prior-to-match-winning-goal-against-celtic/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-1-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "40% 20%"
+  },
+  {
     "cardNo": 26,
     "code": "FCB-026",
     "series": "squad",
@@ -1013,9 +1013,9 @@
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-4-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/psg-bayern-munich-predicted-line-ups-champions-league/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-4-scaled.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/player-ratings-celtic-1-2-bayern-munich-harry-kane-scores-in-crucial-win-at-parkhead/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1292,11 +1292,11 @@
     "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
     "photoPath": "/cards/FCB-033.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-1-scaled.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-psg-cl-3-dinge-die-auffielen/paris-saint-germain-v-fc-bayern-muenchen-uefa-champions-league-2025-26-semi-final-first-leg-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-1-scaled.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/ratings-psg-bayern/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1322,7 +1322,7 @@
       "Michael Olise",
       "迈克尔·奥利塞"
     ],
-    "photoPosition": "60% 20%"
+    "photoPosition": "64% 20%"
   },
   {
     "cardNo": 34,
@@ -1333,46 +1333,6 @@
     "subject": "Michael Olise",
     "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
     "photoPath": "/cards/FCB-034.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/ratings-psg-bayern/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.12,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/michael-olise.svg",
-    "jerseyNo": 17,
-    "position": "右边锋 RW",
-    "players": [
-      "Michael Olise",
-      "迈克尔·奥利塞"
-    ],
-    "photoPosition": "64% 20%"
-  },
-  {
-    "cardNo": 35,
-    "code": "FCB-035",
-    "series": "squad",
-    "title": "MICHAEL OLISE",
-    "subtitle": "#17 · RW · FC BAYERN",
-    "subject": "Michael Olise",
-    "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
-    "photoPath": "/cards/FCB-035.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -1394,7 +1354,7 @@
     "baseWeight": 1.12,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "home_red",
+    "relicStyle": "away_white",
     "signaturePath": "/signatures/michael-olise.svg",
     "jerseyNo": 17,
     "position": "右边锋 RW",
@@ -1405,14 +1365,14 @@
     "photoPosition": "63% 20%"
   },
   {
-    "cardNo": 36,
-    "code": "FCB-036",
+    "cardNo": 35,
+    "code": "FCB-035",
     "series": "squad",
     "title": "MICHAEL OLISE",
     "subtitle": "#17 · RW · FC BAYERN",
     "subject": "Michael Olise",
     "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
-    "photoPath": "/cards/FCB-036.jpg",
+    "photoPath": "/cards/FCB-035.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -1434,7 +1394,7 @@
     "baseWeight": 1.12,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "away_white",
+    "relicStyle": "home_red",
     "signaturePath": "/signatures/michael-olise.svg",
     "jerseyNo": 17,
     "position": "右边锋 RW",
@@ -1443,6 +1403,46 @@
       "迈克尔·奥利塞"
     ],
     "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 36,
+    "code": "FCB-036",
+    "series": "squad",
+    "title": "MICHAEL OLISE",
+    "subtitle": "#17 · RW · FC BAYERN",
+    "subject": "Michael Olise",
+    "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
+    "photoPath": "/cards/FCB-036.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Sebastian Widmann/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-1-8-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bundesliga-matchday-16-review-bayern-munich-score-8-capital-comebacks-epic-draws-and-more/fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-42/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-1-8-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/michael-olise.svg",
+    "jerseyNo": 17,
+    "position": "右边锋 RW",
+    "players": [
+      "Michael Olise",
+      "迈克尔·奥利塞"
+    ],
+    "photoPosition": "20% 20%"
   },
   {
     "cardNo": 37,
@@ -1455,10 +1455,10 @@
     "photoPath": "/cards/FCB-037.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Sebastian Widmann/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-1-8-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/bundesliga-matchday-16-review-bayern-munich-score-8-capital-comebacks-epic-draws-and-more/fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-42/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-1-8-scaled.jpg"
+      "credit": "Adam Pretty/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-7-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/niko-kovac-defends-jobe-bellingham-after-key-scene-in-loss-to-bayern-munich/fc-bayern-munchen-v-borussia-dortmund-bundesliga-48/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-7-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1482,7 +1482,7 @@
       "Michael Olise",
       "迈克尔·奥利塞"
     ],
-    "photoPosition": "20% 20%"
+    "photoPosition": "36% 20%"
   },
   {
     "cardNo": 38,
@@ -1494,11 +1494,11 @@
     "description": "南部之星右路爆点与助攻引擎，擅长内切兜射与精准传中，2025–26 赛季与凯恩组成令欧洲防线胆寒的进攻连线。",
     "photoPath": "/cards/FCB-038.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
+      "provider": "MiaSanRot / Getty Archive",
       "credit": "Adam Pretty/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-7-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/niko-kovac-defends-jobe-bellingham-after-key-scene-in-loss-to-bayern-munich/fc-bayern-munchen-v-borussia-dortmund-bundesliga-48/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-borussia-dortmund-bundesliga-2-7-scaled.jpg"
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/fc-bayern-munchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-1-1-scaled.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-podcast-msr-436-bestia-negra/fc-bayern-muenchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-3/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-1-1-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1522,7 +1522,7 @@
       "Michael Olise",
       "迈克尔·奥利塞"
     ],
-    "photoPosition": "36% 20%"
+    "photoPosition": "37% 20%"
   },
   {
     "cardNo": 39,
@@ -1615,10 +1615,10 @@
     "photoPath": "/cards/FCB-041.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Maja Hitij/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/bundesliga-player-of-the-week-round-18-michael-olise/rb-leipzig-v-fc-bayern-munchen-bundesliga-33/",
-      "licenseOrNote": "Editorial Match Photography · PRO:rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled.jpg"
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-15-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-olise-extension/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-15-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1642,7 +1642,7 @@
       "Michael Olise",
       "迈克尔·奥利塞"
     ],
-    "photoPosition": "94% 20%"
+    "photoPosition": "40% 20%"
   },
   {
     "cardNo": 42,
@@ -1778,9 +1778,9 @@
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-2-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/predicted-bayern-munich-xi-vs-mainz-4/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-14/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-2-1-scaled.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-10-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/3-things-we-learnt-from-the-bundesliga-konferenz-3/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-12/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-10-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1804,7 +1804,7 @@
       "Jamal Musiala",
       "贾马尔·穆西亚拉"
     ],
-    "photoPosition": "100% 20%"
+    "photoPosition": "50% 20%"
   },
   {
     "cardNo": 46,
@@ -1815,46 +1815,6 @@
     "subject": "Jamal Musiala",
     "description": "拜仁中前场魔术师，狭小空间连续变向过人与关键时刻破僵能力冠绝德甲，是球队未来的进攻旗帜。",
     "photoPath": "/cards/FCB-046.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-10-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/3-things-we-learnt-from-the-bundesliga-konferenz-3/fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-12/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-1-fc-heidenheim-1846-bundesliga-10-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.12,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/jamal-musiala.svg",
-    "jerseyNo": 42,
-    "position": "前腰 CAM",
-    "players": [
-      "Jamal Musiala",
-      "贾马尔·穆西亚拉"
-    ],
-    "photoPosition": "50% 20%"
-  },
-  {
-    "cardNo": 47,
-    "code": "FCB-047",
-    "series": "squad",
-    "title": "JAMAL MUSIALA",
-    "subtitle": "#42 · CAM · FC BAYERN",
-    "subject": "Jamal Musiala",
-    "description": "拜仁中前场魔术师，狭小空间连续变向过人与关键时刻破僵能力冠绝德甲，是球队未来的进攻旗帜。",
-    "photoPath": "/cards/FCB-047.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Stuart Franklin/Getty Images",
@@ -1876,7 +1836,7 @@
     "baseWeight": 1.12,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "away_white",
+    "relicStyle": "home_red",
     "signaturePath": "/signatures/jamal-musiala.svg",
     "jerseyNo": 42,
     "position": "前腰 CAM",
@@ -1885,6 +1845,46 @@
       "贾马尔·穆西亚拉"
     ],
     "photoPosition": "36% 20%"
+  },
+  {
+    "cardNo": 47,
+    "code": "FCB-047",
+    "series": "squad",
+    "title": "JAMAL MUSIALA",
+    "subtitle": "#42 · CAM · FC BAYERN",
+    "subject": "Jamal Musiala",
+    "description": "拜仁中前场魔术师，狭小空间连续变向过人与关键时刻破僵能力冠绝德甲，是球队未来的进攻旗帜。",
+    "photoPath": "/cards/FCB-047.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-19-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/player-ratings-borussia-dortmund-1-1-bayern-munich/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-19-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/jamal-musiala.svg",
+    "jerseyNo": 42,
+    "position": "前腰 CAM",
+    "players": [
+      "Jamal Musiala",
+      "贾马尔·穆西亚拉"
+    ],
+    "photoPosition": "55% 20%"
   },
   {
     "cardNo": 48,
@@ -1896,11 +1896,11 @@
     "description": "拜仁中前场魔术师，狭小空间连续变向过人与关键时刻破僵能力冠绝德甲，是球队未来的进攻旗帜。",
     "photoPath": "/cards/FCB-048.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-19-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/player-ratings-borussia-dortmund-1-1-bayern-munich/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-19-scaled.jpg"
+      "provider": "FCBinside / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/04/imago1076488111-scaled-e1776934834515.jpg",
+      "originPage": "https://fcbinside.com/2026/04/23/musiala-increasingly-valuable-we-need-him-in-the-big-games/bayer-04-leverkusen-fc-bayern-muenchen-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1076488111-scaled-e1776934834515.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1924,7 +1924,7 @@
       "Jamal Musiala",
       "贾马尔·穆西亚拉"
     ],
-    "photoPosition": "55% 20%"
+    "photoPosition": "70% 20%"
   },
   {
     "cardNo": 49,
@@ -1936,11 +1936,11 @@
     "description": "拜仁中前场魔术师，狭小空间连续变向过人与关键时刻破僵能力冠绝德甲，是球队未来的进攻旗帜。",
     "photoPath": "/cards/FCB-049.jpg",
     "photoSource": {
-      "provider": "FCBinside / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/04/imago1076488111-scaled-e1776934834515.jpg",
-      "originPage": "https://fcbinside.com/2026/04/23/musiala-increasingly-valuable-we-need-him-in-the-big-games/bayer-04-leverkusen-fc-bayern-muenchen-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1076488111-scaled-e1776934834515.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-12-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/jamal-musiala-world-cup-kahn/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-1-12-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -1964,7 +1964,7 @@
       "Jamal Musiala",
       "贾马尔·穆西亚拉"
     ],
-    "photoPosition": "70% 20%"
+    "photoPosition": "75% 20%"
   },
   {
     "cardNo": 50,
@@ -2018,86 +2018,6 @@
     "photoPath": "/cards/FCB-051.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/bayern-munich-vs-union-berlin-team-news-and-predicted-line-up/fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-1-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/luis-diaz.svg",
-    "jerseyNo": 14,
-    "position": "左边锋 LW",
-    "players": [
-      "Luis Díaz",
-      "路易斯·迪亚斯"
-    ],
-    "photoPosition": "59% 20%"
-  },
-  {
-    "cardNo": 52,
-    "code": "FCB-052",
-    "series": "squad",
-    "title": "LUIS DÍAZ",
-    "subtitle": "#14 · LW · FC BAYERN",
-    "subject": "Luis Díaz",
-    "description": "速度与爆发力兼备的边路尖刀，反抢积极、内切果断，在 2025 超级杯与欧冠淘汰赛屡建奇功。",
-    "photoPath": "/cards/FCB-052.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/12/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-scaled.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-muenchen-hinrunde-gewinner-verlierer/fc-bayern-muenchen-v-sv-werder-bremen-bundesliga-20/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/luis-diaz.svg",
-    "jerseyNo": 14,
-    "position": "左边锋 LW",
-    "players": [
-      "Luis Díaz",
-      "路易斯·迪亚斯"
-    ],
-    "photoPosition": "37% 20%"
-  },
-  {
-    "cardNo": 53,
-    "code": "FCB-053",
-    "series": "squad",
-    "title": "LUIS DÍAZ",
-    "subtitle": "#14 · LW · FC BAYERN",
-    "subject": "Luis Díaz",
-    "description": "速度与爆发力兼备的边路尖刀，反抢积极、内切果断，在 2025 超级杯与欧冠淘汰赛屡建奇功。",
-    "photoPath": "/cards/FCB-053.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
       "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-fc-st-pauli-bundesliga-scaled.jpg",
       "originPage": "https://www.getfootballnewsgermany.com/2025/ratings-bayern-3-1-pauli-diaz/",
@@ -2128,6 +2048,86 @@
     "photoPosition": "48% 20%"
   },
   {
+    "cardNo": 52,
+    "code": "FCB-052",
+    "series": "squad",
+    "title": "LUIS DÍAZ",
+    "subtitle": "#14 · LW · FC BAYERN",
+    "subject": "Luis Díaz",
+    "description": "速度与爆发力兼备的边路尖刀，反抢积极、内切果断，在 2025 超级杯与欧冠淘汰赛屡建奇功。",
+    "photoPath": "/cards/FCB-052.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-fc-st-pauli-bundesliga-2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/vincent-kompany-commends-chaotic-luis-diaz/fc-bayern-munchen-v-fc-st-pauli-bundesliga-3/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-fc-st-pauli-bundesliga-2-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/luis-diaz.svg",
+    "jerseyNo": 14,
+    "position": "左边锋 LW",
+    "players": [
+      "Luis Díaz",
+      "路易斯·迪亚斯"
+    ],
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 53,
+    "code": "FCB-053",
+    "series": "squad",
+    "title": "LUIS DÍAZ",
+    "subtitle": "#14 · LW · FC BAYERN",
+    "subject": "Luis Díaz",
+    "description": "速度与爆发力兼备的边路尖刀，反抢积极、内切果断，在 2025 超级杯与欧冠淘汰赛屡建奇功。",
+    "photoPath": "/cards/FCB-053.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-21-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/ratings-frankfurt-bayern/eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-33/",
+      "licenseOrNote": "Editorial Match Photography · PRO:eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-21-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/luis-diaz.svg",
+    "jerseyNo": 14,
+    "position": "左边锋 LW",
+    "players": [
+      "Luis Díaz",
+      "路易斯·迪亚斯"
+    ],
+    "photoPosition": "51% 20%"
+  },
+  {
     "cardNo": 54,
     "code": "FCB-054",
     "series": "squad",
@@ -2139,9 +2139,9 @@
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-fc-st-pauli-bundesliga-2-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/vincent-kompany-commends-chaotic-luis-diaz/fc-bayern-munchen-v-fc-st-pauli-bundesliga-3/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-fc-st-pauli-bundesliga-2-scaled.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-5-3-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-transfer-window/fc-bayern-munchen-v-rb-leipzig-bundesliga-76/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-rb-leipzig-bundesliga-5-3-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2178,10 +2178,10 @@
     "photoPath": "/cards/FCB-055.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-21-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/ratings-frankfurt-bayern/eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-33/",
-      "licenseOrNote": "Editorial Match Photography · PRO:eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-21-scaled.jpg"
+      "credit": "Daniela Porcelli/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-franz-beckenbauer-supercup-2025-2-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/why-luis-diaz-has-everything-it-takes-to-be-bundesliga-signing-of-the-season/vfb-stuttgart-v-fc-bayern-munchen-franz-beckenbauer-supercup-2025-7/",
+      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-franz-beckenbauer-supercup-2025-2-1-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2205,7 +2205,7 @@
       "Luis Díaz",
       "路易斯·迪亚斯"
     ],
-    "photoPosition": "51% 20%"
+    "photoPosition": "58% 20%"
   },
   {
     "cardNo": 56,
@@ -2218,10 +2218,10 @@
     "photoPath": "/cards/FCB-056.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-5-3-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-transfer-window/fc-bayern-munchen-v-rb-leipzig-bundesliga-76/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-rb-leipzig-bundesliga-5-3-scaled.jpg"
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/sv-werder-bremen-v-fc-bayern-munchen-bundesliga-1-5-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/diaz-bayern-join/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:sv-werder-bremen-v-fc-bayern-munchen-bundesliga-1-5-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2245,7 +2245,7 @@
       "Luis Díaz",
       "路易斯·迪亚斯"
     ],
-    "photoPosition": "51% 20%"
+    "photoPosition": "49% 20%"
   },
   {
     "cardNo": 57,
@@ -2378,86 +2378,6 @@
     "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
     "photoPath": "/cards/FCB-060.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-4-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/dortmund-attempt-stankovic/fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-8/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-4-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "captain_band",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "jerseyNo": 6,
-    "position": "中场 CM",
-    "players": [
-      "Joshua Kimmich",
-      "约书亚·基米希"
-    ],
-    "photoPosition": "48% 20%"
-  },
-  {
-    "cardNo": 61,
-    "code": "FCB-061",
-    "series": "squad",
-    "title": "JOSHUA KIMMICH",
-    "subtitle": "#6 · CM · FC BAYERN",
-    "subject": "Joshua Kimmich",
-    "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
-    "photoPath": "/cards/FCB-061.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alex Grimm/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/05/tsg-1899-hoffenheim-v-fc-bayern-munchen-bundesliga.jpg",
-      "originPage": "https://miasanrot.de/kein-ibiza-kater-fc-bayern-zerpfluckt-hoffenheim/tsg-1899-hoffenheim-v-fc-bayern-muenchen-bundesliga-4/",
-      "licenseOrNote": "Editorial Match Photography · PRO:tsg-1899-hoffenheim-v-fc-bayern-munchen-bundesliga.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "captain_band",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "jerseyNo": 6,
-    "position": "中场 CM",
-    "players": [
-      "Joshua Kimmich",
-      "约书亚·基米希"
-    ],
-    "photoPosition": "47% 20%"
-  },
-  {
-    "cardNo": 62,
-    "code": "FCB-062",
-    "series": "squad",
-    "title": "JOSHUA KIMMICH",
-    "subtitle": "#6 · CM · FC BAYERN",
-    "subject": "Joshua Kimmich",
-    "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
-    "photoPath": "/cards/FCB-062.jpg",
-    "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
       "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/05/imago1077794762-scaled-1.jpg",
@@ -2489,20 +2409,20 @@
     "photoPosition": "49% 20%"
   },
   {
-    "cardNo": 63,
-    "code": "FCB-063",
+    "cardNo": 61,
+    "code": "FCB-061",
     "series": "squad",
     "title": "JOSHUA KIMMICH",
     "subtitle": "#6 · CM · FC BAYERN",
     "subject": "Joshua Kimmich",
     "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
-    "photoPath": "/cards/FCB-063.jpg",
+    "photoPath": "/cards/FCB-061.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alex Grimm/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/ucl-ratings-bayern-psg/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-scaled.jpg"
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Selim Sudheimer/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/02/hamburger-sv-v-fc-bayern-munchen-bundesliga-2.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-taktik-daten-analyse-ballbesitz-kompany/hamburger-sv-v-fc-bayern-muenchen-bundesliga-9/",
+      "licenseOrNote": "Editorial Match Photography · PRO:hamburger-sv-v-fc-bayern-munchen-bundesliga-2.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2526,7 +2446,87 @@
       "Joshua Kimmich",
       "约书亚·基米希"
     ],
-    "photoPosition": "18% 20%"
+    "photoPosition": "55% 20%"
+  },
+  {
+    "cardNo": 62,
+    "code": "FCB-062",
+    "series": "squad",
+    "title": "JOSHUA KIMMICH",
+    "subtitle": "#6 · CM · FC BAYERN",
+    "subject": "Joshua Kimmich",
+    "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
+    "photoPath": "/cards/FCB-062.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/hamburger-sv-v-fc-bayern-munchen-bundesliga-4-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bundesliga-preview-bayern-munich-vs-tsg-hoffenheim-will-bayern-go-winless-in-three-league-matches/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:hamburger-sv-v-fc-bayern-munchen-bundesliga-4-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
+    "jerseyNo": 6,
+    "position": "中场 CM",
+    "players": [
+      "Joshua Kimmich",
+      "约书亚·基米希"
+    ],
+    "photoPosition": "23% 20%"
+  },
+  {
+    "cardNo": 63,
+    "code": "FCB-063",
+    "series": "squad",
+    "title": "JOSHUA KIMMICH",
+    "subtitle": "#6 · CM · FC BAYERN",
+    "subject": "Joshua Kimmich",
+    "description": "拜仁中场节拍器与精神领袖，精准长传调度、定位球主罚与永不枯竭的斗志支撑起球队攻防转换。",
+    "photoPath": "/cards/FCB-063.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-fc-augsburg-bundesliga-1-5-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/harry-kane-we-lacked-a-bit-of-energy/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-fc-augsburg-bundesliga-1-5-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
+    "jerseyNo": 6,
+    "position": "中场 CM",
+    "players": [
+      "Joshua Kimmich",
+      "约书亚·基米希"
+    ],
+    "photoPosition": "44% 20%"
   },
   {
     "cardNo": 64,
@@ -2540,9 +2540,9 @@
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-4-scaled-e1778660200506.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/could-manuel-neuer-play-for-germany-at-the-world-cup/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-4-scaled-e1778660200506.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-ceo-lauds-manuel-neuer-and-thanks-additional-bus-drivers-for-helping-fans-return-from-paris/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-2-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2568,7 +2568,7 @@
       "Manuel Neuer",
       "曼努埃尔·诺伊尔"
     ],
-    "photoPosition": "41% 20%"
+    "photoPosition": "44% 20%"
   },
   {
     "cardNo": 65,
@@ -2579,126 +2579,6 @@
     "subject": "Manuel Neuer",
     "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
     "photoPath": "/cards/FCB-065.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-3-1-scaled-e1777563895263.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-manuel-neuer-psg-leistung-zukunft/paris-saint-germain-v-fc-bayern-muenchen-uefa-champions-league-2025-26-semi-final-first-leg-6/",
-      "licenseOrNote": "Editorial Match Photography · PRO:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-3-1-scaled-e1777563895263.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "captain_band",
-    "signaturePath": "/signatures/manuel-neuer.svg",
-    "jerseyNo": 1,
-    "position": "门将 GK",
-    "players": [
-      "Manuel Neuer",
-      "曼努埃尔·诺伊尔"
-    ],
-    "photoPosition": "39% 20%"
-  },
-  {
-    "cardNo": 66,
-    "code": "FCB-066",
-    "series": "squad",
-    "title": "MANUEL NEUER",
-    "subtitle": "#1 · GK · FC BAYERN",
-    "subject": "Manuel Neuer",
-    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
-    "photoPath": "/cards/FCB-066.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-2-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-ceo-lauds-manuel-neuer-and-thanks-additional-bus-drivers-for-helping-fans-return-from-paris/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-2-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "captain_band",
-    "signaturePath": "/signatures/manuel-neuer.svg",
-    "jerseyNo": 1,
-    "position": "门将 GK",
-    "players": [
-      "Manuel Neuer",
-      "曼努埃尔·诺伊尔"
-    ],
-    "photoPosition": "44% 20%"
-  },
-  {
-    "cardNo": 67,
-    "code": "FCB-067",
-    "series": "squad",
-    "title": "MANUEL NEUER",
-    "subtitle": "#1 · GK · FC BAYERN",
-    "subject": "Manuel Neuer",
-    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
-    "photoPath": "/cards/FCB-067.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "David Ramos/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-4-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/bayern-munichs-manuel-neuer-experiencing-the-worst-season-of-his-career/fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-7/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-4-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "captain_band",
-    "signaturePath": "/signatures/manuel-neuer.svg",
-    "jerseyNo": 1,
-    "position": "门将 GK",
-    "players": [
-      "Manuel Neuer",
-      "曼努埃尔·诺伊尔"
-    ],
-    "photoPosition": "49% 20%"
-  },
-  {
-    "cardNo": 68,
-    "code": "FCB-068",
-    "series": "squad",
-    "title": "MANUEL NEUER",
-    "subtitle": "#1 · GK · FC BAYERN",
-    "subject": "Manuel Neuer",
-    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
-    "photoPath": "/cards/FCB-068.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Adam Pretty/Getty Images",
@@ -2731,14 +2611,14 @@
     "photoPosition": "33% 20%"
   },
   {
-    "cardNo": 69,
-    "code": "FCB-069",
+    "cardNo": 66,
+    "code": "FCB-066",
     "series": "squad",
     "title": "MANUEL NEUER",
     "subtitle": "#1 · GK · FC BAYERN",
     "subject": "Manuel Neuer",
     "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
-    "photoPath": "/cards/FCB-069.jpg",
+    "photoPath": "/cards/FCB-066.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -2771,14 +2651,14 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 70,
-    "code": "FCB-070",
+    "cardNo": 67,
+    "code": "FCB-067",
     "series": "squad",
     "title": "MANUEL NEUER",
     "subtitle": "#1 · GK · FC BAYERN",
     "subject": "Manuel Neuer",
     "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
-    "photoPath": "/cards/FCB-070.jpg",
+    "photoPath": "/cards/FCB-067.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -2811,6 +2691,126 @@
     "photoPosition": "46% 20%"
   },
   {
+    "cardNo": 68,
+    "code": "FCB-068",
+    "series": "squad",
+    "title": "MANUEL NEUER",
+    "subtitle": "#1 · GK · FC BAYERN",
+    "subject": "Manuel Neuer",
+    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
+    "photoPath": "/cards/FCB-068.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/real-madrid-cf-v-fc-bayern-munchen-uefa-champions-league-2025-26-quarter-final-first-leg-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/neuer-real-madrid-bayern-future/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:real-madrid-cf-v-fc-bayern-munchen-uefa-champions-league-2025-26-quarter-final-first-leg-1-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "jerseyNo": 1,
+    "position": "门将 GK",
+    "players": [
+      "Manuel Neuer",
+      "曼努埃尔·诺伊尔"
+    ],
+    "photoPosition": "70% 20%"
+  },
+  {
+    "cardNo": 69,
+    "code": "FCB-069",
+    "series": "squad",
+    "title": "MANUEL NEUER",
+    "subtitle": "#1 · GK · FC BAYERN",
+    "subject": "Manuel Neuer",
+    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
+    "photoPath": "/cards/FCB-069.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-dfb-cup-quarter-final-5-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/manuel-neuer-atalanta/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-dfb-cup-quarter-final-5-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "jerseyNo": 1,
+    "position": "门将 GK",
+    "players": [
+      "Manuel Neuer",
+      "曼努埃尔·诺伊尔"
+    ],
+    "photoPosition": "64% 20%"
+  },
+  {
+    "cardNo": 70,
+    "code": "FCB-070",
+    "series": "squad",
+    "title": "MANUEL NEUER",
+    "subtitle": "#1 · GK · FC BAYERN",
+    "subject": "Manuel Neuer",
+    "description": "拜仁慕尼黑传奇队长与门卫打法开创者，2025–26 赛季率队捧起德甲第 35 冠与德国杯第 21 冠。",
+    "photoPath": "/cards/FCB-070.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-dfb-cup-quarter-final-4-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/doubts-bayern-neuer/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-dfb-cup-quarter-final-4-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "jerseyNo": 1,
+    "position": "门将 GK",
+    "players": [
+      "Manuel Neuer",
+      "曼努埃尔·诺伊尔"
+    ],
+    "photoPosition": "50% 20%"
+  },
+  {
     "cardNo": 71,
     "code": "FCB-071",
     "series": "squad",
@@ -2820,11 +2820,11 @@
     "description": "出自赛本纳大街青训的本土后腰新核，出球果断、覆盖面积大，沉着冷静掌控中场节奏。",
     "photoPath": "/cards/FCB-071.jpg",
     "photoSource": {
-      "provider": "FCBinside DE / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.de/wp-content/uploads/2026/05/imago1076880389.jpg",
-      "originPage": "https://fcbinside.de/2026/05/02/kompany-richtet-blick-auf-psg-koennen-uns-auf-mittwoch-fokussieren/deutschland-1-bundesliga-32-spieltag-02-05-2026-saison-2025-2026-fc-bayern-muenchen-vs-1-fc-heidenheim-allianz-are/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1076880389.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Alex Grimm/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-16-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/3-things-bundesliga-md13/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-25/",
+      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-bundesliga-16-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2848,7 +2848,7 @@
       "Aleksandar Pavlović",
       "亚历山大·帕夫洛维奇"
     ],
-    "photoPosition": "57% 20%"
+    "photoPosition": "56% 20%"
   },
   {
     "cardNo": 72,
@@ -2900,11 +2900,11 @@
     "description": "出自赛本纳大街青训的本土后腰新核，出球果断、覆盖面积大，沉着冷静掌控中场节奏。",
     "photoPath": "/cards/FCB-073.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alex Grimm/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/06/kader.jpg",
-      "originPage": "https://miasanrot.de/tsg-1899-hoffenheim-v-fc-bayern-muenchen-bundesliga-6/",
-      "licenseOrNote": "Editorial Match Photography · PRO:kader.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-bayer-04-leverkusen-dfb-cup-round-of-16-3-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/bayern-munich-v-heidenheim/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-bayer-04-leverkusen-dfb-cup-round-of-16-3-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2928,7 +2928,7 @@
       "Aleksandar Pavlović",
       "亚历山大·帕夫洛维奇"
     ],
-    "photoPosition": "82% 20%"
+    "photoPosition": "44% 20%"
   },
   {
     "cardNo": 74,
@@ -2940,11 +2940,11 @@
     "description": "出自赛本纳大街青训的本土后腰新核，出球果断、覆盖面积大，沉着冷静掌控中场节奏。",
     "photoPath": "/cards/FCB-074.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-bayer-04-leverkusen-dfb-cup-round-of-16-3-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/bayern-munich-v-heidenheim/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-bayer-04-leverkusen-dfb-cup-round-of-16-3-scaled.jpg"
+      "provider": "FCBinside / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/10/imago1084860833h.jpg",
+      "originPage": "https://fcbinside.com/2026/10/23/really-impressed-england-legend-gerrard-raves-about-the-bayern-duo/uefa-champions-league-3-spieltag-fc-bayern-muenchen-vs-fc-arsenal-london-am-21-10-2026-4/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1084860833h.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -2968,57 +2968,17 @@
       "Aleksandar Pavlović",
       "亚历山大·帕夫洛维奇"
     ],
-    "photoPosition": "44% 20%"
+    "photoPosition": "45% 20%"
   },
   {
     "cardNo": 75,
     "code": "FCB-075",
     "series": "squad",
-    "title": "ALEKSANDAR PAVLOVIĆ",
-    "subtitle": "#45 · CDM · FC BAYERN",
-    "subject": "Aleksandar Pavlović",
-    "description": "出自赛本纳大街青训的本土后腰新核，出球果断、覆盖面积大，沉着冷静掌控中场节奏。",
-    "photoPath": "/cards/FCB-075.jpg",
-    "photoSource": {
-      "provider": "FCBinside DE / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.de/wp-content/uploads/2025/01/imago1057661339-scaled.jpg",
-      "originPage": "https://fcbinside.de/2025/01/15/jetzt-im-liveticker-bayern-empfaengt-hoffenheim/15-01-2025-fussball-1-bundesliga-bayern-muenchen-hoffenheim-3/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1057661339-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/aleksandar-pavlovic.svg",
-    "jerseyNo": 45,
-    "position": "后腰 CDM",
-    "players": [
-      "Aleksandar Pavlović",
-      "亚历山大·帕夫洛维奇"
-    ],
-    "photoPosition": "46% 20%"
-  },
-  {
-    "cardNo": 76,
-    "code": "FCB-076",
-    "series": "squad",
     "title": "LEON GORETZKA",
     "subtitle": "#8 · CM · FC BAYERN",
     "subject": "Leon Goretzka",
     "description": "兼具冲击力与覆盖能力的全能中场，后插上抢点与中场对抗强度在硬仗中价值十足。",
-    "photoPath": "/cards/FCB-076.jpg",
+    "photoPath": "/cards/FCB-075.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3051,14 +3011,14 @@
     "photoPosition": "70% 20%"
   },
   {
-    "cardNo": 77,
-    "code": "FCB-077",
+    "cardNo": 76,
+    "code": "FCB-076",
     "series": "squad",
     "title": "LEON GORETZKA",
     "subtitle": "#8 · CM · FC BAYERN",
     "subject": "Leon Goretzka",
     "description": "兼具冲击力与覆盖能力的全能中场，后插上抢点与中场对抗强度在硬仗中价值十足。",
-    "photoPath": "/cards/FCB-077.jpg",
+    "photoPath": "/cards/FCB-076.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3091,14 +3051,14 @@
     "photoPosition": "55% 20%"
   },
   {
-    "cardNo": 78,
-    "code": "FCB-078",
+    "cardNo": 77,
+    "code": "FCB-077",
     "series": "squad",
     "title": "LEON GORETZKA",
     "subtitle": "#8 · CM · FC BAYERN",
     "subject": "Leon Goretzka",
     "description": "兼具冲击力与覆盖能力的全能中场，后插上抢点与中场对抗强度在硬仗中价值十足。",
-    "photoPath": "/cards/FCB-078.jpg",
+    "photoPath": "/cards/FCB-077.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3131,14 +3091,14 @@
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 79,
-    "code": "FCB-079",
+    "cardNo": 78,
+    "code": "FCB-078",
     "series": "squad",
     "title": "LEON GORETZKA",
     "subtitle": "#8 · CM · FC BAYERN",
     "subject": "Leon Goretzka",
     "description": "兼具冲击力与覆盖能力的全能中场，后插上抢点与中场对抗强度在硬仗中价值十足。",
-    "photoPath": "/cards/FCB-079.jpg",
+    "photoPath": "/cards/FCB-078.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3171,14 +3131,14 @@
     "photoPosition": "59% 20%"
   },
   {
-    "cardNo": 80,
-    "code": "FCB-080",
+    "cardNo": 79,
+    "code": "FCB-079",
     "series": "squad",
     "title": "LEON GORETZKA",
     "subtitle": "#8 · CM · FC BAYERN",
     "subject": "Leon Goretzka",
     "description": "兼具冲击力与覆盖能力的全能中场，后插上抢点与中场对抗强度在硬仗中价值十足。",
-    "photoPath": "/cards/FCB-080.jpg",
+    "photoPath": "/cards/FCB-079.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3211,14 +3171,14 @@
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 81,
-    "code": "FCB-081",
+    "cardNo": 80,
+    "code": "FCB-080",
     "series": "squad",
     "title": "DAYOT UPAMECANO",
     "subtitle": "#2 · CB · FC BAYERN",
     "subject": "Dayot Upamecano",
     "description": "身体素质出众的现代中卫，回追速度极快且善于向前输送穿透性传球，稳固拜仁高位防线。",
-    "photoPath": "/cards/FCB-081.jpg",
+    "photoPath": "/cards/FCB-080.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3251,14 +3211,14 @@
     "photoPosition": "20% 20%"
   },
   {
-    "cardNo": 82,
-    "code": "FCB-082",
+    "cardNo": 81,
+    "code": "FCB-081",
     "series": "squad",
     "title": "DAYOT UPAMECANO",
     "subtitle": "#2 · CB · FC BAYERN",
     "subject": "Dayot Upamecano",
     "description": "身体素质出众的现代中卫，回追速度极快且善于向前输送穿透性传球，稳固拜仁高位防线。",
-    "photoPath": "/cards/FCB-082.jpg",
+    "photoPath": "/cards/FCB-081.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3291,20 +3251,20 @@
     "photoPosition": "49% 20%"
   },
   {
-    "cardNo": 83,
-    "code": "FCB-083",
+    "cardNo": 82,
+    "code": "FCB-082",
     "series": "squad",
     "title": "DAYOT UPAMECANO",
     "subtitle": "#2 · CB · FC BAYERN",
     "subject": "Dayot Upamecano",
     "description": "身体素质出众的现代中卫，回追速度极快且善于向前输送穿透性传球，稳固拜仁高位防线。",
-    "photoPath": "/cards/FCB-083.jpg",
+    "photoPath": "/cards/FCB-082.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Selim Sudheimer/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/02/hamburger-sv-v-fc-bayern-munchen-bundesliga-2.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-taktik-daten-analyse-ballbesitz-kompany/hamburger-sv-v-fc-bayern-muenchen-bundesliga-9/",
-      "licenseOrNote": "Editorial Match Photography · PRO:hamburger-sv-v-fc-bayern-munchen-bundesliga-2.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/1-fc-koln-v-fc-bayern-munchen-bundesliga-17-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/dayot-upamecano-extension-clause/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:1-fc-koln-v-fc-bayern-munchen-bundesliga-17-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -3328,23 +3288,23 @@
       "Dayot Upamecano",
       "达约特·于帕梅卡诺"
     ],
-    "photoPosition": "55% 20%"
+    "photoPosition": "87% 20%"
   },
   {
-    "cardNo": 84,
-    "code": "FCB-084",
+    "cardNo": 83,
+    "code": "FCB-083",
     "series": "squad",
     "title": "DAYOT UPAMECANO",
     "subtitle": "#2 · CB · FC BAYERN",
     "subject": "Dayot Upamecano",
     "description": "身体素质出众的现代中卫，回追速度极快且善于向前输送穿透性传球，稳固拜仁高位防线。",
-    "photoPath": "/cards/FCB-084.jpg",
+    "photoPath": "/cards/FCB-083.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/1-fc-koln-v-fc-bayern-munchen-bundesliga-17-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/dayot-upamecano-extension-clause/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:1-fc-koln-v-fc-bayern-munchen-bundesliga-17-scaled.jpg"
+      "provider": "FCBinside / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/01/imago1069903258-1024x683-1.jpg",
+      "originPage": "https://fcbinside.com/2026/01/26/upamecano-negotiations-then-bayern-would-like-an-answer/berlin-deutschland-03-12-2025-stadion-alte-foersterei-dfb-pokal-2025-2026-union-berlin-fc-bayern-muenchen-dayot-up-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1069903258-1024x683-1.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -3368,23 +3328,23 @@
       "Dayot Upamecano",
       "达约特·于帕梅卡诺"
     ],
-    "photoPosition": "87% 20%"
+    "photoPosition": "60% 20%"
   },
   {
-    "cardNo": 85,
-    "code": "FCB-085",
+    "cardNo": 84,
+    "code": "FCB-084",
     "series": "squad",
     "title": "DAYOT UPAMECANO",
     "subtitle": "#2 · CB · FC BAYERN",
     "subject": "Dayot Upamecano",
     "description": "身体素质出众的现代中卫，回追速度极快且善于向前输送穿透性传球，稳固拜仁高位防线。",
-    "photoPath": "/cards/FCB-085.jpg",
+    "photoPath": "/cards/FCB-084.jpg",
     "photoSource": {
-      "provider": "FCBinside / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/01/imago1069903258-1024x683-1.jpg",
-      "originPage": "https://fcbinside.com/2026/01/26/upamecano-negotiations-then-bayern-would-like-an-answer/berlin-deutschland-03-12-2025-stadion-alte-foersterei-dfb-pokal-2025-2026-union-berlin-fc-bayern-muenchen-dayot-up-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1069903258-1024x683-1.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-9-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/dayot-upamecano-close-to-contract-extension-at-bayern-munich/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-9-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -3408,17 +3368,17 @@
       "Dayot Upamecano",
       "达约特·于帕梅卡诺"
     ],
-    "photoPosition": "60% 20%"
+    "photoPosition": "72% 20%"
   },
   {
-    "cardNo": 86,
-    "code": "FCB-086",
+    "cardNo": 85,
+    "code": "FCB-085",
     "series": "squad",
     "title": "JONATHAN TAH",
     "subtitle": "#4 · CB · FC BAYERN",
     "subject": "Jonathan Tah",
     "description": "德国国脚级防线定海神针，高空争顶与防线指挥经验丰富，为拜仁后场带来坚实保障。",
-    "photoPath": "/cards/FCB-086.jpg",
+    "photoPath": "/cards/FCB-085.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -3451,6 +3411,46 @@
     "photoPosition": "74% 20%"
   },
   {
+    "cardNo": 86,
+    "code": "FCB-086",
+    "series": "squad",
+    "title": "JONATHAN TAH",
+    "subtitle": "#4 · CB · FC BAYERN",
+    "subject": "Jonathan Tah",
+    "description": "德国国脚级防线定海神针，高空争顶与防线指挥经验丰富，为拜仁后场带来坚实保障。",
+    "photoPath": "/cards/FCB-086.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alex Grimm/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/ucl-ratings-bayern-psg/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/jonathan-tah.svg",
+    "jerseyNo": 4,
+    "position": "中后卫 CB",
+    "players": [
+      "Jonathan Tah",
+      "若纳坦·塔"
+    ],
+    "photoPosition": "18% 20%"
+  },
+  {
     "cardNo": 87,
     "code": "FCB-087",
     "series": "squad",
@@ -3480,7 +3480,7 @@
     "baseWeight": 1.0,
     "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "away_white",
+    "relicStyle": "home_red",
     "signaturePath": "/signatures/jonathan-tah.svg",
     "jerseyNo": 4,
     "position": "中后卫 CB",
@@ -3499,46 +3499,6 @@
     "subject": "Jonathan Tah",
     "description": "德国国脚级防线定海神针，高空争顶与防线指挥经验丰富，为拜仁后场带来坚实保障。",
     "photoPath": "/cards/FCB-088.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Adam Pretty/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/ratings-bayern-usg/fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/jonathan-tah.svg",
-    "jerseyNo": 4,
-    "position": "中后卫 CB",
-    "players": [
-      "Jonathan Tah",
-      "若纳坦·塔"
-    ],
-    "photoPosition": "46% 20%"
-  },
-  {
-    "cardNo": 89,
-    "code": "FCB-089",
-    "series": "squad",
-    "title": "JONATHAN TAH",
-    "subtitle": "#4 · CB · FC BAYERN",
-    "subject": "Jonathan Tah",
-    "description": "德国国脚级防线定海神针，高空争顶与防线指挥经验丰富，为拜仁后场带来坚实保障。",
-    "photoPath": "/cards/FCB-089.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -3571,14 +3531,14 @@
     "photoPosition": "74% 20%"
   },
   {
-    "cardNo": 90,
-    "code": "FCB-090",
+    "cardNo": 89,
+    "code": "FCB-089",
     "series": "squad",
     "title": "ALPHONSO DAVIES",
     "subtitle": "#19 · LB · FC BAYERN",
     "subject": "Alphonso Davies",
     "description": "世界足坛最具爆发力的左路飞翼，电光火石般的边路往返回追与套上传中令对手防不胜防。",
-    "photoPath": "/cards/FCB-090.jpg",
+    "photoPath": "/cards/FCB-089.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3611,14 +3571,14 @@
     "photoPosition": "34% 20%"
   },
   {
-    "cardNo": 91,
-    "code": "FCB-091",
+    "cardNo": 90,
+    "code": "FCB-090",
     "series": "squad",
     "title": "ALPHONSO DAVIES",
     "subtitle": "#19 · LB · FC BAYERN",
     "subject": "Alphonso Davies",
     "description": "世界足坛最具爆发力的左路飞翼，电光火石般的边路往返回追与套上传中令对手防不胜防。",
-    "photoPath": "/cards/FCB-091.jpg",
+    "photoPath": "/cards/FCB-090.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alex Grimm/Getty Images",
@@ -3651,14 +3611,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 92,
-    "code": "FCB-092",
+    "cardNo": 91,
+    "code": "FCB-091",
     "series": "squad",
     "title": "ALPHONSO DAVIES",
     "subtitle": "#19 · LB · FC BAYERN",
     "subject": "Alphonso Davies",
     "description": "世界足坛最具爆发力的左路飞翼，电光火石般的边路往返回追与套上传中令对手防不胜防。",
-    "photoPath": "/cards/FCB-092.jpg",
+    "photoPath": "/cards/FCB-091.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3691,14 +3651,14 @@
     "photoPosition": "60% 20%"
   },
   {
-    "cardNo": 93,
-    "code": "FCB-093",
+    "cardNo": 92,
+    "code": "FCB-092",
     "series": "squad",
     "title": "ALPHONSO DAVIES",
     "subtitle": "#19 · LB · FC BAYERN",
     "subject": "Alphonso Davies",
     "description": "世界足坛最具爆发力的左路飞翼，电光火石般的边路往返回追与套上传中令对手防不胜防。",
-    "photoPath": "/cards/FCB-093.jpg",
+    "photoPath": "/cards/FCB-092.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Sebastian Widmann/Getty Images",
@@ -3731,14 +3691,14 @@
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 94,
-    "code": "FCB-094",
+    "cardNo": 93,
+    "code": "FCB-093",
     "series": "squad",
     "title": "SERGE GNABRY",
     "subtitle": "#7 · WG / AM · FC BAYERN",
     "subject": "Serge Gnabry",
     "description": "经验丰富的冠军级攻击手，左右脚均衡且大赛属性突出，屡次在欧冠与德甲焦点战打破僵局。",
-    "photoPath": "/cards/FCB-094.jpg",
+    "photoPath": "/cards/FCB-093.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3771,14 +3731,14 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 95,
-    "code": "FCB-095",
+    "cardNo": 94,
+    "code": "FCB-094",
     "series": "squad",
     "title": "SERGE GNABRY",
     "subtitle": "#7 · WG / AM · FC BAYERN",
     "subject": "Serge Gnabry",
     "description": "经验丰富的冠军级攻击手，左右脚均衡且大赛属性突出，屡次在欧冠与德甲焦点战打破僵局。",
-    "photoPath": "/cards/FCB-095.jpg",
+    "photoPath": "/cards/FCB-094.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3811,14 +3771,14 @@
     "photoPosition": "41% 20%"
   },
   {
-    "cardNo": 96,
-    "code": "FCB-096",
+    "cardNo": 95,
+    "code": "FCB-095",
     "series": "squad",
     "title": "SERGE GNABRY",
     "subtitle": "#7 · WG / AM · FC BAYERN",
     "subject": "Serge Gnabry",
     "description": "经验丰富的冠军级攻击手，左右脚均衡且大赛属性突出，屡次在欧冠与德甲焦点战打破僵局。",
-    "photoPath": "/cards/FCB-096.jpg",
+    "photoPath": "/cards/FCB-095.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3851,14 +3811,14 @@
     "photoPosition": "49% 20%"
   },
   {
-    "cardNo": 97,
-    "code": "FCB-097",
+    "cardNo": 96,
+    "code": "FCB-096",
     "series": "squad",
     "title": "SERGE GNABRY",
     "subtitle": "#7 · WG / AM · FC BAYERN",
     "subject": "Serge Gnabry",
     "description": "经验丰富的冠军级攻击手，左右脚均衡且大赛属性突出，屡次在欧冠与德甲焦点战打破僵局。",
-    "photoPath": "/cards/FCB-097.jpg",
+    "photoPath": "/cards/FCB-096.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3891,14 +3851,14 @@
     "photoPosition": "49% 20%"
   },
   {
-    "cardNo": 98,
-    "code": "FCB-098",
+    "cardNo": 97,
+    "code": "FCB-097",
     "series": "squad",
     "title": "KONRAD LAIMER",
     "subtitle": "#27 · RB / CM · FC BAYERN",
     "subject": "Konrad Laimer",
     "description": "不知疲倦的全能铁人，可胜任右后卫与中场多个位置，以高强度逼抢点燃全队比赛节奏。",
-    "photoPath": "/cards/FCB-098.jpg",
+    "photoPath": "/cards/FCB-097.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3931,14 +3891,14 @@
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 99,
-    "code": "FCB-099",
+    "cardNo": 98,
+    "code": "FCB-098",
     "series": "squad",
     "title": "KONRAD LAIMER",
     "subtitle": "#27 · RB / CM · FC BAYERN",
     "subject": "Konrad Laimer",
     "description": "不知疲倦的全能铁人，可胜任右后卫与中场多个位置，以高强度逼抢点燃全队比赛节奏。",
-    "photoPath": "/cards/FCB-099.jpg",
+    "photoPath": "/cards/FCB-098.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -3971,20 +3931,20 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 100,
-    "code": "FCB-100",
+    "cardNo": 99,
+    "code": "FCB-099",
     "series": "squad",
     "title": "KONRAD LAIMER",
     "subtitle": "#27 · RB / CM · FC BAYERN",
     "subject": "Konrad Laimer",
     "description": "不知疲倦的全能铁人，可胜任右后卫与中场多个位置，以高强度逼抢点燃全队比赛节奏。",
-    "photoPath": "/cards/FCB-100.jpg",
+    "photoPath": "/cards/FCB-099.jpg",
     "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-18-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/player-ratings-bayern-munich-5-1-rb-leipzig/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-bundesliga-18-scaled.jpg"
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Sebastian Widmann/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2024/01/fc-bayern-munchen-v-tsg-hoffenheim-bundesliga-5-scaled.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-roundtable-rueckrundenstart/fc-bayern-muenchen-v-tsg-hoffenheim-bundesliga-12/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-tsg-hoffenheim-bundesliga-5-scaled.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -4008,57 +3968,17 @@
       "Konrad Laimer",
       "康拉德·莱默尔"
     ],
-    "photoPosition": "0% 20%"
+    "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 101,
-    "code": "FCB-101",
-    "series": "squad",
-    "title": "KONRAD LAIMER",
-    "subtitle": "#27 · RB / CM · FC BAYERN",
-    "subject": "Konrad Laimer",
-    "description": "不知疲倦的全能铁人，可胜任右后卫与中场多个位置，以高强度逼抢点燃全队比赛节奏。",
-    "photoPath": "/cards/FCB-101.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Marco Luzzani/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-internazionale-milano-v-fc-bayern-munchen-uefa-champions-league-2024-25-quarter-final-second-leg-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/harry-kane-discusses-criminal-moments-in-which-bayern-munich-lost-champions-league-tie/fc-internazionale-milano-v-fc-bayern-munchen-uefa-champions-league-2024-25-quarter-final-second-leg-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-internazionale-milano-v-fc-bayern-munchen-uefa-champions-league-2024-25-quarter-final-second-leg-1-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 0.95,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/konrad-laimer.svg",
-    "jerseyNo": 27,
-    "position": "右后卫/中场",
-    "players": [
-      "Konrad Laimer",
-      "康拉德·莱默尔"
-    ],
-    "photoPosition": "54% 20%"
-  },
-  {
-    "cardNo": 102,
-    "code": "FCB-102",
+    "cardNo": 100,
+    "code": "FCB-100",
     "series": "squad",
     "title": "KIM MIN-JAE",
     "subtitle": "#3 · CB · FC BAYERN",
     "subject": "Kim Min-jae",
     "description": "作风硬朗的亚洲顶级中卫，正面拦截果断、对抗强悍，在拜仁高位压迫体系中扛起防守重任。",
-    "photoPath": "/cards/FCB-102.jpg",
+    "photoPath": "/cards/FCB-100.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -4090,14 +4010,14 @@
     "photoPosition": "39% 20%"
   },
   {
-    "cardNo": 103,
-    "code": "FCB-103",
+    "cardNo": 101,
+    "code": "FCB-101",
     "series": "squad",
     "title": "KIM MIN-JAE",
     "subtitle": "#3 · CB · FC BAYERN",
     "subject": "Kim Min-jae",
     "description": "作风硬朗的亚洲顶级中卫，正面拦截果断、对抗强悍，在拜仁高位压迫体系中扛起防守重任。",
-    "photoPath": "/cards/FCB-103.jpg",
+    "photoPath": "/cards/FCB-101.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -4129,14 +4049,14 @@
     "photoPosition": "38% 20%"
   },
   {
-    "cardNo": 104,
-    "code": "FCB-104",
+    "cardNo": 102,
+    "code": "FCB-102",
     "series": "squad",
     "title": "KIM MIN-JAE",
     "subtitle": "#3 · CB · FC BAYERN",
     "subject": "Kim Min-jae",
     "description": "作风硬朗的亚洲顶级中卫，正面拦截果断、对抗强悍，在拜仁高位压迫体系中扛起防守重任。",
-    "photoPath": "/cards/FCB-104.jpg",
+    "photoPath": "/cards/FCB-102.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -4168,14 +4088,14 @@
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 105,
-    "code": "FCB-105",
+    "cardNo": 103,
+    "code": "FCB-103",
     "series": "squad",
     "title": "JOSIP STANIŠIĆ",
     "subtitle": "#44 · DF · FC BAYERN",
     "subject": "Josip Stanišić",
     "description": "慕尼黑本土成长起来的多面手后卫，选位稳健、战术执行力极强，攻防两端皆值得信赖。",
-    "photoPath": "/cards/FCB-105.jpg",
+    "photoPath": "/cards/FCB-103.jpg",
     "photoSource": {
       "provider": "FCBinside / IMAGO Archive",
       "credit": "IMAGO / Editorial Archive",
@@ -4207,14 +4127,14 @@
     "photoPosition": "10% 20%"
   },
   {
-    "cardNo": 106,
-    "code": "FCB-106",
+    "cardNo": 104,
+    "code": "FCB-104",
     "series": "squad",
     "title": "JOSIP STANIŠIĆ",
     "subtitle": "#44 · DF · FC BAYERN",
     "subject": "Josip Stanišić",
     "description": "慕尼黑本土成长起来的多面手后卫，选位稳健、战术执行力极强，攻防两端皆值得信赖。",
-    "photoPath": "/cards/FCB-106.jpg",
+    "photoPath": "/cards/FCB-104.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4246,53 +4166,14 @@
     "photoPosition": "81% 20%"
   },
   {
-    "cardNo": 107,
-    "code": "FCB-107",
-    "series": "squad",
-    "title": "JOSIP STANIŠIĆ",
-    "subtitle": "#44 · DF · FC BAYERN",
-    "subject": "Josip Stanišić",
-    "description": "慕尼黑本土成长起来的多面手后卫，选位稳健、战术执行力极强，攻防两端皆值得信赖。",
-    "photoPath": "/cards/FCB-107.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-23-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/dortmund-bayern-ratings/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-23-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25
-    ],
-    "baseWeight": 0.95,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/josip-stanisic.svg",
-    "jerseyNo": 44,
-    "position": "后卫 DF",
-    "players": [
-      "Josip Stanišić",
-      "约西普·斯塔尼希奇"
-    ],
-    "photoPosition": "51% 20%"
-  },
-  {
-    "cardNo": 108,
-    "code": "FCB-108",
+    "cardNo": 105,
+    "code": "FCB-105",
     "series": "squad",
     "title": "RAPHAËL GUERREIRO",
     "subtitle": "#22 · LB / CM · FC BAYERN",
     "subject": "Raphaël Guerreiro",
     "description": "脚法细腻的左路技术大师，内收组织与外围远射极具威胁，丰富球队阵地战进攻层次。",
-    "photoPath": "/cards/FCB-108.jpg",
+    "photoPath": "/cards/FCB-105.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4324,14 +4205,14 @@
     "photoPosition": "36% 20%"
   },
   {
-    "cardNo": 109,
-    "code": "FCB-109",
+    "cardNo": 106,
+    "code": "FCB-106",
     "series": "squad",
     "title": "RAPHAËL GUERREIRO",
     "subtitle": "#22 · LB / CM · FC BAYERN",
     "subject": "Raphaël Guerreiro",
     "description": "脚法细腻的左路技术大师，内收组织与外围远射极具威胁，丰富球队阵地战进攻层次。",
-    "photoPath": "/cards/FCB-109.jpg",
+    "photoPath": "/cards/FCB-106.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4363,14 +4244,14 @@
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 110,
-    "code": "FCB-110",
+    "cardNo": 107,
+    "code": "FCB-107",
     "series": "squad",
     "title": "RAPHAËL GUERREIRO",
     "subtitle": "#22 · LB / CM · FC BAYERN",
     "subject": "Raphaël Guerreiro",
     "description": "脚法细腻的左路技术大师，内收组织与外围远射极具威胁，丰富球队阵地战进攻层次。",
-    "photoPath": "/cards/FCB-110.jpg",
+    "photoPath": "/cards/FCB-107.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4402,14 +4283,14 @@
     "photoPosition": "39% 20%"
   },
   {
-    "cardNo": 111,
-    "code": "FCB-111",
+    "cardNo": 108,
+    "code": "FCB-108",
     "series": "squad",
     "title": "NICOLAS JACKSON",
     "subtitle": "#11 · FW · FC BAYERN",
     "subject": "Nicolas Jackson",
     "description": "机动性强、冲刺犀利的锋线尖刀，积极跑动拉扯防线，为拜仁前场注入纵深冲击力。",
-    "photoPath": "/cards/FCB-111.jpg",
+    "photoPath": "/cards/FCB-108.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4441,14 +4322,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 112,
-    "code": "FCB-112",
+    "cardNo": 109,
+    "code": "FCB-109",
     "series": "squad",
     "title": "HIROKI ITO",
     "subtitle": "#21 · DF · FC BAYERN",
     "subject": "Hiroki Ito",
     "description": "左脚出球精准的日本国脚后卫，兼顾中卫与左后卫职责，防守冷静沉稳。",
-    "photoPath": "/cards/FCB-112.jpg",
+    "photoPath": "/cards/FCB-109.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4480,14 +4361,14 @@
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 113,
-    "code": "FCB-113",
+    "cardNo": 110,
+    "code": "FCB-110",
     "series": "squad",
     "title": "SVEN ULREICH",
     "subtitle": "#26 · GK · FC BAYERN",
     "subject": "Sven Ulreich",
     "description": "拜仁阵中最可靠的资深门将，多年来始终以高度职业精神守护球队最后一道防线。",
-    "photoPath": "/cards/FCB-113.jpg",
+    "photoPath": "/cards/FCB-110.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -4519,20 +4400,20 @@
     "photoPosition": "44% 20%"
   },
   {
-    "cardNo": 114,
-    "code": "FCB-114",
+    "cardNo": 111,
+    "code": "FCB-111",
     "series": "squad",
     "title": "SVEN ULREICH",
     "subtitle": "#26 · GK · FC BAYERN",
     "subject": "Sven Ulreich",
     "description": "拜仁阵中最可靠的资深门将，多年来始终以高度职业精神守护球队最后一道防线。",
-    "photoPath": "/cards/FCB-114.jpg",
+    "photoPath": "/cards/FCB-111.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Getty Images / Editorial Archive",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2018/03/FBL-GER-CUP-LEIPZIG-BAYERN-MUNICH.jpg",
-      "originPage": "https://miasanrot.de/2018-vorschau-leipzig-fcbayern/fbl-ger-cup-leipzig-bayern-munich/",
-      "licenseOrNote": "Editorial Match Photography · PRO:FBL-GER-CUP-LEIPZIG-BAYERN-MUNICH.jpg"
+      "provider": "FCBinside / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/12/imago1086646959h-1024x683-1.jpg",
+      "originPage": "https://fcbinside.com/2026/12/02/another-setback-for-bayern-urbig-may-miss-the-match-against-paderborn/fc-bayern-munich-v-hertha-bsc-round-of-16-dfb-pokal-4/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1086646959h-1024x683-1.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -4555,23 +4436,23 @@
       "Sven Ulreich",
       "斯文·乌尔赖希"
     ],
-    "photoPosition": "47% 20%"
+    "photoPosition": "73% 20%"
   },
   {
-    "cardNo": 115,
-    "code": "FCB-115",
+    "cardNo": 112,
+    "code": "FCB-112",
     "series": "squad",
     "title": "VINCENT KOMPANY",
     "subtitle": "HEAD COACH · FC BAYERN",
     "subject": "Vincent Kompany",
     "description": "拜仁慕尼黑主教练，以极具侵略性的高位压迫与流畅进攻足球率队豪取 2025–26 赛季国内双冠王。",
-    "photoPath": "/cards/FCB-115.jpg",
+    "photoPath": "/cards/FCB-112.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Stuart Franklin/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/05/rb-leipzig-v-fc-bayern-munchen-bundesliga-2.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-vincent-kompany-bundesliga-fazit-analyse/rb-leipzig-v-fc-bayern-muenchen-bundesliga-7/",
-      "licenseOrNote": "Editorial Match Photography · PRO:rb-leipzig-v-fc-bayern-munchen-bundesliga-2.jpg"
+      "provider": "FCBinside / IMAGO Archive",
+      "credit": "IMAGO / Editorial Archive",
+      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/06/imago1078205318-1024x683-1.jpg",
+      "originPage": "https://fcbinside.com/2026/06/17/saibari-on-fc-bayern-kompany-fought-for-the-transfer-until-the-very-end/dfb-pokal-finale-2026-in-berlinspiel-fc-bayern-muenchen-vfb-stuttgart-3-0am-23-05-2026-in-berlin-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:imago1078205318-1024x683-1.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -4595,23 +4476,23 @@
       "Vincent Kompany",
       "文森特·孔帕尼"
     ],
-    "photoPosition": "20% 20%"
+    "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 116,
-    "code": "FCB-116",
+    "cardNo": 113,
+    "code": "FCB-113",
     "series": "squad",
     "title": "VINCENT KOMPANY",
     "subtitle": "HEAD COACH · FC BAYERN",
     "subject": "Vincent Kompany",
     "description": "拜仁慕尼黑主教练，以极具侵略性的高位压迫与流畅进攻足球率队豪取 2025–26 赛季国内双冠王。",
-    "photoPath": "/cards/FCB-116.jpg",
+    "photoPath": "/cards/FCB-113.jpg",
     "photoSource": {
-      "provider": "FCBinside / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.com/wp-content/uploads/2026/06/imago1078205318-1024x683-1.jpg",
-      "originPage": "https://fcbinside.com/2026/06/17/saibari-on-fc-bayern-kompany-fought-for-the-transfer-until-the-very-end/dfb-pokal-finale-2026-in-berlinspiel-fc-bayern-muenchen-vfb-stuttgart-3-0am-23-05-2026-in-berlin-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1078205318-1024x683-1.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-2-scaled-e1778139462280.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/kompany-game-deciding-moment-bayern-elimination-psg/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-2-scaled-e1778139462280.jpg"
     },
     "isSpecialTheme": false,
     "availableParallels": [
@@ -4634,137 +4515,17 @@
       "Vincent Kompany",
       "文森特·孔帕尼"
     ],
-    "photoPosition": "45% 20%"
-  },
-  {
-    "cardNo": 117,
-    "code": "FCB-117",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-117.jpg",
-    "photoSource": {
-      "provider": "FCBinside DE / IMAGO Archive",
-      "credit": "IMAGO / Editorial Archive",
-      "sourceUrl": "https://fcbinside.de/wp-content/uploads/2025/05/imago1061883236-1.jpg",
-      "originPage": "https://fcbinside.de/2025/05/10/eine-bayern-legende-sagt-servus-der-mueller-abschied-im-liveticker/fc-bayern-muenchen-v-borussia-moenchengladbach-bundesliga-37/",
-      "licenseOrNote": "Editorial Match Photography · PRO:imago1061883236-1.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "11% 20%"
-  },
-  {
-    "cardNo": 118,
-    "code": "FCB-118",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-118.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Ian MacNicol/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/what-joshua-kimmich-said-to-harry-kane-prior-to-match-winning-goal-against-celtic/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-1-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "40% 20%"
-  },
-  {
-    "cardNo": 119,
-    "code": "FCB-119",
-    "series": "squad",
-    "title": "HARRY KANE",
-    "subtitle": "#9 · FW · FC BAYERN",
-    "subject": "Harry Kane",
-    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-119.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/player-ratings-celtic-1-2-bayern-munich-harry-kane-scores-in-crucial-win-at-parkhead/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:celtic-fc-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-knockout-play-off-first-leg-scaled.jpg"
-    },
-    "isSpecialTheme": false,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 1.35,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "jerseyNo": 9,
-    "position": "前锋 ST",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 120,
-    "code": "FCB-120",
+    "cardNo": 114,
+    "code": "FCB-114",
     "series": "squad",
     "title": "HARRY KANE",
     "subtitle": "#9 · FW · FC BAYERN",
     "subject": "Harry Kane",
     "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
-    "photoPath": "/cards/FCB-120.jpg",
+    "photoPath": "/cards/FCB-114.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Adam Pretty/Getty Images",
@@ -4795,6 +4556,246 @@
       "哈里·凯恩"
     ],
     "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 115,
+    "code": "FCB-115",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-115.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-holstein-kiel-bundesliga-2-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-v-werder-bremen-predicted-xis-rotation-for-vincent-kompany/fc-bayern-munchen-v-holstein-kiel-bundesliga-5/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-holstein-kiel-bundesliga-2-1-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "53% 20%"
+  },
+  {
+    "cardNo": 116,
+    "code": "FCB-116",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-116.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-10-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/no-musiala-magic-gladbachs-lack-of-pace-and-more-three-things-we-learned-as-bayern-munich-overcame-borussia-monchengladbach/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-10-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "34% 20%"
+  },
+  {
+    "cardNo": 117,
+    "code": "FCB-117",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-117.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-2-3-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bayern-munich-harry-kane-real-madrid-champions-league/fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-20/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-2-3-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "67% 20%"
+  },
+  {
+    "cardNo": 118,
+    "code": "FCB-118",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-118.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/sv-werder-bremen-v-fc-bayern-munchen-bundesliga-18-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bayern-munich-harry-kane-sidelined-bundesliga/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:sv-werder-bremen-v-fc-bayern-munchen-bundesliga-18-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "24% 20%"
+  },
+  {
+    "cardNo": 119,
+    "code": "FCB-119",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-119.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/hamburger-sv-v-fc-bayern-munchen-bundesliga-2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/kane-bayern-munich-hoffenheim/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:hamburger-sv-v-fc-bayern-munchen-bundesliga-2-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "54% 20%"
+  },
+  {
+    "cardNo": 120,
+    "code": "FCB-120",
+    "series": "squad",
+    "title": "HARRY KANE",
+    "subtitle": "#9 · FW · FC BAYERN",
+    "subject": "Harry Kane",
+    "description": "拜仁慕尼黑锋线核心与头号射手。2025–26 赛季率队以单季 122 球的德甲纪录斩获第 35 座联赛冠军并加冕德国杯，禁区终结、回撤策应与点球主罚均属世界顶级。",
+    "photoPath": "/cards/FCB-120.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/rb-leipzig-v-fc-bayern-munchen-bundesliga-21-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/harry-kane-extension/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:rb-leipzig-v-fc-bayern-munchen-bundesliga-21-scaled.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "jerseyNo": 9,
+    "position": "前锋 ST",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "56% 20%"
   },
   {
     "cardNo": 121,
@@ -4847,17 +4848,17 @@
     "cardNo": 122,
     "code": "FCB-122",
     "series": "moments",
-    "title": "迪亚斯超级杯首球",
-    "subtitle": "2025-08-16 · 2025 弗朗茨·贝肯鲍尔超级杯",
-    "subject": "斯图加特",
-    "description": "2025-08-16 2025 弗朗茨·贝肯鲍尔超级杯对阵斯图加特（2–1（夺冠））。路易斯·迪亚斯在斯图加特超级杯破门建功，助拜仁夺得赛季首冠。",
+    "title": "国家德比制胜怒吼",
+    "subtitle": "2026-02-28 · 2025–26 德甲国家德比",
+    "subject": "多特蒙德",
+    "description": "2026-02-28 2025–26 德甲国家德比对阵多特蒙德（3–2（客胜））。基米希在威斯特法伦球场打入反超第三球后激情怒吼庆祝，国家德比客场带走三分。",
     "photoPath": "/cards/FCB-122.jpg",
     "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Daniela Porcelli/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/08/vfb-stuttgart-v-fc-bayern-munchen-franz-beckenbauer-supercup-2025-2-scaled.jpg",
-      "originPage": "https://miasanrot.de/roundtable-saisonbeginn-fc-bayern/vfb-stuttgart-v-fc-bayern-muenchen-franz-beckenbauer-supercup-2025-4/",
-      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-franz-beckenbauer-supercup-2025-2-scaled.jpg"
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-23-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/dortmund-bayern-ratings/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-23-scaled.jpg"
     },
     "isSpecialTheme": true,
     "availableParallels": [
@@ -4876,18 +4877,18 @@
     "supportsAuto": true,
     "supportsRelic": true,
     "relicStyle": "home_red",
-    "signaturePath": "/signatures/luis-diaz.svg",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "Luis Díaz"
+      "Joshua Kimmich"
     ],
     "matchMeta": {
-      "date": "2025-08-16",
-      "competition": "2025 弗朗茨·贝肯鲍尔超级杯",
-      "opponent": "斯图加特",
-      "score": "2–1（夺冠）",
-      "event": "路易斯·迪亚斯在斯图加特超级杯破门建功，助拜仁夺得赛季首冠"
+      "date": "2026-02-28",
+      "competition": "2025–26 德甲国家德比",
+      "opponent": "多特蒙德",
+      "score": "3–2（客胜）",
+      "event": "基米希在威斯特法伦球场打入反超第三球后激情怒吼庆祝，国家德比客场带走三分"
     },
-    "photoPosition": "58% 20%"
+    "photoPosition": "51% 20%"
   },
   {
     "cardNo": 123,
@@ -5263,11 +5264,146 @@
     "cardNo": 131,
     "code": "FCB-131",
     "series": "moments",
+    "title": "激战巴黎圣日耳曼时刻",
+    "subtitle": "2026-05-13 · UEFA CHAMPIONS LEAGUE",
+    "subject": "巴黎圣日耳曼",
+    "description": "2026-05-13 欧冠联赛对阵巴黎圣日耳曼，曼努埃尔·诺伊尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
+    "photoPath": "/cards/FCB-131.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-4-scaled-e1778660200506.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/could-manuel-neuer-play-for-germany-at-the-world-cup/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-4-scaled-e1778660200506.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "players": [
+      "Manuel Neuer"
+    ],
+    "matchMeta": {
+      "date": "2026-05-13",
+      "competition": "欧冠联赛",
+      "opponent": "巴黎圣日耳曼",
+      "score": "Topps NOW 比赛高光",
+      "event": "曼努埃尔·诺伊尔全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
+    },
+    "photoPosition": "41% 20%"
+  },
+  {
+    "cardNo": 132,
+    "code": "FCB-132",
+    "series": "moments",
+    "title": "激战巴黎圣日耳曼时刻",
+    "subtitle": "2026-04-30 · UEFA CHAMPIONS LEAGUE",
+    "subject": "巴黎圣日耳曼",
+    "description": "2026-04-30 欧冠联赛对阵巴黎圣日耳曼，曼努埃尔·诺伊尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
+    "photoPath": "/cards/FCB-132.jpg",
+    "photoSource": {
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-3-1-scaled-e1777563895263.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-manuel-neuer-psg-leistung-zukunft/paris-saint-germain-v-fc-bayern-muenchen-uefa-champions-league-2025-26-semi-final-first-leg-6/",
+      "licenseOrNote": "Editorial Match Photography · PRO:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-3-1-scaled-e1777563895263.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "players": [
+      "Manuel Neuer"
+    ],
+    "matchMeta": {
+      "date": "2026-04-30",
+      "competition": "欧冠联赛",
+      "opponent": "巴黎圣日耳曼",
+      "score": "Topps NOW 比赛高光",
+      "event": "曼努埃尔·诺伊尔全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
+    },
+    "photoPosition": "39% 20%"
+  },
+  {
+    "cardNo": 133,
+    "code": "FCB-133",
+    "series": "moments",
+    "title": "激战巴黎圣日耳曼时刻",
+    "subtitle": "2026-04-28 · UEFA CHAMPIONS LEAGUE",
+    "subject": "巴黎圣日耳曼",
+    "description": "2026-04-28 欧冠联赛对阵巴黎圣日耳曼，迈克尔·奥利塞在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
+    "photoPath": "/cards/FCB-133.jpg",
+    "photoSource": {
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2026/04/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-1-scaled.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-psg-cl-3-dinge-die-auffielen/paris-saint-germain-v-fc-bayern-muenchen-uefa-champions-league-2025-26-semi-final-first-leg-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-semi-final-first-leg-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/michael-olise.svg",
+    "players": [
+      "Michael Olise"
+    ],
+    "matchMeta": {
+      "date": "2026-04-28",
+      "competition": "欧冠联赛",
+      "opponent": "巴黎圣日耳曼",
+      "score": "Topps NOW 比赛高光",
+      "event": "迈克尔·奥利塞全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
+    },
+    "photoPosition": "60% 20%"
+  },
+  {
+    "cardNo": 134,
+    "code": "FCB-134",
+    "series": "moments",
     "title": "卡尔攻破弗赖堡",
     "subtitle": "2026-04-04 · BUNDESLIGA",
     "subject": "弗赖堡",
     "description": "2026-04-04 德甲联赛对阵弗赖堡，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-131.jpg",
+    "photoPath": "/cards/FCB-134.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5305,14 +5441,59 @@
     "photoPosition": "65% 20%"
   },
   {
-    "cardNo": 132,
-    "code": "FCB-132",
+    "cardNo": 135,
+    "code": "FCB-135",
+    "series": "moments",
+    "title": "迪亚斯攻破亚特兰大",
+    "subtitle": "2026-03-20 · UEFA CHAMPIONS LEAGUE",
+    "subject": "亚特兰大",
+    "description": "2026-03-20 欧冠联赛对阵亚特兰大，路易斯·迪亚斯在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
+    "photoPath": "/cards/FCB-135.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bayern-munich-vs-union-berlin-team-news-and-predicted-line-up/fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-2/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-atalanta-bc-uefa-champions-league-2025-26-round-of-16-second-leg-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Luis Diaz"
+    ],
+    "matchMeta": {
+      "date": "2026-03-20",
+      "competition": "欧冠联赛",
+      "opponent": "亚特兰大",
+      "score": "Topps NOW 比赛高光",
+      "event": "路易斯·迪亚斯破门得分并振臂庆祝，点燃赛场红白浪潮"
+    },
+    "photoPosition": "59% 20%"
+  },
+  {
+    "cardNo": 136,
+    "code": "FCB-136",
     "series": "moments",
     "title": "卡尔攻破科隆",
     "subtitle": "2026-02-22 · BUNDESLIGA",
     "subject": "科隆",
     "description": "2026-02-22 德甲联赛对阵科隆，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-132.jpg",
+    "photoPath": "/cards/FCB-136.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5350,14 +5531,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 133,
-    "code": "FCB-133",
+    "cardNo": 137,
+    "code": "FCB-137",
     "series": "moments",
     "title": "激战柏林联合高光",
     "subtitle": "2025-12-20 · BUNDESLIGA",
     "subject": "柏林联合",
     "description": "2025-12-20 德甲联赛对阵柏林联合，拜仁全队在场上与队友并肩欢庆胜利瞬间，定格南部之星高燃时刻。",
-    "photoPath": "/cards/FCB-133.jpg",
+    "photoPath": "/cards/FCB-137.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -5392,14 +5573,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 134,
-    "code": "FCB-134",
+    "cardNo": 138,
+    "code": "FCB-138",
     "series": "moments",
     "title": "卡尔破门瞬间",
     "subtitle": "2025-12-09 · UEFA CHAMPIONS LEAGUE",
     "subject": "德甲及欧战劲旅",
     "description": "2025-12-09 欧冠联赛对阵德甲及欧战劲旅，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-134.jpg",
+    "photoPath": "/cards/FCB-138.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5437,14 +5618,14 @@
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 135,
-    "code": "FCB-135",
+    "cardNo": 139,
+    "code": "FCB-139",
     "series": "moments",
     "title": "卡尔攻破布鲁日",
     "subtitle": "2025-11-12 · UEFA CHAMPIONS LEAGUE",
     "subject": "布鲁日",
     "description": "2025-11-12 欧冠联赛对阵布鲁日，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-135.jpg",
+    "photoPath": "/cards/FCB-139.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -5482,14 +5663,14 @@
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 136,
-    "code": "FCB-136",
+    "cardNo": 140,
+    "code": "FCB-140",
     "series": "moments",
     "title": "卡尔攻破门兴",
     "subtitle": "2025-10-25 · BUNDESLIGA",
     "subject": "门兴",
     "description": "2025-10-25 德甲联赛对阵门兴，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-136.jpg",
+    "photoPath": "/cards/FCB-140.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5527,14 +5708,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 137,
-    "code": "FCB-137",
+    "cardNo": 141,
+    "code": "FCB-141",
     "series": "moments",
     "title": "卡尔攻破布鲁日",
     "subtitle": "2025-10-24 · UEFA CHAMPIONS LEAGUE",
     "subject": "布鲁日",
     "description": "2025-10-24 欧冠联赛对阵布鲁日，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-137.jpg",
+    "photoPath": "/cards/FCB-141.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -5572,14 +5753,14 @@
     "photoPosition": "32% 20%"
   },
   {
-    "cardNo": 138,
-    "code": "FCB-138",
+    "cardNo": 142,
+    "code": "FCB-142",
     "series": "moments",
     "title": "卡尔攻破布鲁日",
     "subtitle": "2025-10-23 · UEFA CHAMPIONS LEAGUE",
     "subject": "布鲁日",
     "description": "2025-10-23 欧冠联赛对阵布鲁日，伦纳特·卡尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-138.jpg",
+    "photoPath": "/cards/FCB-142.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5617,14 +5798,14 @@
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 139,
-    "code": "FCB-139",
+    "cardNo": 143,
+    "code": "FCB-143",
     "series": "moments",
     "title": "激战沃尔夫斯堡时刻",
     "subtitle": "2025-09-22 · BUNDESLIGA",
     "subject": "沃尔夫斯堡",
     "description": "2025-09-22 德甲联赛对阵沃尔夫斯堡，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-139.jpg",
+    "photoPath": "/cards/FCB-143.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alex Grimm/Bongarts/Getty Images",
@@ -5659,20 +5840,20 @@
     "photoPosition": "75% 20%"
   },
   {
-    "cardNo": 140,
-    "code": "FCB-140",
+    "cardNo": 144,
+    "code": "FCB-144",
     "series": "moments",
-    "title": "激战云达不莱梅时刻",
-    "subtitle": "2026-02-18 · BUNDESLIGA",
-    "subject": "云达不莱梅",
-    "description": "2026-02-18 德甲联赛对阵云达不莱梅，路易斯·迪亚斯在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-140.jpg",
+    "title": "激战斯图加特时刻",
+    "subtitle": "2025-12-09 · BUNDESLIGA",
+    "subject": "斯图加特",
+    "description": "2025-12-09 德甲联赛对阵斯图加特，哈里·凯恩在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
+    "photoPath": "/cards/FCB-144.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/sv-werder-bremen-v-fc-bayern-munchen-bundesliga-1-5-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/diaz-bayern-join/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:sv-werder-bremen-v-fc-bayern-munchen-bundesliga-1-5-scaled.jpg"
+      "credit": "Alex Grimm/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-2-3-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/preview-bayern-munich-vs-sporting-cp-team-news-boost-for-bayern-as-sporting-face-multiple-injuries/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-29/",
+      "licenseOrNote": "Editorial Match Photography · PRO:vfb-stuttgart-v-fc-bayern-munchen-bundesliga-2-3-scaled.jpg"
     },
     "isSpecialTheme": true,
     "availableParallels": [
@@ -5687,31 +5868,31 @@
       5
     ],
     "baseWeight": 1.0,
-    "supportsAuto": false,
+    "supportsAuto": true,
     "supportsRelic": true,
-    "relicStyle": "home_red",
+    "relicStyle": "gold_patch",
     "signaturePath": "/signatures/harry-kane.svg",
     "players": [
-      "Luis Diaz"
+      "Harry Kane"
     ],
     "matchMeta": {
-      "date": "2026-02-18",
+      "date": "2025-12-09",
       "competition": "德甲联赛",
-      "opponent": "云达不莱梅",
+      "opponent": "斯图加特",
       "score": "Topps NOW 比赛高光",
-      "event": "路易斯·迪亚斯全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
+      "event": "哈里·凯恩全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
     },
-    "photoPosition": "49% 20%"
+    "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 141,
-    "code": "FCB-141",
+    "cardNo": 145,
+    "code": "FCB-145",
     "series": "moments",
     "title": "激战汉堡时刻",
     "subtitle": "2025-09-13 · BUNDESLIGA",
     "subject": "汉堡",
     "description": "2025-09-13 德甲联赛对阵汉堡，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-141.jpg",
+    "photoPath": "/cards/FCB-145.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5746,14 +5927,14 @@
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 142,
-    "code": "FCB-142",
+    "cardNo": 146,
+    "code": "FCB-146",
     "series": "moments",
     "title": "激战斯图加特时刻",
     "subtitle": "2025-08-14 · BUNDESLIGA",
     "subject": "斯图加特",
     "description": "2025-08-14 德甲联赛对阵斯图加特，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-142.jpg",
+    "photoPath": "/cards/FCB-146.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5788,14 +5969,14 @@
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 143,
-    "code": "FCB-143",
+    "cardNo": 147,
+    "code": "FCB-147",
     "series": "moments",
     "title": "激战顿涅茨克矿工高光",
     "subtitle": "2025-07-08 · UEFA CHAMPIONS LEAGUE",
     "subject": "顿涅茨克矿工",
     "description": "2025-07-08 欧冠联赛对阵顿涅茨克矿工，拜仁全队在场上与队友并肩欢庆胜利瞬间，定格南部之星高燃时刻。",
-    "photoPath": "/cards/FCB-143.jpg",
+    "photoPath": "/cards/FCB-147.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5830,14 +6011,104 @@
     "photoPosition": "39% 20%"
   },
   {
-    "cardNo": 144,
-    "code": "FCB-144",
+    "cardNo": 148,
+    "code": "FCB-148",
+    "series": "moments",
+    "title": "激战多特蒙德时刻",
+    "subtitle": "2026-01-09 · UEFA CHAMPIONS LEAGUE",
+    "subject": "多特蒙德",
+    "description": "2026-01-09 欧冠联赛对阵多特蒙德，路易斯·迪亚斯在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
+    "photoPath": "/cards/FCB-148.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-4-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/dortmund-attempt-stankovic/fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-8/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-4-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Luis Diaz"
+    ],
+    "matchMeta": {
+      "date": "2026-01-09",
+      "competition": "欧冠联赛",
+      "opponent": "多特蒙德",
+      "score": "Topps NOW 比赛高光",
+      "event": "路易斯·迪亚斯全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
+    },
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 149,
+    "code": "FCB-149",
+    "series": "moments",
+    "title": "基米希攻破霍芬海姆",
+    "subtitle": "2025-05-17 · BUNDESLIGA",
+    "subject": "霍芬海姆",
+    "description": "2025-05-17 德甲联赛对阵霍芬海姆，约书亚·基米希在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
+    "photoPath": "/cards/FCB-149.jpg",
+    "photoSource": {
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Alex Grimm/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/05/tsg-1899-hoffenheim-v-fc-bayern-munchen-bundesliga.jpg",
+      "originPage": "https://miasanrot.de/kein-ibiza-kater-fc-bayern-zerpfluckt-hoffenheim/tsg-1899-hoffenheim-v-fc-bayern-muenchen-bundesliga-4/",
+      "licenseOrNote": "Editorial Match Photography · PRO:tsg-1899-hoffenheim-v-fc-bayern-munchen-bundesliga.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
+    "players": [
+      "Joshua Kimmich"
+    ],
+    "matchMeta": {
+      "date": "2025-05-17",
+      "competition": "德甲联赛",
+      "opponent": "霍芬海姆",
+      "score": "Topps NOW 比赛高光",
+      "event": "约书亚·基米希破门得分并振臂庆祝，点燃赛场红白浪潮"
+    },
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 150,
+    "code": "FCB-150",
     "series": "moments",
     "title": "戴尔攻破美因茨",
     "subtitle": "2025-04-30 · BUNDESLIGA",
     "subject": "美因茨",
     "description": "2025-04-30 德甲联赛对阵美因茨，埃里克·戴尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-144.jpg",
+    "photoPath": "/cards/FCB-150.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5875,14 +6146,14 @@
     "photoPosition": "52% 20%"
   },
   {
-    "cardNo": 145,
-    "code": "FCB-145",
+    "cardNo": 151,
+    "code": "FCB-151",
     "series": "moments",
     "title": "萨内攻破圣保利",
     "subtitle": "2025-04-10 · BUNDESLIGA",
     "subject": "圣保利",
     "description": "2025-04-10 德甲联赛对阵圣保利，勒鲁瓦·萨内在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-145.jpg",
+    "photoPath": "/cards/FCB-151.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5920,14 +6191,14 @@
     "photoPosition": "37% 20%"
   },
   {
-    "cardNo": 146,
-    "code": "FCB-146",
+    "cardNo": 152,
+    "code": "FCB-152",
     "series": "moments",
     "title": "萨内攻破圣保利",
     "subtitle": "2025-04-04 · BUNDESLIGA",
     "subject": "圣保利",
     "description": "2025-04-04 德甲联赛对阵圣保利，勒鲁瓦·萨内在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-146.jpg",
+    "photoPath": "/cards/FCB-152.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -5965,14 +6236,14 @@
     "photoPosition": "70% 20%"
   },
   {
-    "cardNo": 147,
-    "code": "FCB-147",
+    "cardNo": 153,
+    "code": "FCB-153",
     "series": "moments",
     "title": "科曼攻破斯图加特",
     "subtitle": "2025-02-28 · BUNDESLIGA",
     "subject": "斯图加特",
     "description": "2025-02-28 德甲联赛对阵斯图加特，金斯利·科曼在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-147.jpg",
+    "photoPath": "/cards/FCB-153.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6010,104 +6281,14 @@
     "photoPosition": "44% 20%"
   },
   {
-    "cardNo": 148,
-    "code": "FCB-148",
-    "series": "moments",
-    "title": "凯恩攻破荷尔斯泰因基",
-    "subtitle": "2025-02-06 · BUNDESLIGA",
-    "subject": "荷尔斯泰因基尔",
-    "description": "2025-02-06 德甲联赛对阵荷尔斯泰因基尔，哈里·凯恩在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-148.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-holstein-kiel-bundesliga-2-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-v-werder-bremen-predicted-xis-rotation-for-vincent-kompany/fc-bayern-munchen-v-holstein-kiel-bundesliga-5/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-holstein-kiel-bundesliga-2-1-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Harry Kane"
-    ],
-    "matchMeta": {
-      "date": "2025-02-06",
-      "competition": "德甲联赛",
-      "opponent": "荷尔斯泰因基尔",
-      "score": "Topps NOW 比赛高光",
-      "event": "哈里·凯恩破门得分并振臂庆祝，点燃赛场红白浪潮"
-    },
-    "photoPosition": "53% 20%"
-  },
-  {
-    "cardNo": 149,
-    "code": "FCB-149",
-    "series": "moments",
-    "title": "凯恩攻破门兴",
-    "subtitle": "2025-01-11 · BUNDESLIGA",
-    "subject": "门兴",
-    "description": "2025-01-11 德甲联赛对阵门兴，哈里·凯恩在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-149.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-10-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/no-musiala-magic-gladbachs-lack-of-pace-and-more-three-things-we-learned-as-bayern-munich-overcame-borussia-monchengladbach/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-10-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Harry Kane"
-    ],
-    "matchMeta": {
-      "date": "2025-01-11",
-      "competition": "德甲联赛",
-      "opponent": "门兴",
-      "score": "Topps NOW 比赛高光",
-      "event": "哈里·凯恩破门得分并振臂庆祝，点燃赛场红白浪潮"
-    },
-    "photoPosition": "34% 20%"
-  },
-  {
-    "cardNo": 150,
-    "code": "FCB-150",
+    "cardNo": 154,
+    "code": "FCB-154",
     "series": "moments",
     "title": "激战RB莱比锡高光",
     "subtitle": "2024-12-17 · BUNDESLIGA",
     "subject": "RB莱比锡",
     "description": "2024-12-17 德甲联赛对阵RB莱比锡，拜仁全队在场上与队友并肩欢庆胜利瞬间，定格南部之星高燃时刻。",
-    "photoPath": "/cards/FCB-150.jpg",
+    "photoPath": "/cards/FCB-154.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Boris Streubel/Bongarts/Getty Images",
@@ -6142,14 +6323,14 @@
     "photoPosition": "51% 20%"
   },
   {
-    "cardNo": 151,
-    "code": "FCB-151",
+    "cardNo": 155,
+    "code": "FCB-155",
     "series": "moments",
     "title": "拜仁全队破门瞬间",
     "subtitle": "2024-12-09 · UEFA CHAMPIONS LEAGUE",
     "subject": "德甲及欧战劲旅",
     "description": "2024-12-09 欧冠联赛对阵德甲及欧战劲旅，拜仁全队在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
-    "photoPath": "/cards/FCB-151.jpg",
+    "photoPath": "/cards/FCB-155.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alex Livesey/Getty Images",
@@ -6184,14 +6365,59 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 152,
-    "code": "FCB-152",
+    "cardNo": 156,
+    "code": "FCB-156",
+    "series": "moments",
+    "title": "诺伊尔攻破巴塞罗那",
+    "subtitle": "2024-10-30 · UEFA CHAMPIONS LEAGUE",
+    "subject": "巴塞罗那",
+    "description": "2024-10-30 欧冠联赛对阵巴塞罗那，曼努埃尔·诺伊尔在场上破门得分并振臂庆祝，点燃赛场红白浪潮。",
+    "photoPath": "/cards/FCB-156.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "David Ramos/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-4-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/bayern-munichs-manuel-neuer-experiencing-the-worst-season-of-his-career/fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-7/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-4-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "players": [
+      "Manuel Neuer"
+    ],
+    "matchMeta": {
+      "date": "2024-10-30",
+      "competition": "欧冠联赛",
+      "opponent": "巴塞罗那",
+      "score": "Topps NOW 比赛高光",
+      "event": "曼努埃尔·诺伊尔破门得分并振臂庆祝，点燃赛场红白浪潮"
+    },
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 157,
+    "code": "FCB-157",
     "series": "moments",
     "title": "激战巴塞罗那时刻",
     "subtitle": "2024-09-01 · UEFA CHAMPIONS LEAGUE",
     "subject": "巴塞罗那",
     "description": "2024-09-01 欧冠联赛对阵巴塞罗那，托马斯·穆勒在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-152.jpg",
+    "photoPath": "/cards/FCB-157.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Getty Images / Editorial Archive",
@@ -6229,14 +6455,14 @@
     "photoPosition": "41% 20%"
   },
   {
-    "cardNo": 153,
-    "code": "FCB-153",
+    "cardNo": 158,
+    "code": "FCB-158",
     "series": "moments",
     "title": "激战皇家马德里时刻",
     "subtitle": "2026-04-18 · UEFA CHAMPIONS LEAGUE",
     "subject": "皇家马德里",
     "description": "2026-04-18 欧冠联赛对阵皇家马德里，曼努埃尔·诺伊尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-153.jpg",
+    "photoPath": "/cards/FCB-158.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Adam Pretty/Getty Images",
@@ -6274,14 +6500,14 @@
     "photoPosition": "33% 20%"
   },
   {
-    "cardNo": 154,
-    "code": "FCB-154",
+    "cardNo": 159,
+    "code": "FCB-159",
     "series": "moments",
     "title": "激战国际米兰时刻",
     "subtitle": "2026-04-14 · UEFA CHAMPIONS LEAGUE",
     "subject": "国际米兰",
     "description": "2026-04-14 欧冠联赛对阵国际米兰，托马斯·穆勒在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-154.jpg",
+    "photoPath": "/cards/FCB-159.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexandra Beier/Bongarts/Getty Images",
@@ -6319,59 +6545,14 @@
     "photoPosition": "36% 20%"
   },
   {
-    "cardNo": 155,
-    "code": "FCB-155",
-    "series": "moments",
-    "title": "激战皇家马德里时刻",
-    "subtitle": "2026-04-08 · UEFA CHAMPIONS LEAGUE",
-    "subject": "皇家马德里",
-    "description": "2026-04-08 欧冠联赛对阵皇家马德里，曼努埃尔·诺伊尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-155.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/real-madrid-cf-v-fc-bayern-munchen-uefa-champions-league-2025-26-quarter-final-first-leg-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/neuer-real-madrid-bayern-future/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:real-madrid-cf-v-fc-bayern-munchen-uefa-champions-league-2025-26-quarter-final-first-leg-1-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/manuel-neuer.svg",
-    "players": [
-      "Manuel Neuer"
-    ],
-    "matchMeta": {
-      "date": "2026-04-08",
-      "competition": "欧冠联赛",
-      "opponent": "皇家马德里",
-      "score": "Topps NOW 比赛高光",
-      "event": "曼努埃尔·诺伊尔全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
-    },
-    "photoPosition": "70% 20%"
-  },
-  {
-    "cardNo": 156,
-    "code": "FCB-156",
+    "cardNo": 160,
+    "code": "FCB-160",
     "series": "moments",
     "title": "激战皇家马德里时刻",
     "subtitle": "2026-04-06 · UEFA CHAMPIONS LEAGUE",
     "subject": "皇家马德里",
     "description": "2026-04-06 欧冠联赛对阵皇家马德里，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-156.jpg",
+    "photoPath": "/cards/FCB-160.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Lars Baron/Bongarts/Getty Images",
@@ -6406,14 +6587,14 @@
     "photoPosition": "41% 20%"
   },
   {
-    "cardNo": 157,
-    "code": "FCB-157",
+    "cardNo": 161,
+    "code": "FCB-161",
     "series": "moments",
     "title": "激战云达不莱梅时刻",
     "subtitle": "2026-03-18 · BUNDESLIGA",
     "subject": "云达不莱梅",
     "description": "2026-03-18 德甲联赛对阵云达不莱梅，伦纳特·卡尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-157.jpg",
+    "photoPath": "/cards/FCB-161.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6451,14 +6632,14 @@
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 158,
-    "code": "FCB-158",
+    "cardNo": 162,
+    "code": "FCB-162",
     "series": "moments",
     "title": "激战国际米兰时刻",
     "subtitle": "2026-03-06 · UEFA CHAMPIONS LEAGUE",
     "subject": "国际米兰",
     "description": "2026-03-06 欧冠联赛对阵国际米兰，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-158.jpg",
+    "photoPath": "/cards/FCB-162.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alex Bierens de Haan/Getty Images",
@@ -6493,14 +6674,14 @@
     "photoPosition": "54% 20%"
   },
   {
-    "cardNo": 159,
-    "code": "FCB-159",
+    "cardNo": 163,
+    "code": "FCB-163",
     "series": "moments",
     "title": "激战汉堡时刻",
     "subtitle": "2026-02-05 · BUNDESLIGA",
     "subject": "汉堡",
     "description": "2026-02-05 德甲联赛对阵汉堡，塞尔日·格纳布里在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-159.jpg",
+    "photoPath": "/cards/FCB-163.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6538,14 +6719,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 160,
-    "code": "FCB-160",
+    "cardNo": 164,
+    "code": "FCB-164",
     "series": "moments",
     "title": "25–26 欧冠联赛",
     "subtitle": "2025-12-12 · UEFA CHAMPIONS LEAGUE",
     "subject": "德甲及欧战劲旅",
     "description": "2025-12-12 欧冠联赛对阵德甲及欧战劲旅，达约特·于帕梅卡诺在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-160.jpg",
+    "photoPath": "/cards/FCB-164.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6583,14 +6764,14 @@
     "photoPosition": "55% 20%"
   },
   {
-    "cardNo": 161,
-    "code": "FCB-161",
+    "cardNo": 165,
+    "code": "FCB-165",
     "series": "moments",
     "title": "激战阿森纳时刻",
     "subtitle": "2025-11-28 · UEFA CHAMPIONS LEAGUE",
     "subject": "阿森纳",
     "description": "2025-11-28 欧冠联赛对阵阿森纳，迈克尔·奥利塞在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-161.jpg",
+    "photoPath": "/cards/FCB-165.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Richard Heathcote/Getty Images",
@@ -6628,14 +6809,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 162,
-    "code": "FCB-162",
+    "cardNo": 166,
+    "code": "FCB-166",
     "series": "moments",
     "title": "激战云达不莱梅时刻",
     "subtitle": "2026-02-23 · BUNDESLIGA",
     "subject": "云达不莱梅",
     "description": "2026-02-23 德甲联赛对阵云达不莱梅，伦纳特·卡尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-162.jpg",
+    "photoPath": "/cards/FCB-166.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6673,14 +6854,14 @@
     "photoPosition": "51% 20%"
   },
   {
-    "cardNo": 163,
-    "code": "FCB-163",
+    "cardNo": 167,
+    "code": "FCB-167",
     "series": "moments",
     "title": "激战沃尔夫斯堡时刻",
     "subtitle": "2025-06-13 · BUNDESLIGA",
     "subject": "沃尔夫斯堡",
     "description": "2025-06-13 德甲联赛对阵沃尔夫斯堡，拜仁全队在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-163.jpg",
+    "photoPath": "/cards/FCB-167.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6715,14 +6896,14 @@
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 164,
-    "code": "FCB-164",
+    "cardNo": 168,
+    "code": "FCB-168",
     "series": "moments",
     "title": "凯恩与队友欢庆",
     "subtitle": "2025-04-07 · BUNDESLIGA",
     "subject": "奥格斯堡",
     "description": "2025-04-07 德甲联赛对阵奥格斯堡，哈里·凯恩在场上与队友并肩欢庆胜利瞬间，定格南部之星高燃时刻。",
-    "photoPath": "/cards/FCB-164.jpg",
+    "photoPath": "/cards/FCB-168.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6760,14 +6941,14 @@
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 165,
-    "code": "FCB-165",
+    "cardNo": 169,
+    "code": "FCB-169",
     "series": "moments",
     "title": "穆勒与队友欢庆",
     "subtitle": "2025-04-05 · BUNDESLIGA",
     "subject": "圣保利",
     "description": "2025-04-05 德甲联赛对阵圣保利，托马斯·穆勒在场上与队友并肩欢庆胜利瞬间，定格南部之星高燃时刻。",
-    "photoPath": "/cards/FCB-165.jpg",
+    "photoPath": "/cards/FCB-169.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -6805,14 +6986,14 @@
     "photoPosition": "33% 20%"
   },
   {
-    "cardNo": 166,
-    "code": "FCB-166",
+    "cardNo": 170,
+    "code": "FCB-170",
     "series": "moments",
     "title": "激战弗赖堡时刻",
     "subtitle": "2024-10-15 · BUNDESLIGA",
     "subject": "弗赖堡",
     "description": "2024-10-15 德甲联赛对阵弗赖堡，托马斯·穆勒在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-166.jpg",
+    "photoPath": "/cards/FCB-170.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexander Hassenstein/Getty Images",
@@ -6848,186 +7029,6 @@
       "event": "托马斯·穆勒全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
     },
     "photoPosition": "36% 20%"
-  },
-  {
-    "cardNo": 167,
-    "code": "FCB-167",
-    "series": "moments",
-    "title": "激战弗赖堡时刻",
-    "subtitle": "2024-09-16 · BUNDESLIGA",
-    "subject": "弗赖堡",
-    "description": "2024-09-16 德甲联赛对阵弗赖堡，曼努埃尔·诺伊尔在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-167.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sport-club-freiburg-bundesliga-1-5-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2024/bayern-munich-set-deadline-for-contract-extensions/fc-bayern-munchen-v-sport-club-freiburg-bundesliga-29/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-sport-club-freiburg-bundesliga-1-5-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/manuel-neuer.svg",
-    "players": [
-      "Manuel Neuer"
-    ],
-    "matchMeta": {
-      "date": "2024-09-16",
-      "competition": "德甲联赛",
-      "opponent": "弗赖堡",
-      "score": "Topps NOW 比赛高光",
-      "event": "曼努埃尔·诺伊尔全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
-    },
-    "photoPosition": "46% 20%"
-  },
-  {
-    "cardNo": 168,
-    "code": "FCB-168",
-    "series": "moments",
-    "title": "激战沃尔夫斯堡时刻",
-    "subtitle": "2024-09-01 · BUNDESLIGA",
-    "subject": "沃尔夫斯堡",
-    "description": "2024-09-01 德甲联赛对阵沃尔夫斯堡，托马斯·穆勒在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-168.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Christof STACHE / AFP",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2024/09/fbl-ger-bundesliga-bayern-munich-wolfsburg.jpg",
-      "originPage": "https://miasanrot.de/thomas-muller-710/fbl-ger-bundesliga-bayern-munich-wolfsburg-7/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fbl-ger-bundesliga-bayern-munich-wolfsburg.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": false,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Thomas Mueller"
-    ],
-    "matchMeta": {
-      "date": "2024-09-01",
-      "competition": "德甲联赛",
-      "opponent": "沃尔夫斯堡",
-      "score": "Topps NOW 比赛高光",
-      "event": "托马斯·穆勒全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
-    },
-    "photoPosition": "63% 20%"
-  },
-  {
-    "cardNo": 169,
-    "code": "FCB-169",
-    "series": "moments",
-    "title": "激战凯尔特人时刻",
-    "subtitle": "2025-02-21 · UEFA CHAMPIONS LEAGUE",
-    "subject": "凯尔特人",
-    "description": "2025-02-21 欧冠联赛对阵凯尔特人，达约特·于帕梅卡诺在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-169.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-celtic-fc-uefa-champions-league-2024-25-league-knockout-play-off-second-leg-3-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/dayot-upamecano-wants-release-clause-in-new-bayern-munich-contract/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-celtic-fc-uefa-champions-league-2024-25-league-knockout-play-off-second-leg-3-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/dayot-upamecano.svg",
-    "players": [
-      "Dayot Upamecano"
-    ],
-    "matchMeta": {
-      "date": "2025-02-21",
-      "competition": "欧冠联赛",
-      "opponent": "凯尔特人",
-      "score": "Topps NOW 比赛高光",
-      "event": "达约特·于帕梅卡诺全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
-    },
-    "photoPosition": "54% 20%"
-  },
-  {
-    "cardNo": 170,
-    "code": "FCB-170",
-    "series": "moments",
-    "title": "激战巴黎圣日耳曼时刻",
-    "subtitle": "2024-11-27 · UEFA CHAMPIONS LEAGUE",
-    "subject": "巴黎圣日耳曼",
-    "description": "2024-11-27 欧冠联赛对阵巴黎圣日耳曼，金斯利·科曼在场上全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质。",
-    "photoPath": "/cards/FCB-170.jpg",
-    "photoSource": {
-      "provider": "MiaSanRot / Getty Archive",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2024/11/fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2024-25-league-phase-md5-1.jpg",
-      "originPage": "https://miasanrot.de/fc-bayern-podcast-msr363-fcb-psg/fc-bayern-muenchen-v-paris-saint-germain-uefa-champions-league-2024-25-league-phase-md5-2/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2024-25-league-phase-md5-1.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.0,
-    "supportsAuto": false,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Kingsley Coman"
-    ],
-    "matchMeta": {
-      "date": "2024-11-27",
-      "competition": "欧冠联赛",
-      "opponent": "巴黎圣日耳曼",
-      "score": "Topps NOW 比赛高光",
-      "event": "金斯利·科曼全神贯注投入攻防对抗，展现拜仁慕尼黑的铁血比赛气质"
-    },
-    "photoPosition": "56% 20%"
   },
   {
     "cardNo": 171,
@@ -7681,11 +7682,99 @@
     "cardNo": 187,
     "code": "FCB-187",
     "series": "duos_team",
+    "title": "KANE × KARL",
+    "subtitle": "2026-01-21 · FC BAYERN DUOS",
+    "subject": "Harry Kane × Lennart Karl",
+    "description": "2026-01-21 欧冠联赛赛场实景：哈里·凯恩与伦纳特·卡尔并肩击掌欢庆，展现拜仁前场默契连线。",
+    "photoPath": "/cards/FCB-187.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Adam Pretty/Getty Images",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/ratings-bayern-usg/fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-r-union-saint-gilloise-uefa-champions-league-2025-26-league-phase-md7-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Harry Kane",
+      "Lennart Karl",
+      "Jonathan Tah",
+      "哈里·凯恩",
+      "伦纳特·卡尔",
+      "若纳坦·塔"
+    ],
+    "photoPosition": "46% 20%"
+  },
+  {
+    "cardNo": 188,
+    "code": "FCB-188",
+    "series": "duos_team",
+    "title": "DÍAZ × GORETZKA",
+    "subtitle": "2025-12-22 · FC BAYERN DUOS",
+    "subject": "Luis Diaz × Leon Goretzka",
+    "description": "2025-12-22 德甲联赛赛场实景：路易斯·迪亚斯与莱昂·格雷茨卡并肩击掌欢庆，展现拜仁前场默契连线。",
+    "photoPath": "/cards/FCB-188.jpg",
+    "photoSource": {
+      "provider": "MiaSanRot / Getty Archive",
+      "credit": "Alexander Hassenstein/Getty Images",
+      "sourceUrl": "https://miasanrot.de/wp-content/uploads/2025/12/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-scaled.jpg",
+      "originPage": "https://miasanrot.de/fc-bayern-muenchen-hinrunde-gewinner-verlierer/fc-bayern-muenchen-v-sv-werder-bremen-bundesliga-20/",
+      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Luis Diaz",
+      "Leon Goretzka",
+      "Jonathan Tah",
+      "路易斯·迪亚斯",
+      "莱昂·格雷茨卡",
+      "若纳坦·塔"
+    ],
+    "photoPosition": "37% 20%"
+  },
+  {
+    "cardNo": 189,
+    "code": "FCB-189",
+    "series": "duos_team",
     "title": "GORETZKA & TEAMMATES",
     "subtitle": "2025-12-20 · FC BAYERN TEAM",
     "subject": "Leon Goretzka & Teammates",
     "description": "2025-12-20 德甲联赛高光瞬间：莱昂·格雷茨卡进球后与队友紧握双手共同欢庆胜利。",
-    "photoPath": "/cards/FCB-187.jpg",
+    "photoPath": "/cards/FCB-189.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alexander Hassenstein/Bongarts/Getty Images",
@@ -7718,14 +7807,14 @@
     "photoPosition": "64% 20%"
   },
   {
-    "cardNo": 188,
-    "code": "FCB-188",
+    "cardNo": 190,
+    "code": "FCB-190",
     "series": "duos_team",
     "title": "GNABRY × BISCHOF",
     "subtitle": "2025-11-02 · FC BAYERN DUOS",
     "subject": "Serge Gnabry × Tom Bischof",
     "description": "2025-11-02 德甲联赛赛场实景：塞尔日·格纳布里与汤姆·比朔夫并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-188.jpg",
+    "photoPath": "/cards/FCB-190.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7760,14 +7849,14 @@
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 189,
-    "code": "FCB-189",
+    "cardNo": 191,
+    "code": "FCB-191",
     "series": "duos_team",
     "title": "DÍAZ × KIMMICH",
     "subtitle": "2025-10-25 · FC BAYERN DUOS",
     "subject": "Luis Diaz × Joshua Kimmich",
     "description": "2025-10-25 德甲联赛赛场实景：路易斯·迪亚斯与约书亚·基米希并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-189.jpg",
+    "photoPath": "/cards/FCB-191.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7802,14 +7891,14 @@
     "photoPosition": "69% 20%"
   },
   {
-    "cardNo": 190,
-    "code": "FCB-190",
+    "cardNo": 192,
+    "code": "FCB-192",
     "series": "duos_team",
     "title": "GORETZKA × GUERREIRO",
     "subtitle": "2025-10-25 · FC BAYERN DUOS",
     "subject": "Leon Goretzka × Raphael Guerreiro",
     "description": "2025-10-25 德甲联赛赛场实景：莱昂·格雷茨卡与拉斐尔·格雷罗并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-190.jpg",
+    "photoPath": "/cards/FCB-192.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7844,14 +7933,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 191,
-    "code": "FCB-191",
+    "cardNo": 193,
+    "code": "FCB-193",
     "series": "duos_team",
     "title": "OLISE × PAVLOVIĆ",
     "subtitle": "2025-10-18 · FC BAYERN DUOS",
     "subject": "Michael Olise × Aleksandar Pavlovic",
     "description": "2025-10-18 德甲联赛赛场实景：迈克尔·奥利塞与亚历山大·帕夫洛维奇并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-191.jpg",
+    "photoPath": "/cards/FCB-193.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alex Grimm/Getty Images",
@@ -7886,14 +7975,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 192,
-    "code": "FCB-192",
+    "cardNo": 194,
+    "code": "FCB-194",
     "series": "duos_team",
     "title": "DÍAZ & TEAMMATES",
     "subtitle": "2025-09-13 · FC BAYERN TEAM",
     "subject": "Luis Diaz & Teammates",
     "description": "2025-09-13 德甲联赛高光瞬间：路易斯·迪亚斯进球后与队友紧握双手共同欢庆胜利。",
-    "photoPath": "/cards/FCB-192.jpg",
+    "photoPath": "/cards/FCB-194.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Adam Pretty/Getty Images",
@@ -7926,14 +8015,14 @@
     "photoPosition": "58% 20%"
   },
   {
-    "cardNo": 193,
-    "code": "FCB-193",
+    "cardNo": 195,
+    "code": "FCB-195",
     "series": "duos_team",
     "title": "KANE & TEAMMATES",
     "subtitle": "2025-08-25 · FC BAYERN TEAM",
     "subject": "Harry Kane & Teammates",
     "description": "2025-08-25 德甲联赛高光瞬间：哈里·凯恩进球后与队友紧握双手共同欢庆胜利。",
-    "photoPath": "/cards/FCB-193.jpg",
+    "photoPath": "/cards/FCB-195.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Alex Grimm/Getty Images",
@@ -7966,14 +8055,14 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 194,
-    "code": "FCB-194",
+    "cardNo": 196,
+    "code": "FCB-196",
     "series": "duos_team",
     "title": "KANE × DÍAZ",
     "subtitle": "2025-08-22 · FC BAYERN DUOS",
     "subject": "Harry Kane × Luis Diaz",
     "description": "2025-08-22 德甲联赛赛场实景：哈里·凯恩与路易斯·迪亚斯并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-194.jpg",
+    "photoPath": "/cards/FCB-196.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -8008,14 +8097,14 @@
     "photoPosition": "7% 20%"
   },
   {
-    "cardNo": 195,
-    "code": "FCB-195",
+    "cardNo": 197,
+    "code": "FCB-197",
     "series": "duos_team",
     "title": "KANE × DÍAZ",
     "subtitle": "2025-08-22 · FC BAYERN DUOS",
     "subject": "Harry Kane × Luis Diaz",
     "description": "2025-08-22 德甲联赛赛场实景：哈里·凯恩与路易斯·迪亚斯并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-195.jpg",
+    "photoPath": "/cards/FCB-197.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -8050,14 +8139,14 @@
     "photoPosition": "69% 20%"
   },
   {
-    "cardNo": 196,
-    "code": "FCB-196",
+    "cardNo": 198,
+    "code": "FCB-198",
     "series": "duos_team",
     "title": "DAVIES × STANIŠIĆ",
     "subtitle": "2026-04-28 · FC BAYERN DUOS",
     "subject": "Alphonso Davies × Josip Stanisic",
     "description": "2026-04-28 欧冠联赛赛场实景：阿方索·戴维斯与约西普·斯塔尼希奇并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-196.jpg",
+    "photoPath": "/cards/FCB-198.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Alex Grimm/Getty Images",
@@ -8092,14 +8181,14 @@
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 197,
-    "code": "FCB-197",
+    "cardNo": 199,
+    "code": "FCB-199",
     "series": "duos_team",
     "title": "KANE × KIMMICH",
     "subtitle": "2026-04-08 · FC BAYERN DUOS",
     "subject": "Harry Kane × Joshua Kimmich",
     "description": "2026-04-08 欧冠联赛赛场实景：哈里·凯恩与约书亚·基米希并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-197.jpg",
+    "photoPath": "/cards/FCB-199.jpg",
     "photoSource": {
       "provider": "MiaSanRot / Getty Archive",
       "credit": "Aitor Alcalde/Getty Images",
@@ -8134,14 +8223,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 198,
-    "code": "FCB-198",
+    "cardNo": 200,
+    "code": "FCB-200",
     "series": "duos_team",
     "title": "PAVLOVIĆ × SANÉ",
     "subtitle": "2025-05-03 · FC BAYERN DUOS",
     "subject": "Aleksandar Pavlovic × Leroy Sane",
     "description": "2025-05-03 德甲联赛赛场实景：亚历山大·帕夫洛维奇与勒鲁瓦·萨内并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-198.jpg",
+    "photoPath": "/cards/FCB-200.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -8176,92 +8265,6 @@
       "金斯利·科曼"
     ],
     "photoPosition": "62% 20%"
-  },
-  {
-    "cardNo": 199,
-    "code": "FCB-199",
-    "series": "duos_team",
-    "title": "MÜLLER × DIER",
-    "subtitle": "2025-05-02 · FC BAYERN DUOS",
-    "subject": "Thomas Muller × Eric Dier",
-    "description": "2025-05-02 德甲联赛赛场实景：托马斯·穆勒与埃里克·戴尔并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-199.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Alexander Hassenstein/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-1-1-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munich-confirm-eric-diers-departure/fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-11/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-1-1-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 0.96,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Thomas Muller",
-      "Eric Dier",
-      "托马斯·穆勒",
-      "埃里克·戴尔"
-    ],
-    "photoPosition": "89% 20%"
-  },
-  {
-    "cardNo": 200,
-    "code": "FCB-200",
-    "series": "duos_team",
-    "title": "PAVLOVIĆ × LAIMER",
-    "subtitle": "2025-04-13 · FC BAYERN DUOS",
-    "subject": "Aleksandar Pavlovic × Konrad Laimer",
-    "description": "2025-04-13 德甲联赛赛场实景：亚历山大·帕夫洛维奇与康拉德·莱默尔并肩击掌欢庆，展现拜仁前场默契连线。",
-    "photoPath": "/cards/FCB-200.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Maja Hitij/Getty Images",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-7-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/borussia-dortmunds-niko-kovac-talks-tactics-and-niklas-sule-after-bundesliga-draw-at-bayern-munich/fc-bayern-munchen-v-borussia-dortmund-bundesliga-40/",
-      "licenseOrNote": "Editorial Match Photography · PRO:fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-7-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 0.96,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Aleksandar Pavlovic",
-      "Konrad Laimer",
-      "Raphael Guerreiro",
-      "亚历山大·帕夫洛维奇",
-      "康拉德·莱默尔",
-      "拉斐尔·格雷罗"
-    ],
-    "photoPosition": "53% 20%"
   },
   {
     "cardNo": 201,

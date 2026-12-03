@@ -684,6 +684,7 @@ textarea {
   position: relative;
   width: 100%;
   height: 100%;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -701,6 +702,44 @@ textarea {
   overflow: hidden;
 }
 
+/* WebKit/iOS Safari 3D compositing bleed guard for pack-rip flip */
+.card-flip-inner > .card-back {
+  transform: rotateY(0deg) translateZ(1px);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    opacity 0s linear 0.2s,
+    visibility 0s linear 0.2s;
+}
+
+.card-flip-inner.is-flipped > .card-back {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    opacity 0s linear 0.18s,
+    visibility 0s linear 0.18s;
+}
+
+.card-flip-inner:not(.is-flipped) > .card-front {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0s linear 0.18s, visibility 0s linear 0.18s;
+}
+
+.card-flip-inner.is-flipped > .card-front {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0s linear 0.2s, visibility 0s linear 0.2s;
+}
+
 /* Authentic Topps Collector Card Stock Back */
 .card-back {
   background: #f3f4f6;
@@ -712,9 +751,11 @@ textarea {
   display: flex;
 }
 
-.card-back:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 38px rgba(220, 5, 45, 0.35);
+@media (hover: hover) and (pointer: fine) {
+  .card-back:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 38px rgba(220, 5, 45, 0.35);
+  }
 }
 
 .topps-back-inner {
@@ -1145,12 +1186,15 @@ textarea {
   transform: none;
 }
 
-.modal-card-preview-box .card-front:hover {
-  transform: translateY(-2px);
-}
+@media (hover: hover) and (pointer: fine) {
+  .modal-flip-inner:not(.is-flipped) .modal-card-preview-box .card-front:hover,
+  .modal-card-preview-box .modal-flip-inner:not(.is-flipped) .card-front:hover {
+    transform: translateY(-2px);
+  }
 
-.modal-card-preview-box .card-front.has-tilt:hover {
-  transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-2px);
+  .modal-card-preview-box .modal-flip-inner:not(.is-flipped) .card-front.has-tilt:hover {
+    transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-2px);
+  }
 }
 
 .topps-front-header {
@@ -1689,6 +1733,7 @@ textarea {
   width: 100%;
   max-width: 300px;
   aspect-ratio: 2.5 / 3.5;
+  -webkit-perspective: 1400px;
   perspective: 1400px;
 }
 
@@ -1696,6 +1741,7 @@ textarea {
   position: relative;
   width: 100%;
   height: 100%;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
   transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1711,8 +1757,34 @@ textarea {
   -webkit-backface-visibility: hidden;
 }
 
+.modal-flip-face-front {
+  transform: rotateY(0deg) translateZ(1px);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0s linear 0.2s, visibility 0s linear 0.2s;
+}
+
+.modal-flip-inner.is-flipped .modal-flip-face-front {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0s linear 0.18s, visibility 0s linear 0.18s;
+}
+
 .modal-flip-face-back {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0s linear 0.18s, visibility 0s linear 0.18s;
+}
+
+.modal-flip-inner.is-flipped .modal-flip-face-back {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0s linear 0.2s, visibility 0s linear 0.2s;
 }
 
 /* Authentic Physical Topps NOW / Team Set Card Back */
@@ -2431,6 +2503,12 @@ textarea {
   .modal-flip-inner,
   .card-front.has-tilt {
     transition: none !important;
+  }
+
+  .modal-flip-face,
+  .card-flip-inner > .card-back,
+  .card-flip-inner > .card-front {
+    transition-delay: 0s !important;
   }
 
   .card-front.has-tilt:hover {
