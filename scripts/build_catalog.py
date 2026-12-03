@@ -177,7 +177,120 @@ def make_source(item: dict, note_override: str | None = None) -> dict:
     }
 
 
+EXCLUDED_MEDIA_FRAGMENTS = (
+    # Non-football / off-subject Wikimedia items
+    "blue rs4 sedan",
+    "scholl cl medal",
+    "weihnachtskrippe",
+    "file:bixente lizarazu.jpg",
+    "bixente lizarazu (cropped)",
+    "franck ribéry und bastian schweinsteiger 2632",
+    "arjen robben mats hummels training 2018-05-08 fc bayern muenchen-1.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-10",
+    "philipp lahm training 2016-11 fc bayern muenchen-1.jpg",
+    "vfl wolfsburg stp 2680",
+    "2025-01-06 testspiel) 18.jpg",
+    "2025-01-06 testspiel) 20.jpg",
+    # Empty COVID stadium parking lots / opponent-only / non-player Wikimedia frames
+    "unter besonderen bedingungen",
+    "1296937",
+    "1296941",
+    "1296945",
+    "2026-01-06 testspiel) 01.jpg",
+    "2026-01-06 testspiel) 09.jpg",
+    "2025-01-06 testspiel) 03.jpg",
+    "2026-01-06 testspiel) 32.jpg",
+    "2026-01-06 testspiel) 47.jpg",
+    "camp nou, fc barcelona - fc bayern munich, 2013 - 03",
+    "allianz arena 05082008",
+    "fußball arena musée munich",
+    "1dx 3150",
+    "1dx 3157",
+    "1dx 3193",
+    "1dx 3195",
+    "1dx 3321",
+    # Awkward / injury / crying / ref / mascot-blocked / duplicate GFNG shots
+    "paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-scaled.jpg",
+    "fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-1-5-scaled-e1778052320148.jpg",
+    "hertha-bsc-dfb-cup-2026-27-round-of-16",
+    "paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-3-scaled.jpg",
+    "bayer-04-leverkusen-v-fc-bayern-munchen-bundesliga-3-3-scaled.jpg",
+    "bayer-04-leverkusen-v-fc-bayern-munchen-bundesliga-23-scaled.jpg",
+    "fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-1-scaled-e1778136663192.jpg",
+    "fc-bayern-munchen-v-hamburger-sv-bundesliga-4-scaled.jpg",
+    "atalanta-bc-v-fc-bayern-munchen-uefa-champions-league-2025-26-round-of-16-first-leg-1-1-scaled.jpg",
+    "fc-bayern-munchen-v-eintracht-frankfurt-bundesliga-15.jpg",
+    "fc-bayern-munchen-v-bayer-04-leverkusen-bundesliga-2-4-scaled.jpg",
+    "fc-bayern-munchen-training-session-and-press-conference-uefa-champions-league-2025-26-semi-final-first-leg-scaled.jpg",
+    # Remaining v2 visual audit exclusions
+    "paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-1-scaled.jpg",
+    "atalanta-bc-v-fc-bayern-munchen-uefa-champions-league-2025-26-round-of-16-first-leg-2-scaled.jpg",
+    "1-fc-heidenheim-1846-v-fc-bayern-munchen-bundesliga-7-scaled.jpg",
+    "2026-01-06 testspiel) 35.jpg",
+    "uefa-champions-league-2025-26-semi-final-previews-scaled.jpg",
+    "2026-01-06 testspiel) 08.jpg",
+    "2026-01-06 testspiel) 15.jpg",
+    "2025-01-06 testspiel) 02.jpg",
+    "1296957",
+    "stp 2528",
+    "2012-05-19 finale01",
+    "stp 2581",
+    "16-04-11-pressekonferenz ard und zdf",
+    "philipp lahm training 2016-11 fc bayern muenchen-11",
+    "philipp lahm training 2016-11 fc bayern muenchen-12",
+    "philipp lahm training 2016-11 fc bayern muenchen-2.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-3.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-4.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-5.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-6.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-7.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-8.jpg",
+    "philipp lahm training 2016-11 fc bayern muenchen-9.jpg",
+    "ak8i1645",
+    "arjen robben sandro wagner training 2018-10-09",
+    "2025-01-06 testspiel) 58.jpg",
+    "jerome boateng training 2017-03 fc bayern muenchen-1.jpg",
+    "2016-05-15 vidal - robben 2601",
+    "1dx 3208",
+    "ank kumar",
+    "allianz arena stadium 01.jpg",
+    "allianz arena stadium 15.jpg",
+    # Remaining v3 visual audit exclusions
+    "-previews-scaled.jpg",
+    "2026-01-06 testspiel) 02.jpg",
+    "2026-01-06 testspiel) 11.jpg",
+    "2025-01-06 testspiel) 112.jpg",
+    "1296965",
+    "stp 2571",
+    "2012-05-19 finale02",
+    "2025-01-06 testspiel) 106.jpg",
+    "stp 2617",
+    "penalty kick lahm cech",
+    "2025-01-06 testspiel) 19.jpg",
+    "2025-01-06 testspiel) 75.jpg",
+    "justyna lewańska",
+    "1dx 3258",
+    "dfl ligapokal 02.jpg",
+    "1dx 3375",
+    "1dx 3376",
+    "1dx 3377",
+    "1dx 3378",
+    "stp 2645",
+)
+
+
+def is_excluded_media(item: dict) -> bool:
+    t = item.get("title", "").lower()
+    u = (item.get("url") or item.get("thumburl") or "").lower()
+    for frag in EXCLUDED_MEDIA_FRAGMENTS:
+        if frag in t or frag in u:
+            return True
+    return False
+
+
 def is_clean_photo(item: dict, allow_opponents: bool = False, bayern_squad_only: bool = False) -> bool:
+    if is_excluded_media(item):
+        return False
     t = item.get("title", "").lower()
     d = (item.get("description") or "").lower()
     pt = (item.get("postTitle") or "").lower()
@@ -226,7 +339,12 @@ def prioritize_bayern_photos(items: list[dict]) -> list[dict]:
         dt = it.get("date", "")
         s = 0
         if prov == "Get Football News Germany":
-            s += 180 if dt >= "2025-07-01" else 140
+            if "2025-07-01" <= dt <= "2026-06-30":
+                s += 220
+            elif "2024-08-01" <= dt < "2025-07-01":
+                s += 155
+            else:
+                s += 95
         if "2026-01-06" in t:
             s += 110
         elif "2025-01-06" in t:
@@ -295,6 +413,8 @@ class CatalogBuilder:
         signature_path: str | None = None,
         relic_style: str = "home_red",
     ) -> bool:
+        if is_excluded_media(item):
+            return False
         tkey = item.get("title", "")
         nkey = normalize_media_key(tkey)
         if tkey in self.used_titles or (nkey and nkey in self.used_norm_titles):
@@ -539,7 +659,7 @@ def main():
 
         cands = prioritize_bayern_photos(raw_cands) + prioritize_bayern_photos(wiki_cands)
         pos_code = POS_CODE_MAP.get(pos, pos)
-        topps_sub = f"#{jersey} {eng_name.upper()} · {pos_code}" if jersey else f"{eng_name.upper()} · {pos_code}"
+        topps_sub = f"#{jersey} · {pos_code} · FC BAYERN" if jersey else f"{pos_code} · FC BAYERN"
         added = 0
         for idx, item in enumerate(cands):
             if added >= target_cnt:
@@ -548,16 +668,16 @@ def main():
             ok = builder.try_add_card(
                 item=item,
                 series="squad",
-                title=cn_name,
+                title=eng_name.upper(),
                 subtitle=topps_sub,
-                subject=cn_name,
-                description=SQUAD_BIOS.get(eng_name, f"2025–26 赛季拜仁慕尼黑一线队主力成员「{cn_name}」（{pos}）。"),
+                subject=eng_name,
+                description=SQUAD_BIOS.get(eng_name, f"2025–26 赛季拜仁慕尼黑一线队主力成员 {eng_name}（{cn_name}，{pos}）。"),
                 available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                 numbered_tiers=tiers if added == 0 else [t for t in tiers if t >= 10],
                 base_weight=weight,
                 jersey_no=jersey,
                 position=pos,
-                players=[cn_name],
+                players=[eng_name, cn_name],
                 supports_auto=True,
                 supports_relic=True,
                 signature_path=sig_map.get(eng_name),
@@ -565,7 +685,7 @@ def main():
             )
             if ok:
                 added += 1
-        print(f"Squad [{cn_name}]: {added}/{target_cnt}")
+        print(f"Squad [{eng_name}]: {added}/{target_cnt}")
 
     # Top up squad to exactly 120 using verified 2025-26 Bayern GFNG & Bayern-kit photos
     if builder.next_no <= 120:
@@ -573,7 +693,7 @@ def main():
             if builder.next_no > 120:
                 break
             pos_code = POS_CODE_MAP.get(pos, pos)
-            topps_sub = f"#{jersey} {eng_name.upper()} · {pos_code}" if jersey else f"{eng_name.upper()} · {pos_code}"
+            topps_sub = f"#{jersey} · {pos_code} · FC BAYERN" if jersey else f"{pos_code} · FC BAYERN"
             for item in prioritize_bayern_photos(gfng_player_candidates(eng_name)):
                 if builder.next_no > 120:
                     break
@@ -581,16 +701,16 @@ def main():
                 builder.try_add_card(
                     item=item,
                     series="squad",
-                    title=cn_name,
+                    title=eng_name.upper(),
                     subtitle=topps_sub,
-                    subject=cn_name,
-                    description=SQUAD_BIOS.get(eng_name, f"2025–26 赛季拜仁慕尼黑一线队主力成员「{cn_name}」（{pos}）。"),
+                    subject=eng_name,
+                    description=SQUAD_BIOS.get(eng_name, f"2025–26 赛季拜仁慕尼黑一线队主力成员 {eng_name}（{cn_name}，{pos}）。"),
                     available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                     numbered_tiers=[50, 25, 10],
                     base_weight=weight,
                     jersey_no=jersey,
                     position=pos,
-                    players=[cn_name],
+                    players=[eng_name, cn_name],
                     supports_auto=True,
                     supports_relic=True,
                     signature_path=sig_map.get(eng_name),
@@ -713,6 +833,7 @@ def main():
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[50, 25, 10, 5, 1],
             base_weight=1.08,
+            players=[sig_eng, "哈里·凯恩"] if sig_eng == "Harry Kane" else [sig_eng],
             match_meta=mmeta,
             supports_auto=True,
             supports_relic=True,
@@ -763,21 +884,14 @@ def main():
             "score": "1–1（平）",
             "event": "第90分钟科曼凌空劲射绝平，守住欧冠客场连续不败纪录",
         }, "90分钟绝平欧冠"),
-        ("2021-11-23 Dynamo Kyiv vs Bayern München", 5, {
+        ("2021-11-23 Dynamo Kyiv vs Bayern München", 4, {
             "date": "2021-11-23",
             "competition": "欧冠小组赛第5轮",
             "opponent": "基辅迪纳摩",
             "score": "2–1（客胜）",
             "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜",
         }, "雪夜倒钩 2–1 基辅"),
-        ("DFB-Pokalfinale 2020", 3, {
-            "date": "2020-07-04",
-            "competition": "德国杯决赛",
-            "opponent": "勒沃库森",
-            "score": "4–2（胜）",
-            "event": "柏林奥林匹克球场第20次捧起德国杯，锁定2020三冠王国内双冠",
-        }, "德国杯 4–2 夺冠"),
-        ("2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg", 4, {
+        ("2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg", 5, {
             "date": "2019-03-09",
             "competition": "德甲第25轮",
             "opponent": "沃尔夫斯堡",
@@ -827,6 +941,11 @@ def main():
             cats = salzburg_cats.get(it.get("title", ""), [])
             joined = " | ".join(cats)
             if not any(bn in joined for bn in BAYERN_MOMENT_NAMES):
+                return False
+        if "supercup" in cat_name.lower() or "wolfsburg" in cat_name.lower():
+            if "bayern" not in dl:
+                return False
+            if any(opp in dl for opp in ("tedesco", "rangnick", "mintzlaff", "nkunku", "forsberg", "tv-experte", "bundestrainer", "zuschauer", "pokal und spielball", "weghorst", "casteels", "wolfsburg)")):
                 return False
         if any(opp_only in dl for opp_only in ("scamacca", "de ketelaere", "alexander schlager", "tim trummer")):
             return False
@@ -888,6 +1007,38 @@ def main():
                     signature_path=sig_map.get("Harry Kane") if is_kane_era else sig_map.get("Thomas Müller"),
                     relic_style="away_white",
                 )
+    if builder.next_no <= 170:
+        for it in prioritize_bayern_photos(gfng_pool):
+            if builder.next_no > 170:
+                break
+            if not is_clean_photo(it, allow_opponents=True):
+                continue
+            dl = norm_ascii(it.get("description", ""))
+            if "bayern" not in dl or not any(w in dl for w in ("celebrates", "scores", "lifts", "victory")):
+                continue
+            dt = it.get("date") or "2025–26"
+            builder.try_add_card(
+                item=it,
+                series="moments",
+                title="拜仁 25–26 制胜时刻",
+                subtitle=f"{dt} · TOPPS NOW MOMENTS",
+                subject="拜仁慕尼黑",
+                description=f"2025–26 赛季拜仁慕尼黑比赛纪念瞬间（{dt}），记录南部之星攻城拔寨与全队欢庆时刻。",
+                available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
+                numbered_tiers=[50, 25, 10, 5],
+                base_weight=1.0,
+                match_meta={
+                    "date": dt,
+                    "competition": "2025–26 赛季经典战役",
+                    "opponent": "拜仁慕尼黑焦点战",
+                    "score": "关键胜利瞬间",
+                    "event": "拜仁将士在 2025–26 赛季双冠征程中的赛场高光瞬间",
+                },
+                supports_auto=True,
+                supports_relic=True,
+                signature_path=sig_map.get("Harry Kane"),
+                relic_style="home_red",
+            )
     print(f"After MOMENTS: next_no = {builder.next_no} (target 171)")
 
     # =========================================================================
@@ -903,48 +1054,64 @@ def main():
             continue
         if "teammate" not in dl and "celebrates with" not in dl:
             continue
+        matched_en = []
+        matched_last = []
         matched_cn = []
         sig_pick = "Harry Kane"
-        for eng, cn in [
-            ("Harry Kane", "凯恩"), ("Michael Olise", "奥利塞"), ("Jamal Musiala", "穆西亚拉"),
-            ("Joshua Kimmich", "基米希"), ("Luis Diaz", "迪亚斯"), ("Manuel Neuer", "诺伊尔"),
-            ("Lennart Karl", "卡尔"), ("Leon Goretzka", "格雷茨卡"), ("Dayot Upamecano", "于帕梅卡诺"),
+        for eng_ascii, eng_disp, last_disp, cn in [
+            ("Harry Kane", "Harry Kane", "KANE", "哈里·凯恩"),
+            ("Michael Olise", "Michael Olise", "OLISE", "迈克尔·奥利塞"),
+            ("Jamal Musiala", "Jamal Musiala", "MUSIALA", "贾马尔·穆西亚拉"),
+            ("Joshua Kimmich", "Joshua Kimmich", "KIMMICH", "约书亚·基米希"),
+            ("Luis Diaz", "Luis Díaz", "DÍAZ", "路易斯·迪亚斯"),
+            ("Manuel Neuer", "Manuel Neuer", "NEUER", "曼努埃尔·诺伊尔"),
+            ("Lennart Karl", "Lennart Karl", "KARL", "伦纳特·卡尔"),
+            ("Leon Goretzka", "Leon Goretzka", "GORETZKA", "莱昂·格雷茨卡"),
+            ("Dayot Upamecano", "Dayot Upamecano", "UPAMECANO", "达约特·于帕梅卡诺"),
         ]:
-            if norm_ascii(eng) in dl or eng.split()[-1].lower() in dl:
+            if norm_ascii(eng_ascii) in dl or eng_ascii.split()[-1].lower() in dl:
+                matched_en.append(eng_disp)
+                matched_last.append(last_disp)
                 matched_cn.append(cn)
-                if len(matched_cn) == 1:
-                    sig_pick = eng
-        if len(matched_cn) < 2 and "teammate" in dl:
-            matched_cn = (matched_cn + ["拜仁队友"])[:2]
-        if len(matched_cn) < 2:
+                if len(matched_en) == 1:
+                    sig_pick = eng_disp if eng_disp != "Luis Díaz" else "Luis Díaz"
+        if not matched_en:
+            continue
+        if len(matched_en) >= 2:
+            duo_title = " × ".join(matched_last[:2])
+            duo_subj = " × ".join(matched_en[:3])
+        elif "teammate" in dl:
+            duo_title = f"{matched_last[0]} & TEAMMATES"
+            duo_subj = f"{matched_en[0]} & Teammates"
+        else:
             continue
         builder.try_add_card(
             item=it,
             series="duos_team",
-            title=" × ".join(matched_cn[:2]),
+            title=duo_title,
             subtitle=f"{it.get('date', '2025–26')} · FC BAYERN DUOS",
-            subject=" × ".join(matched_cn[:3]),
-            description=f"2025–26 赛季拜仁慕尼黑赛场同框纪念。{'、'.join(matched_cn)} 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
+            subject=duo_subj,
+            description=f"2025–26 赛季拜仁慕尼黑赛场同框纪念。{'、'.join(matched_en)} 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[50, 25, 10, 5, 1],
-            base_weight=1.1 if "凯恩" in matched_cn else 0.96,
-            players=matched_cn,
+            base_weight=1.1 if "Harry Kane" in matched_en else 0.96,
+            players=matched_en + matched_cn,
             supports_auto=True,
             supports_relic=True,
-            signature_path=sig_map.get("Harry Kane" if "凯恩" in matched_cn else sig_pick),
-            relic_style="gold_patch" if "凯恩" in matched_cn else "home_red",
+            signature_path=sig_map.get("Harry Kane" if "Harry Kane" in matched_en else sig_pick),
+            relic_style="gold_patch" if "Harry Kane" in matched_en else "home_red",
         )
 
     PLAYERS_CN = {
-        "Harry Kane": "凯恩", "Michael Olise": "奥利塞", "Jamal Musiala": "穆西亚拉",
-        "Joshua Kimmich": "基米希", "Manuel Neuer": "诺伊尔", "Leon Goretzka": "格雷茨卡",
-        "Dayot Upamecano": "于帕梅卡诺", "Alphonso Davies": "戴维斯", "Serge Gnabry": "格纳布里",
-        "Konrad Laimer": "莱默尔", "Kim Min-jae": "金玟哉", "Josip Stanišić": "斯塔尼希奇",
-        "Raphaël Guerreiro": "格雷罗", "Hiroki Ito": "伊藤洋辉", "Tom Bischof": "比朔夫",
-        "Lennart Karl": "卡尔", "Jonas Urbig": "乌尔比希", "Sven Ulreich": "乌尔赖希",
-        "Aleksandar Pavlović": "帕夫洛维奇", "Vincent Kompany": "孔帕尼",
-        "Thomas Müller": "穆勒", "Leroy Sané": "萨内", "Jonathan Tah": "若纳坦·塔",
-        "Luis Díaz": "迪亚斯",
+        "Harry Kane": ("KANE", "哈里·凯恩"), "Michael Olise": ("OLISE", "迈克尔·奥利塞"), "Jamal Musiala": ("MUSIALA", "贾马尔·穆西亚拉"),
+        "Joshua Kimmich": ("KIMMICH", "约书亚·基米希"), "Manuel Neuer": ("NEUER", "曼努埃尔·诺伊尔"), "Leon Goretzka": ("GORETZKA", "莱昂·格雷茨卡"),
+        "Dayot Upamecano": ("UPAMECANO", "达约特·于帕梅卡诺"), "Alphonso Davies": ("DAVIES", "阿方索·戴维斯"), "Serge Gnabry": ("GNABRY", "塞尔日·格纳布里"),
+        "Konrad Laimer": ("LAIMER", "康拉德·莱默尔"), "Kim Min-jae": ("KIM", "金玟哉"), "Josip Stanišić": ("STANIŠIĆ", "约西普·斯塔尼希奇"),
+        "Raphaël Guerreiro": ("GUERREIRO", "拉斐尔·格雷罗"), "Hiroki Ito": ("ITO", "伊藤洋辉"), "Tom Bischof": ("BISCHOF", "汤姆·比朔夫"),
+        "Lennart Karl": ("KARL", "伦纳特·卡尔"), "Jonas Urbig": ("URBIG", "约纳斯·乌尔比希"), "Sven Ulreich": ("ULREICH", "斯文·乌尔赖希"),
+        "Aleksandar Pavlović": ("PAVLOVIĆ", "亚历山大·帕夫洛维奇"), "Vincent Kompany": ("KOMPANY", "文森特·孔帕尼"),
+        "Thomas Müller": ("MÜLLER", "托马斯·穆勒"), "Leroy Sané": ("SANÉ", "勒鲁瓦·萨内"), "Jonathan Tah": ("TAH", "若纳坦·塔"),
+        "Luis Díaz": ("DÍAZ", "路易斯·迪亚斯"),
     }
 
     # 1) Verified multi-player frames from Salzburg 2025 & 2026
@@ -958,9 +1125,10 @@ def main():
         item = by_title.get(title)
         if not item or not is_clean_photo(item):
             continue
-        cn_list = [PLAYERS_CN[p] for p in matched]
-        is_team = len(cn_list) >= 4
-        card_title = "拜仁首发全队" if is_team else " × ".join(cn_list[:2])
+        last_list = [PLAYERS_CN[p][0] for p in matched]
+        cn_list = [PLAYERS_CN[p][1] for p in matched]
+        is_team = len(matched) >= 4
+        card_title = "FC BAYERN XI" if is_team else " × ".join(last_list[:2])
         date_str = "2026-01-06" if "2026-01-06" in title else "2025-01-06"
         lead_eng = matched[0]
         builder.try_add_card(
@@ -968,12 +1136,12 @@ def main():
             series="duos_team",
             title=card_title,
             subtitle=f"{date_str} · FC BAYERN TEAM" if is_team else f"{date_str} · FC BAYERN DUOS",
-            subject=" × ".join(cn_list[:3]),
-            description=f"{date_str} 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：{'、'.join(cn_list)}。",
+            subject="FC Bayern XI" if is_team else " × ".join(matched[:3]),
+            description=f"{date_str} 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：{'、'.join(matched)}。",
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[50, 25, 10, 5, 1] if not is_team else [25, 10, 5, 1],
             base_weight=1.1 if "Harry Kane" in matched else 0.95,
-            players=cn_list,
+            players=matched + cn_list,
             supports_auto=True,
             supports_relic=True,
             signature_path=sig_map.get("Harry Kane") if "Harry Kane" in matched else sig_map.get(lead_eng),
@@ -997,7 +1165,9 @@ def main():
             tl = it["title"].lower()
             desc_text = it.get("description") or c_title
             dl = desc_text.lower()
-            if any(solo in tl or solo in dl for solo in ("leonie maier", "sebatian rode", "serdar tasci", "lukas raeder", "mitchell weiser", "hansi flick", "casteels", "domenico tedesco", "rangnick", "mintzlaff", "nkunku", "supercup-pokal", "tolisso", "rudy")):
+            if any(solo in tl or solo in dl for solo in ("leonie maier", "sebatian rode", "serdar tasci", "lukas raeder", "mitchell weiser", "hansi flick", "casteels", "domenico tedesco", "rangnick", "mintzlaff", "nkunku", "forsberg", "tv-experte", "zuschauer", "supercup-pokal", "tolisso", "rudy", "weghorst", "wolfsburg)")):
+                continue
+            if "bayern" not in dl and "fcb" not in tl and "meisterfeier" not in tl:
                 continue
             if "jubel" in dl or "celebration" in dl or "und" in dl or "team" in dl or "lahm -rummenigge" in tl or "fans" in dl:
                 builder.try_add_card(
@@ -1031,7 +1201,9 @@ def main():
                     continue
                 tl = it["title"].lower()
                 dl = (it.get("description") or "").lower()
-                if any(bad in tl or bad in dl for bad in ("casteels", "koen", "wolfsburg", "flick", "nagelsmann", "tedesco")):
+                if any(bad in tl or bad in dl for bad in ("casteels", "koen", "wolfsburg)", "weghorst", "flick", "nagelsmann", "tedesco", "rangnick", "zuschauer", "tv-experte", "nkunku")):
+                    continue
+                if "bayern" not in dl and "salzburg" not in tl:
                     continue
                 builder.try_add_card(
                     item=it,
@@ -1105,15 +1277,15 @@ def main():
             ok = builder.try_add_card(
                 item=item,
                 series="legends",
-                title=cn,
-                subtitle=f"{era} · {eng.upper()}",
-                subject=cn,
-                description=f"拜仁名宿「{cn}」（效力拜仁：{era}，{pos}）。主要荣誉：{honors}。",
+                title=eng.upper(),
+                subtitle=f"{era} · CLUB LEGEND",
+                subject=eng,
+                description=f"拜仁名宿 {eng}（{cn}，效力拜仁：{era}，{pos}）。主要荣誉：{honors}。",
                 available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                 numbered_tiers=[50, 25, 10, 5, 1] if added == 0 else [50, 25, 10],
                 base_weight=0.9,
                 position=pos,
-                players=[cn],
+                players=[eng, cn],
                 legend_meta=lmeta,
                 supports_auto=True,
                 supports_relic=True,
@@ -1122,7 +1294,7 @@ def main():
             )
             if ok:
                 added += 1
-        print(f"Legend [{cn}]: {added}/{quota}")
+        print(f"Legend [{eng}]: {added}/{quota}")
 
     # Top up legends to 240 if any legend had fewer candidates
     if builder.next_no <= 240:
@@ -1134,15 +1306,15 @@ def main():
                 builder.try_add_card(
                     item=item,
                     series="legends",
-                    title=cn,
-                    subtitle=f"{era} · {eng.upper()}",
-                    subject=cn,
-                    description=f"拜仁名宿「{cn}」（{era}）珍贵影像记录。",
+                    title=eng.upper(),
+                    subtitle=f"{era} · CLUB LEGEND",
+                    subject=eng,
+                    description=f"拜仁名宿 {eng}（{cn}，{era}）珍贵影像记录。",
                     available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                     numbered_tiers=[50, 25, 10],
                     base_weight=0.85,
                     position=pos,
-                    players=[cn],
+                    players=[eng, cn],
                     legend_meta=lmeta,
                     supports_auto=True,
                     supports_relic=True,
@@ -1376,7 +1548,7 @@ def main():
             {"competition": "德国足球甲级联赛", "season": "2015–16", "liftDate": "2016-05-15", "venue": "慕尼黑玛利亚广场"},
         ),
         (
-            by_title.get("File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3386 by Stepro.jpg"),
+            by_title.get("File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3386 by Stepro (Manuel Neuer).jpg"),
             "2022 德国超级杯",
             "2022 DFL-Supercup · 5–3 Leipzig",
             "德国超级杯冠军",
@@ -1417,6 +1589,7 @@ def main():
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[25, 10, 5, 1],
             base_weight=0.92 if is_recent else 0.82,
+            players=["Harry Kane", "哈里·凯恩"] if "凯恩" in t_title else None,
             trophy_meta=tmeta,
             supports_auto=True,
             supports_relic=True,
@@ -1424,44 +1597,101 @@ def main():
             relic_style="gold_patch",
         )
 
-    # Top up remaining trophy cards up to 280 from Bayern Museum (`Fußball Arena Musée Munich 1..10.jpg`) & 2022 Supercup celebration
-    museum_items = [
-        it for it in (extra_tc.get("Fußball Arena Musée Munich", []) + bayern_trophies.get("FC Bayern Museum", []))
-        if "musée" in it["title"].lower() or "stadium" in it["title"].lower() or "ank kumar" in it["title"].lower()
+    # Top up remaining trophy cards up to 280 from real Bayern championship celebrations & silverware
+    extra_trophy_cands = [
+        (next((it for it in gfng_pool if "paris-saint-germain-v-bayern-munich-uefa-champions-league-final" in it["title"].lower()), None),
+         "2020 欧冠全胜六冠王", "2020 UCL Champions · Lisbon", "欧冠冠军（第6冠）", "2020年8月23日里斯本光明球场，拜仁全胜战绩夺得队史第6座欧冠冠军奖杯，加冕历史六冠王。", "2019–20", "2020-08-23", "里斯本光明球场"),
+        (next((it for it in gfng_pool if "fc-bayern-muenchen-v-fc-augsburg-bundesliga-6" in it["title"].lower()), None),
+         "格雷茨卡怀抱沙拉盘", "Meisterschale · Allianz Arena", "德甲冠军银盘", "拜仁中场格雷茨卡赛后怀抱德甲冠军银盘庆祝球队夺得联赛冠军荣耀。", "2024–25", "2025-05-10", "慕尼黑安联球场"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-borussia-monchengladbach-bundesliga-18" in it["title"].lower()), None),
+         "穆勒与德甲冠军银盘", "Thomas Müller · Meisterschale", "德甲第34冠", "拜仁传奇 Thomas Müller（托马斯·穆勒）在安联主场高举第13座个人德甲冠军银盘与球迷同庆。", "2024–25", "2025-05-10", "慕尼黑安联球场"),
+        (next((it for it in gfng_pool if "teams-celebrate-winning-the-leagues-2" in it["title"].lower()), None),
+         "市政厅冠军盛大入场", "Marienplatz Champions · 2025", "德甲冠军庆典", "拜仁冠军团队抵达慕尼黑市政厅盛典现场，共庆球队登顶德国足坛。", "2024–25", "2025-05-18", "慕尼黑新市政厅"),
+        (next((it for it in gfng_pool if "franz-beckenbauer-supercup-2025-1-1-scaled" in it["title"].lower()), None),
+         "迪亚斯超级杯建功", "2025 Supercup · Goalscorer", "德国超级杯冠军", "2025年8月16日弗朗茨·贝肯鲍尔超级杯，Luis Díaz 攻入关键第二球助拜仁2–1捧杯。", "2025–26", "2025-08-16", "斯图加特 MHP 竞技场"),
+        (next((it for it in gfng_pool if "borussia-dortmund-v-fc-bayern-munchen-franz-beckenbauer-supercup-scaled" in it["title"].lower()), None),
+         "贝肯鲍尔超级杯胜局", "Franz Beckenbauer Supercup", "德国超级杯冠军", "Michael Olise 在德国超级杯赛场破门庆祝，助拜仁不断延续超级杯王者统治力。", "超级杯荣誉", "2025-08-16", "德国超级杯赛场"),
+        (by_title.get("File:DFL Ligapokal 01.jpg"),
+         "德国联赛杯冠军奖杯", "DFL-Ligapokal · Record 6 Wins", "德国联赛杯（6冠纪录）", "拜仁慕尼黑创纪录 6 次夺得德国联赛杯，俱乐部荣誉陈列室珍藏冠军奖杯。", "1997–2007", "2007-07-28", "莱比锡"),
+        (by_title.get("File:Trophäen. (35275204581).jpg"),
+         "拜仁俱乐部冠军陈列", "FC Bayern Museum · Trophies", "俱乐部冠军荣誉", "拜仁慕尼黑荣誉展厅内成排陈列的联赛银盘、德国杯与国际大赛奖杯。", "历史传承", "2026-05-16", "拜仁博物馆 · 安联球场"),
+        (by_title.get("File:FC Bayern Munich, Allianz Arena Stadium 10.jpg"),
+         "2013 历史五冠王展柜", "Rekordjahr 2013 · Museum Display", "2013 历史五冠王", "2013 创纪录年份专柜集中展示欧冠、德甲、德国杯、欧洲超级杯与世俱杯五座金杯。", "2012–13", "2013-12-21", "拜仁博物馆 · 安联球场"),
+        (by_title.get("File:Replica of Viktoria.JPG"),
+         "1932 队史首冠维多利亚杯", "1932 German Champions · Viktoria", "1932 德国足球首冠", "1932 年拜仁慕尼黑首夺德国全国冠军所捧起的维多利亚女神冠军奖杯复刻珍品。", "1931–32", "1932-06-12", "纽伦堡 / 拜仁博物馆"),
+        (by_title.get("File:Replik des DFL Supercup, FC Bayern Erlebniswelt.jpg"),
+         "德国超级杯官方展杯", "DFL-Supercup · FC Bayern Museum", "德国超级杯荣誉", "安联球场拜仁体验世界博物馆展出的德国超级杯冠军银杯珍藏。", "2010–2025", "2025-08-16", "拜仁博物馆 · 安联球场"),
+        (by_title.get("File:DFL Ligapokal 02.jpg"),
+         "联赛杯冠军奖杯珍藏", "DFL-Ligapokal · Trophy Vault", "德国联赛杯（6冠纪录）", "拜仁慕尼黑创纪录 6 次称雄德国联赛杯所留存的官方奖杯馆藏。", "1997–2007", "2007-07-28", "拜仁博物馆 · 安联球场"),
+        (by_title.get("File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3143 by Stepro.jpg"),
+         "2022 超级杯金杯与用球", "2022 DFL-Supercup Trophy", "德国超级杯冠军", "2022 年德国超级杯赛前场边陈列的官方冠军奖杯与决赛比赛用球。", "2022–23", "2022-07-30", "莱比锡红牛竞技场"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-rb-leipzig-dfb-cup-quarter-final-scaled" in it["title"].lower()), None),
+         "2026 德国杯淘汰赛胜局", "2025–26 DFB-Pokal · Quarter-Final", "德国杯冠军（第21冠）", "2026 年 2 月 11 日安联球场德国杯 1/4 决赛击败莱比锡后，拜仁全队相拥庆祝挺进四强并最终夺冠。", "2025–26", "2026-02-11", "慕尼黑安联球场"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-vfb-stuttgart-dfb-cup-final-2026-2-scaled" in it["title"].lower()), None),
+         "柏林德国杯决赛盛景", "2025–26 DFB-Pokal Final · Berlin", "德国杯冠军（第21冠）", "2026 年 5 月 23 日柏林奥林匹克球场德国杯决赛前夕，看台上的拜仁球迷展示冠军助威横幅与红白旗帜。", "2025–26", "2026-05-23", "柏林奥林匹克体育场"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled" in it["title"].lower()), None),
+         "国家德比制胜狂欢", "2025–26 Bundesliga Champions Run", "德甲第35冠征程", "2025–26 赛季德甲国家德比关键胜局，哈里·凯恩赛后激动庆祝全取三分，为第35座联赛冠军奠定关键积分优势。", "2025–26", "2025-10-18", "慕尼黑安联球场"),
+        (by_title.get("File:Eröffnungszeremonie Wembley 2013.jpg"),
+         "2013 温布利欧冠决赛夜", "Wembley 2013 · UCL Champions", "2013 欧冠冠军（第5冠）", "2013 年 5 月 25 日伦敦温布利大球场欧冠决赛盛大开幕式，拜仁最终 2–1 登顶欧洲之巅。", "2012–13", "2013-05-25", "伦敦温布利大球场"),
+        (by_title.get("File:Meisterfeier.JPG"),
+         "慕尼黑全城冠军游行", "Munich Championship Parade", "德甲冠军庆典", "慕尼黑街头与广场化作红白欢乐海洋，数万球迷同庆拜仁捧起德甲银盘。", "冠军庆典", "2016-05-15", "慕尼黑市政厅广场"),
+        (by_title.get("File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3381 by Stepro (Joshua Zirkzee y Jamal Musiala).jpg"),
+         "穆西亚拉超级杯胜利拥抱", "2022 DFL-Supercup Winners", "德国超级杯冠军", "2022年超级杯决赛终场后，Jamal Musiala 与队友激动相拥共庆赛季首冠。", "2022–23", "2022-07-30", "莱比锡红牛竞技场"),
     ]
-    MUSEUM_TROPHY_LABELS = [
-        ("拜仁荣誉陈列馆", "FC Bayern Museum · Champions Wall", "2019–20 六冠王殿堂", "2020-08-23", "里斯本光明球场"),
-        ("德甲银盘历代铭刻", "Meisterschale · Bayern Museum", "德甲历代冠军传承", "2026-05-16", "慕尼黑拜仁博物馆"),
-        ("德国杯冠军展区", "DFB-Pokal Gallery · Museum", "德国杯 21 冠之路", "2026-05-23", "慕尼黑拜仁博物馆"),
-        ("欧洲冠军荣耀厅", "European Glory · Bayern Museum", "6 座欧冠冠军传奇", "2020-08-23", "慕尼黑拜仁博物馆"),
-        ("世俱杯荣誉展台", "World Champions · Museum", "世俱杯与丰田杯荣誉", "2021-02-11", "慕尼黑拜仁博物馆"),
-    ]
-    m_idx = 0
-    for it in museum_items:
+    for it, mt_title, mt_sub, mt_comp, mt_desc, mt_season, mt_date, mt_venue in extra_trophy_cands:
         if builder.next_no > 280:
             break
-        mt_title, mt_sub, mt_comp, mt_date, mt_venue = MUSEUM_TROPHY_LABELS[m_idx % len(MUSEUM_TROPHY_LABELS)]
-        if builder.try_add_card(
+        if not it:
+            continue
+        builder.try_add_card(
             item=it,
             series="trophies",
             title=mt_title,
             subtitle=mt_sub,
             subject=mt_comp,
-            description=f"安联球场拜仁慕尼黑官方博物馆冠军展陈实景：{mt_comp}。",
+            description=mt_desc,
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[25, 10, 5, 1],
-            base_weight=0.8,
+            base_weight=0.84,
             trophy_meta={
                 "competition": mt_comp,
-                "season": "俱乐部荣誉殿堂",
+                "season": mt_season,
                 "liftDate": mt_date,
                 "venue": mt_venue,
             },
             supports_auto=False,
             supports_relic=True,
             relic_style="gold_patch",
-        ):
-            m_idx += 1
+        )
+    if builder.next_no <= 280:
+        safe_tokens = ("trophäen", "ligapokal", "replik", "viktoria", "1dx 337")
+        museum_items = [
+            it for it in (extra_tc.get("FC Bayern Erlebniswelt", []) + bayern_trophies.get("FC Bayern Museum", []))
+            if any(tok in it["title"].lower() for tok in safe_tokens)
+        ]
+        for it in museum_items:
+            if builder.next_no > 280:
+                break
+            builder.try_add_card(
+                item=it,
+                series="trophies",
+                title="拜仁荣誉陈列殿堂",
+                subtitle="FC Bayern Museum · Silverware",
+                subject="俱乐部荣誉殿堂",
+                description="安联球场拜仁慕尼黑官方博物馆冠军奖杯陈列大厅，展现南部之星辉煌历史。",
+                available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
+                numbered_tiers=[25, 10, 5, 1],
+                base_weight=0.8,
+                trophy_meta={
+                    "competition": "俱乐部荣誉殿堂",
+                    "season": "历史传承",
+                    "liftDate": "2026-05-16",
+                    "venue": "慕尼黑拜仁博物馆",
+                },
+                supports_auto=False,
+                supports_relic=True,
+                relic_style="gold_patch",
+            )
 
     print(f"FINAL CARD COUNT: {len(builder.cards)} (next_no={builder.next_no})")
     CARDS_JSON.parent.mkdir(parents=True, exist_ok=True)

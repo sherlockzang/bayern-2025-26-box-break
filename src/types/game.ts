@@ -70,6 +70,7 @@ export interface CardDefinition {
   position?: string;
   players?: string[];
   photoPath: string;
+  photoPosition?: string;
   photoSource: PhotoSourceInfo;
   isSpecialTheme: boolean;
   availableParallels: VariantId[];

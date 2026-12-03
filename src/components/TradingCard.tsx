@@ -65,6 +65,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
           alt={`${card.title} - ${card.subject}`}
           loading="lazy"
           className="card-fullbleed-photo"
+          style={{ objectPosition: card.photoPosition || '50% 20%' }}
         />
         {variantId !== 'base' && (
           <div className={`foil-overlay foil-${variantId}`} />

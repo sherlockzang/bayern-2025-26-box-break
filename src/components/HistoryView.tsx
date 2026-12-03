@@ -131,7 +131,12 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                     className="history-mini-card"
                     onClick={() => onInspectCard(def.cardNo)}
                   >
-                    <img src={assetUrl(def.photoPath)} alt={def.title} className="history-mini-thumb" />
+                    <img
+                      src={assetUrl(def.photoPath)}
+                      alt={def.title}
+                      className="history-mini-thumb"
+                      style={{ objectPosition: def.photoPosition || '50% 20%' }}
+                    />
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: variant.badgeColor, fontWeight: 700 }}>
                         {def.code} ·{' '}

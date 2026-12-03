@@ -206,8 +206,8 @@ export const BinderView: React.FC<BinderViewProps> = ({
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             <button
               type="button"
-              className={search === '凯恩' ? 'btn-gold' : 'btn-secondary'}
-              onClick={() => setSearch((prev) => (prev === '凯恩' ? '' : '凯恩'))}
+              className={search === 'Harry Kane' ? 'btn-gold' : 'btn-secondary'}
+              onClick={() => setSearch((prev) => (prev === 'Harry Kane' ? '' : 'Harry Kane'))}
             >
               凯恩专栏
             </button>
@@ -386,6 +386,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     alt=""
                     loading="lazy"
                     className="binder-slot-ghost-img"
+                    style={{ objectPosition: card.photoPosition || '50% 20%' }}
                   />
                   <div style={{ position: 'relative', zIndex: 1, display: 'flex', justifyContent: 'space-between', width: '100%' }}>
                     <span className="badge-code">{card.code}</span>

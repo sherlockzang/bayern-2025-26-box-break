@@ -78,7 +78,7 @@ describe('Real 280-card catalog integration', () => {
     const nos = new Set(CARD_CATALOG.map((c) => c.cardNo));
     expect(nos.size).toBe(280);
     const kaneSquad = CARD_CATALOG.filter(
-      (c) => c.series === 'squad' && c.subject === '哈里·凯恩'
+      (c) => c.series === 'squad' && c.subject === 'Harry Kane'
     );
     expect(kaneSquad.length).toBeGreaterThanOrEqual(24);
   });

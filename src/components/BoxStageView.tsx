@@ -233,7 +233,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                   >
                     {slotCard.revealed && sDef ? (
                       <>
-                        <img src={assetUrl(sDef.photoPath)} alt={sDef.title} />
+                        <img
+                          src={assetUrl(sDef.photoPath)}
+                          alt={sDef.title}
+                          style={{ objectPosition: sDef.photoPosition || '50% 20%' }}
+                        />
                         <span
                           className="slot-mini-tag"
                           style={{ color: sVar.badgeColor }}
@@ -452,7 +456,12 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                     className="history-mini-card"
                     onClick={() => onInspectCard(def.cardNo)}
                   >
-                    <img src={assetUrl(def.photoPath)} alt={def.title} className="history-mini-thumb" />
+                    <img
+                      src={assetUrl(def.photoPath)}
+                      alt={def.title}
+                      className="history-mini-thumb"
+                      style={{ objectPosition: def.photoPosition || '50% 20%' }}
+                    />
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: variant.badgeColor, fontWeight: 700 }}>
                         {h.serialNumber ? formatSerial(h.serialNumber, h.printRun!) : variant.shortLabel} · 第{h.packNumber}包
@@ -546,7 +555,12 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                     style={{ width: '100%' }}
                     onClick={() => onInspectCard(def.cardNo)}
                   >
-                    <img src={assetUrl(def.photoPath)} alt={def.title} className="history-mini-thumb" />
+                    <img
+                      src={assetUrl(def.photoPath)}
+                      alt={def.title}
+                      className="history-mini-thumb"
+                      style={{ objectPosition: def.photoPosition || '50% 20%' }}
+                    />
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div style={{ fontSize: '0.78rem', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                         {def.title}

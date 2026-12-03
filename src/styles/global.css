@@ -1099,19 +1099,21 @@ textarea {
 
 .topps-headline {
   margin: 0;
-  font-size: 0.94rem;
+  font-size: 0.88rem;
   font-weight: 900;
-  line-height: 1.18;
-  letter-spacing: -0.01em;
+  line-height: 1.16;
+  letter-spacing: 0.01em;
   color: #0b0e14;
   white-space: normal;
   overflow: visible;
-  word-break: keep-all;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 
 .is-compact .topps-headline {
-  font-size: 0.72rem;
-  line-height: 1.15;
+  font-size: 0.66rem;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
 }
 
 .topps-subline {
