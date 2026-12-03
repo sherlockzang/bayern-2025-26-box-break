@@ -431,7 +431,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     {card.numberedTiers.length > 0 && (
                       <div className="binder-tiers-line">
                         <Sparkles size={10} />
-                        <span>含带编 {card.numberedTiers.map((t) => (t === 1 ? '1/1' : `/${t}`)).join(' · ')}</span>
+                        <span>带编 {card.numberedTiers.map((t) => (t === 1 ? '1/1' : `/${t}`)).join(' ')}</span>
                       </div>
                     )}
                   </div>
