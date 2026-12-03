@@ -830,6 +830,19 @@ textarea {
   transform: rotateY(180deg) translateY(-3px);
 }
 
+.card-front.has-tilt {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --glare-x: 50%;
+  --glare-y: 50%;
+  transition: transform 0.12s ease-out, box-shadow 0.2s ease;
+  will-change: transform;
+}
+
+.card-front.has-tilt:hover {
+  transform: rotateY(calc(180deg + var(--tilt-y, 0deg))) rotateX(var(--tilt-x, 0deg)) translateY(-3px);
+}
+
 .card-inner-frame {
   position: relative;
   flex: 1;
@@ -847,6 +860,206 @@ textarea {
   object-fit: cover;
   object-position: center 20%;
   display: block;
+}
+
+/* Specular Dynamic Pointer Glare Layer */
+.card-glare-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle 150px at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(255, 255, 255, 0.32) 0%,
+    rgba(255, 255, 255, 0.08) 45%,
+    transparent 75%
+  );
+  mix-blend-mode: screen;
+  transition: opacity 0.2s ease;
+}
+
+.card-front.has-tilt:hover .card-glare-layer {
+  opacity: 1;
+}
+
+/* Topps Optical Foil Overlays (always sit below z-index 4 text & crests) */
+.foil-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.foil-silver_prism {
+  background: linear-gradient(
+    118deg,
+    transparent 12%,
+    rgba(241, 245, 249, 0.32) 32%,
+    rgba(255, 255, 255, 0.5) 38%,
+    rgba(148, 163, 184, 0.18) 48%,
+    transparent 68%
+  );
+  background-size: 200% 200%;
+  mix-blend-mode: screen;
+  opacity: 0.48;
+  animation: foilSweep 5.5s ease-in-out infinite;
+}
+
+.foil-red_refractor {
+  background:
+    linear-gradient(
+      122deg,
+      transparent 16%,
+      rgba(255, 92, 122, 0.36) 36%,
+      rgba(255, 210, 218, 0.42) 42%,
+      rgba(220, 5, 45, 0.22) 52%,
+      transparent 72%
+    ),
+    radial-gradient(ellipse at 50% 0%, rgba(220, 5, 45, 0.16), transparent 65%);
+  background-size: 210% 210%;
+  mix-blend-mode: screen;
+  opacity: 0.54;
+  animation: foilSweep 5s ease-in-out infinite;
+}
+
+.foil-allianz_diamond {
+  background:
+    repeating-linear-gradient(
+      60deg,
+      rgba(186, 230, 253, 0.16) 0px,
+      rgba(186, 230, 253, 0.16) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      -60deg,
+      rgba(125, 211, 252, 0.16) 0px,
+      rgba(125, 211, 252, 0.16) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    linear-gradient(125deg, transparent 20%, rgba(186, 230, 253, 0.36) 45%, transparent 72%);
+  background-size: auto, auto, 220% 220%;
+  mix-blend-mode: screen;
+  opacity: 0.62;
+  animation: foilSweep 6s ease-in-out infinite;
+}
+
+.foil-relic {
+  background: radial-gradient(ellipse at 50% 100%, rgba(251, 146, 60, 0.18), transparent 62%);
+  mix-blend-mode: screen;
+  opacity: 0.6;
+}
+
+.foil-num_50 {
+  background: linear-gradient(
+    115deg,
+    transparent 15%,
+    rgba(254, 240, 138, 0.34) 36%,
+    rgba(216, 176, 91, 0.42) 44%,
+    transparent 68%
+  );
+  background-size: 210% 210%;
+  mix-blend-mode: screen;
+  opacity: 0.52;
+  animation: foilSweep 4.8s ease-in-out infinite;
+}
+
+.foil-num_25,
+.foil-auto_25 {
+  background:
+    linear-gradient(
+      120deg,
+      transparent 14%,
+      rgba(253, 186, 116, 0.38) 36%,
+      rgba(249, 115, 22, 0.44) 44%,
+      rgba(255, 237, 213, 0.35) 50%,
+      transparent 72%
+    );
+  background-size: 210% 210%;
+  mix-blend-mode: screen;
+  opacity: 0.56;
+  animation: foilSweep 4.5s ease-in-out infinite;
+}
+
+.foil-auto {
+  background:
+    linear-gradient(
+      125deg,
+      transparent 18%,
+      rgba(147, 197, 253, 0.34) 40%,
+      rgba(96, 165, 250, 0.42) 46%,
+      transparent 68%
+    ),
+    radial-gradient(circle at 80% 15%, rgba(96, 165, 250, 0.2), transparent 55%);
+  background-size: 200% 200%, auto;
+  mix-blend-mode: screen;
+  opacity: 0.52;
+  animation: foilSweep 5.2s ease-in-out infinite;
+}
+
+.foil-num_10,
+.foil-auto_10 {
+  background:
+    linear-gradient(
+      120deg,
+      transparent 14%,
+      rgba(244, 63, 94, 0.36) 36%,
+      rgba(192, 132, 252, 0.44) 44%,
+      rgba(253, 224, 71, 0.26) 52%,
+      transparent 74%
+    );
+  background-size: 220% 220%;
+  mix-blend-mode: screen;
+  opacity: 0.58;
+  animation: foilSweep 4.2s ease-in-out infinite;
+}
+
+.foil-num_5,
+.foil-auto_relic_5 {
+  background:
+    linear-gradient(
+      118deg,
+      transparent 10%,
+      rgba(251, 113, 133, 0.42) 34%,
+      rgba(255, 255, 255, 0.48) 42%,
+      rgba(253, 224, 71, 0.38) 50%,
+      transparent 74%
+    );
+  background-size: 230% 230%;
+  mix-blend-mode: screen;
+  opacity: 0.62;
+  animation: foilSweep 3.8s ease-in-out infinite;
+}
+
+.foil-num_1 {
+  background:
+    repeating-conic-gradient(
+      from 0deg at 50% 42%,
+      rgba(253, 224, 71, 0.22) 0deg 10deg,
+      rgba(255, 255, 255, 0.06) 10deg 20deg,
+      rgba(234, 179, 8, 0.24) 20deg 30deg
+    ),
+    linear-gradient(120deg, transparent 15%, rgba(254, 249, 195, 0.45) 45%, transparent 72%);
+  background-size: auto, 220% 220%;
+  mix-blend-mode: screen;
+  opacity: 0.68;
+  animation: foilSweep 3.4s ease-in-out infinite;
+}
+
+@keyframes foilSweep {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
 }
 
 /* Topps Parallel Border Finishes */
@@ -934,6 +1147,10 @@ textarea {
 
 .modal-card-preview-box .card-front:hover {
   transform: translateY(-2px);
+}
+
+.modal-card-preview-box .card-front.has-tilt:hover {
+  transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-2px);
 }
 
 .topps-front-header {
@@ -1140,17 +1357,34 @@ textarea {
   border-radius: 4px;
   background: linear-gradient(
     90deg,
-    rgba(255, 255, 255, 0.92) 0%,
-    rgba(241, 245, 249, 0.95) 60%,
-    rgba(226, 232, 240, 0.9) 100%
+    rgba(255, 255, 255, 0.94) 0%,
+    rgba(241, 245, 249, 0.96) 60%,
+    rgba(226, 232, 240, 0.92) 100%
   );
   border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 3px 12px rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 2px 6px;
   overflow: hidden;
+}
+
+.topps-auto-strip::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(56, 189, 248, 0.14) 38%,
+    rgba(255, 255, 255, 0.45) 45%,
+    rgba(192, 132, 252, 0.14) 52%,
+    transparent 70%
+  );
+  pointer-events: none;
 }
 
 .topps-auto-strip::after {
@@ -1166,6 +1400,8 @@ textarea {
 }
 
 .topps-auto-strip img.sig-img {
+  position: relative;
+  z-index: 1;
   max-height: 34px;
   max-width: 92%;
   object-fit: contain;
@@ -1173,8 +1409,18 @@ textarea {
 }
 
 .topps-auto-strip.ink-gold {
-  background: linear-gradient(90deg, rgba(24, 24, 27, 0.92), rgba(39, 39, 42, 0.95));
+  background: linear-gradient(90deg, rgba(24, 24, 27, 0.94), rgba(39, 39, 42, 0.96));
   border-color: #fde047;
+}
+
+.topps-auto-strip.ink-gold::before {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(253, 224, 71, 0.16) 42%,
+    rgba(255, 255, 255, 0.14) 48%,
+    transparent 68%
+  );
 }
 
 .topps-auto-strip.ink-gold::after {
@@ -1191,15 +1437,20 @@ textarea {
   flex-shrink: 0;
   border-radius: 4px;
   padding: 3px;
-  background: linear-gradient(145deg, #e2e8f0, #64748b);
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.62);
+  background: linear-gradient(145deg, #f1f5f9 0%, #94a3b8 48%, #475569 100%);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.7),
+    0 3px 12px rgba(0, 0, 0, 0.62);
 }
 
 .relic-swatch {
   width: 100%;
   height: 100%;
   border-radius: 2px;
-  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.72);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.35);
   position: relative;
   overflow: hidden;
 }
@@ -1273,8 +1524,34 @@ textarea {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
-  padding: 10px 0 4px;
+  gap: 16px;
+  padding: 6px 0 4px;
+}
+
+.spotlight-hit-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  animation: hitBurst 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes hitBurst {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .spotlight-stack-wrap {
@@ -1283,6 +1560,23 @@ textarea {
   justify-content: center;
   align-items: center;
   padding: 8px 16px;
+  border-radius: 20px;
+  transition: filter 0.3s ease;
+}
+
+.spotlight-stack-wrap.hit-aura-tier-mid {
+  filter: drop-shadow(0 0 22px rgba(56, 189, 248, 0.32));
+}
+
+.spotlight-stack-wrap.hit-aura-tier-high {
+  filter: drop-shadow(0 0 30px rgba(250, 204, 21, 0.46));
+}
+
+.spotlight-kbd-hint {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  text-align: center;
 }
 
 .stack-shadow-card {
@@ -1385,11 +1679,41 @@ textarea {
   object-fit: contain;
 }
 
-/* Authentic Physical Topps NOW / Team Set Card Back */
-.topps-editorial-back {
+/* Modal 3D Flip Scene */
+.modal-flip-scene {
   width: 100%;
   max-width: 300px;
   aspect-ratio: 2.5 / 3.5;
+  perspective: 1400px;
+}
+
+.modal-flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.modal-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.modal-flip-face-back {
+  transform: rotateY(180deg);
+}
+
+/* Authentic Physical Topps NOW / Team Set Card Back */
+.topps-editorial-back {
+  width: 100%;
+  height: 100%;
   background: #f4f5f7;
   padding: 6px;
   border-radius: 10px;
@@ -1734,6 +2058,21 @@ textarea {
   text-align: left;
   position: relative;
   overflow: hidden;
+  align-self: start;
+}
+
+.binder-slot-unowned::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(9, 10, 15, 0.25) 0%,
+    rgba(9, 10, 15, 0.45) 45%,
+    rgba(9, 10, 15, 0.88) 100%
+  );
+  pointer-events: none;
 }
 
 .binder-slot-unowned:hover {
@@ -1744,7 +2083,7 @@ textarea {
 .binder-slot-ghost-img {
   position: absolute;
   inset: 0;
-  opacity: 0.12;
+  opacity: 0.16;
   filter: grayscale(100%);
   object-fit: cover;
   width: 100%;
@@ -1752,23 +2091,81 @@ textarea {
   pointer-events: none;
 }
 
-.binder-owned-wrap {
-  position: relative;
+.binder-tiers-line {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--champ-gold);
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-.binder-count-chip {
-  position: absolute;
-  top: 40px;
-  right: 10px;
-  z-index: 6;
+.binder-owned-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.binder-card-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 800;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: rgba(9, 10, 15, 0.9);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  color: #ffffff;
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.binder-meta-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.binder-meta-code {
+  color: var(--text-muted);
+}
+
+.binder-meta-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+/* Pool Config Weight Table */
+.pool-weight-row {
+  display: grid;
+  grid-template-columns: 1fr 78px 78px;
+  align-items: center;
+  gap: 8px;
+}
+
+.pool-weight-header {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.pool-weight-header span:not(:first-child) {
+  text-align: right;
 }
 
 /* Modal */
@@ -1942,5 +2339,35 @@ textarea {
 
   .modal-right {
     padding: 16px;
+  }
+
+  .spotlight-kbd-hint {
+    display: none;
+  }
+
+  .pool-weight-row {
+    grid-template-columns: 1fr 68px 68px;
+    gap: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .foil-overlay,
+  .spotlight-hit-banner {
+    animation: none !important;
+  }
+
+  .card-flip-inner,
+  .modal-flip-inner,
+  .card-front.has-tilt {
+    transition: none !important;
+  }
+
+  .card-front.has-tilt:hover {
+    transform: rotateY(180deg) !important;
+  }
+
+  .modal-card-preview-box .card-front.has-tilt:hover {
+    transform: none !important;
   }
 }

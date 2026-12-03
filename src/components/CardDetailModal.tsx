@@ -3,6 +3,8 @@ import {
   Award,
   Calendar,
   Camera,
+  ChevronLeft,
+  ChevronRight,
   ExternalLink,
   Layers,
   MapPin,
@@ -32,6 +34,8 @@ interface CardDetailModalProps {
   card: CardDefinition | null;
   binderEntry?: BinderCardEntry;
   issuedSerials: Record<string, number[]>;
+  totalCards?: number;
+  onNavigateCard?: (cardNo: number) => void;
   onClose: () => void;
 }
 
@@ -39,6 +43,8 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
   card,
   binderEntry,
   issuedSerials,
+  totalCards = 280,
+  onNavigateCard,
   onClose,
 }) => {
   const [previewVariant, setPreviewVariant] = useState<VariantId>('base');
@@ -70,11 +76,19 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
   useEffect(() => {
     if (!card) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+      } else if (e.key === 'ArrowLeft' && onNavigateCard && card.cardNo > 1) {
+        e.preventDefault();
+        onNavigateCard(card.cardNo - 1);
+      } else if (e.key === 'ArrowRight' && onNavigateCard && card.cardNo < totalCards) {
+        e.preventDefault();
+        onNavigateCard(card.cardNo + 1);
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [card, onClose]);
+  }, [card, totalCards, onNavigateCard, onClose]);
 
   if (!card) return null;
 
@@ -91,8 +105,19 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
   ];
 
   const pvCfg = VARIANT_MAP[previewVariant];
+  const matchingNumbered = binderEntry?.numberedCopies.find(
+    (nc) => nc.variantId === previewVariant
+  );
+  const previewSerial =
+    pvCfg.isNumbered && pvCfg.printRun
+      ? matchingNumbered?.serialNumber ?? 1
+      : undefined;
+  const previewPrintRun = pvCfg.isNumbered ? pvCfg.printRun : undefined;
   const showAuto = Boolean(pvCfg.isAuto && card.supportsAuto && card.signaturePath);
   const showRelic = Boolean(pvCfg.isRelic && card.supportsRelic);
+  const displayPlayers = card.players?.some((p) => /[A-Za-z]/.test(p))
+    ? card.players.filter((p) => /[A-Za-z]/.test(p))
+    : card.players ?? [];
 
   const specialParallelIds: VariantId[] = [
     ...card.availableParallels.filter((v) => v !== 'base'),
@@ -112,22 +137,32 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
     >
       <div className="modal-panel">
         <div className="modal-left">
-          {!showCardBack ? (
-            <div className="modal-card-preview-box">
-              <ToppsCardFront
-                card={card}
-                variantId={previewVariant}
-                interactive={true}
-                onClick={() => setShowCardBack(true)}
-                titleHint="点击翻转查看 Topps 实体卡背"
-              />
-            </div>
-          ) : (
-            <div
-              className="topps-editorial-back"
-              onClick={() => setShowCardBack(false)}
-              title="点击翻回卡面正面"
-            >
+          <div className="modal-flip-scene modal-card-preview-box">
+            <div className={`modal-flip-inner ${showCardBack ? 'is-flipped' : ''}`}>
+              <div className="modal-flip-face modal-flip-face-front">
+                <ToppsCardFront
+                  card={card}
+                  variantId={previewVariant}
+                  serialNumber={previewSerial}
+                  printRun={previewPrintRun}
+                  interactive={!showCardBack}
+                  onClick={() => setShowCardBack(true)}
+                  titleHint="点击翻转查看 Topps 实体卡背"
+                />
+              </div>
+              <div
+                className="modal-flip-face modal-flip-face-back topps-editorial-back"
+                onClick={() => setShowCardBack(false)}
+                role="button"
+                tabIndex={showCardBack ? 0 : -1}
+                onKeyDown={(e) => {
+                  if (showCardBack && (e.key === 'Enter' || e.key === ' ')) {
+                    e.preventDefault();
+                    setShowCardBack(false);
+                  }
+                }}
+                title="点击翻回卡面正面"
+              >
               <div className="topps-editorial-back-inner">
                 {/* Authentic Topps Solid Navy + Bayern Red Header Band */}
                 <div className="ed-back-band">
@@ -263,8 +298,9 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   <span>© FC BAYERN MÜNCHEN · 2025–26</span>
                 </div>
               </div>
+              </div>
             </div>
-          )}
+          </div>
 
           <div style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
@@ -346,17 +382,45 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
               </div>
               <h2 style={{ margin: '0 0 4px', fontSize: '1.45rem' }}>{card.title}</h2>
               <div style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-                {card.subject} · {card.subtitle}
+                {card.subject.toLowerCase() !== card.title.toLowerCase()
+                  ? `${card.subject} · ${card.subtitle}`
+                  : card.subtitle}
               </div>
             </div>
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={onClose}
-              aria-label="关闭卡片详情"
-            >
-              <X size={18} />
-            </button>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
+              {onNavigateCard && (
+                <>
+                  <button
+                    type="button"
+                    className="icon-btn"
+                    disabled={card.cardNo <= 1}
+                    onClick={() => onNavigateCard(card.cardNo - 1)}
+                    aria-label="上一张卡片"
+                    title="上一张 (←)"
+                  >
+                    <ChevronLeft size={18} />
+                  </button>
+                  <button
+                    type="button"
+                    className="icon-btn"
+                    disabled={card.cardNo >= totalCards}
+                    onClick={() => onNavigateCard(card.cardNo + 1)}
+                    aria-label="下一张卡片"
+                    title="下一张 (→)"
+                  >
+                    <ChevronRight size={18} />
+                  </button>
+                </>
+              )}
+              <button
+                type="button"
+                className="icon-btn"
+                onClick={onClose}
+                aria-label="关闭卡片详情"
+              >
+                <X size={18} />
+              </button>
+            </div>
           </div>
 
           <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.65, color: '#d8dde9' }}>
@@ -447,13 +511,13 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
             </div>
           )}
 
-          {card.players && card.players.length > 0 && (
+          {displayPlayers.length > 0 && (
             <div className="detail-section">
               <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                 <Users size={14} color="#38BDF8" /> 出镜人物
               </h4>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
-                {card.players.map((p) => (
+                {displayPlayers.map((p) => (
                   <span key={p} className="tag-chip">
                     {p}
                   </span>

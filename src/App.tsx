@@ -186,6 +186,8 @@ export const App: React.FC = () => {
         card={inspectedCard}
         binderEntry={inspectedCard ? save.binder[inspectedCard.cardNo] : undefined}
         issuedSerials={save.issuedSerials}
+        totalCards={CARD_CATALOG.length}
+        onNavigateCard={setInspectCardNo}
         onClose={() => setInspectCardNo(null)}
       />
     </>

@@ -71,16 +71,51 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     setSpotlightIndex(firstUnrevealed === -1 ? save.activePack.cards.length : firstUnrevealed);
   }, [activePackKey]);
 
-  // If user clicks "一键翻完整包", jump straight to the 5-card pack review
   const allRevealedInActive = save.activePack
     ? save.activePack.cards.every((c) => c.revealed)
     : false;
+  const activeCardCount = save.activePack?.cards.length ?? 0;
+  const isReviewModeActive =
+    Boolean(save.activePack) && allRevealedInActive && spotlightIndex >= activeCardCount;
 
   useEffect(() => {
-    if (allRevealedInActive && spotlightIndex < (save.activePack?.cards.length ?? 5)) {
-      // Only auto-jump if more than 1 card was flipped at once or if already at final review
-    }
-  }, [allRevealedInActive, spotlightIndex, save.activePack]);
+    const activePack = save.activePack;
+    if (!activePack || isReviewModeActive) return;
+    const packCards = activePack.cards;
+    const idx = Math.min(spotlightIndex, packCards.length - 1);
+    const current = packCards[idx];
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"]')) return;
+      const targetEl = e.target as HTMLElement | null;
+      const tag = targetEl?.tagName ?? '';
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(tag) || targetEl?.isContentEditable) return;
+
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        setSpotlightIndex((prev) => Math.min(packCards.length - 1, prev + 1));
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        setSpotlightIndex((prev) => Math.max(0, prev - 1));
+      } else if (e.key === ' ' || e.key === 'Enter') {
+        if (tag === 'BUTTON' || tag === 'A') return;
+        e.preventDefault();
+        if (!current.revealed) {
+          onRevealSlot(idx);
+        } else {
+          const nextUnrev = packCards.findIndex((c, i) => i > idx && !c.revealed);
+          if (nextUnrev !== -1) {
+            setSpotlightIndex(nextUnrev);
+          } else if (idx + 1 < packCards.length && !packCards[idx + 1].revealed) {
+            setSpotlightIndex(idx + 1);
+          } else {
+            setSpotlightIndex(packCards.length);
+          }
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [save.activePack, isReviewModeActive, spotlightIndex, onRevealSlot]);
 
   // Active pack sequential spotlight & review
   if (save.activePack) {
@@ -98,6 +133,28 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
       const nextUnrevealedAfterCurrent = cards.findIndex(
         (c, i) => i > idx && !c.revealed
       );
+
+      const getHitCallout = () => {
+        if (!currentPulled.revealed || vCfg.rarityRank < 4) return null;
+        if (currentPulled.variantId === 'num_1') return '1/1 FOILFRACTOR HIT!';
+        if (currentPulled.variantId === 'auto_relic_5') return 'CERTIFIED AUTOGRAPH & RELIC /5 HIT!';
+        if (vCfg.isAuto && currentPulled.printRun) return `TOPPS CERTIFIED AUTOGRAPH /${currentPulled.printRun}!`;
+        if (vCfg.isAuto) return 'TOPPS CERTIFIED AUTOGRAPH!';
+        if (vCfg.isRelic) return 'MATCH-WORN RELIC HIT!';
+        if (vCfg.isNumbered && currentPulled.serialNumber && currentPulled.printRun) {
+          return `LIMITED NUMBERED ${formatSerial(currentPulled.serialNumber, currentPulled.printRun)}!`;
+        }
+        return 'ICY DIAMOND PARALLEL!';
+      };
+
+      const hitCallout = getHitCallout();
+      const hitAuraClass = currentPulled.revealed
+        ? vCfg.rarityRank >= 8
+          ? 'hit-aura-tier-high'
+          : vCfg.rarityRank >= 4
+          ? 'hit-aura-tier-mid'
+          : ''
+        : '';
 
       const handleNextCard = () => {
         if (nextUnrevealedAfterCurrent !== -1) {
@@ -156,7 +213,21 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
           {/* Single-Card Center Spotlight */}
           <div className="spotlight-stage">
-            <div className="spotlight-stack-wrap">
+            {hitCallout && (
+              <div
+                className="spotlight-hit-banner"
+                style={{
+                  color: vCfg.badgeColor,
+                  borderColor: `${vCfg.badgeColor}66`,
+                  background: `${vCfg.badgeColor}18`,
+                }}
+              >
+                <Sparkles size={14} />
+                <span>{hitCallout}</span>
+              </div>
+            )}
+
+            <div className={`spotlight-stack-wrap ${hitAuraClass}`}>
               {idx < cards.length - 1 && (
                 <>
                   <div className="stack-shadow-card stack-back-2" />
@@ -213,6 +284,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                   </button>
                 </>
               )}
+            </div>
+            <div className="spotlight-kbd-hint">
+              快捷键：空格翻卡 / 下一张 · ← → 切换卡位
             </div>
 
             {/* Pack Slot Progress Strip */}
@@ -486,6 +560,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
   const currentBoxHits = boxHistory
     .flatMap((p) => p.cards.map((c) => ({ ...c, packNumber: p.packNumber })))
     .filter((c) => c.variantId !== 'base')
+    .sort((a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank)
     .slice(0, 8);
 
   return (
@@ -611,16 +686,24 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               >
                 <div className="pack-crimp-top" />
                 <div>
-                  <div className="pack-num-label">PACK {String(packNo).padStart(2, '0')}</div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '10px' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                    <div className="pack-num-label">PACK {String(packNo).padStart(2, '0')}</div>
                     {!isOpened && (
-                      <img src={assetUrl('/assets/fcb-crest.png')} alt="" style={{ width: '24px', height: '24px' }} />
+                      <img src={assetUrl('/assets/fcb-crest.png')} alt="" style={{ width: '20px', height: '20px' }} />
                     )}
-                    <div className="pack-title-center">
-                      {isOpened ? 'OPENED' : 'TOPPS NOW'}
-                    </div>
                   </div>
-                  <div style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.78)', marginTop: '4px' }}>
+                  <div style={{ marginTop: '10px' }}>
+                    {!isOpened ? (
+                      <img
+                        src={assetUrl('/assets/topps-now-logo.svg')}
+                        alt="TOPPS NOW"
+                        style={{ height: '16px', width: 'auto', display: 'block', filter: 'drop-shadow(0 1px 3px rgba(0,0,0,0.45))' }}
+                      />
+                    ) : (
+                      <div className="pack-title-center">OPENED</div>
+                    )}
+                  </div>
+                  <div style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.82)', marginTop: '6px' }}>
                     {isOpened ? (
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
                         <CheckCircle2 size={12} color="#4ade80" /> 已拆开

@@ -43,11 +43,36 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
   const showRelic = Boolean(variant.isRelic && card.supportsRelic);
   const useGoldInk = variantId === 'num_1' || variantId === 'auto_relic_5';
   const isTrophyOrOne = card.series === 'trophies' || variantId === 'num_1';
+  const enableTilt = interactive && !compact;
+
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!enableTilt || e.pointerType !== 'mouse') return;
+    const rect = e.currentTarget.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const nx = (e.clientX - rect.left) / rect.width;
+    const ny = (e.clientY - rect.top) / rect.height;
+    const tiltY = (nx - 0.5) * 14;
+    const tiltX = (0.5 - ny) * 14;
+    e.currentTarget.style.setProperty('--tilt-x', `${tiltX.toFixed(2)}deg`);
+    e.currentTarget.style.setProperty('--tilt-y', `${tiltY.toFixed(2)}deg`);
+    e.currentTarget.style.setProperty('--glare-x', `${(nx * 100).toFixed(1)}%`);
+    e.currentTarget.style.setProperty('--glare-y', `${(ny * 100).toFixed(1)}%`);
+  };
+
+  const handlePointerLeave = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!enableTilt) return;
+    e.currentTarget.style.setProperty('--tilt-x', '0deg');
+    e.currentTarget.style.setProperty('--tilt-y', '0deg');
+    e.currentTarget.style.setProperty('--glare-x', '50%');
+    e.currentTarget.style.setProperty('--glare-y', '50%');
+  };
 
   return (
     <div
-      className={`card-face card-front variant-${variantId} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''}`}
+      className={`card-face card-front variant-${variantId} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''} ${enableTilt ? 'has-tilt' : ''}`}
       onClick={() => onClick && onClick()}
+      onPointerMove={handlePointerMove}
+      onPointerLeave={handlePointerLeave}
       role={onClick ? 'button' : undefined}
       tabIndex={onClick && interactive ? 0 : -1}
       onKeyDown={(e) => {
@@ -68,8 +93,9 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
           style={{ objectPosition: card.photoPosition || '50% 20%' }}
         />
         {variantId !== 'base' && (
-          <div className={`foil-overlay foil-${variantId}`} />
+          <div className={`foil-overlay foil-${variantId}`} aria-hidden="true" />
         )}
+        {enableTilt && <div className="card-glare-layer" aria-hidden="true" />}
 
         {/* Top Photo Header: Topps NOW Lockup (Left) + Foil Stamp Serial (Right) */}
         <div className="topps-front-header">

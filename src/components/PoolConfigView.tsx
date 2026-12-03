@@ -222,7 +222,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
           </select>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '16px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '16px' }}>
           <div className="detail-section">
             <h4>6 大系列抽取权重</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
@@ -256,13 +256,18 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
           </div>
 
           <div className="detail-section">
-            <h4>版本、签字与物料权重（普通位 / 保底高光位）</h4>
+            <h4>版本、签字与物料权重</h4>
+            <div className="pool-weight-row pool-weight-header">
+              <span>版本 / 工艺</span>
+              <span>普通位</span>
+              <span>高光位</span>
+            </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
               {VARIANT_LIST.map((v) => {
                 const cur = config.variants[v.id];
                 return (
-                  <div key={v.id} style={{ display: 'grid', gridTemplateColumns: '1fr 80px 80px', alignItems: 'center', gap: '8px' }}>
-                    <span style={{ fontSize: '0.8rem', fontWeight: 600, color: v.badgeColor }}>
+                  <div key={v.id} className="pool-weight-row">
+                    <span style={{ fontSize: '0.8rem', fontWeight: 600, color: v.badgeColor, minWidth: 0 }}>
                       {v.name}
                     </span>
                     <input
@@ -270,8 +275,9 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
                       min={0}
                       step={1}
                       title="普通卡位权重"
+                      aria-label={`${v.name} 普通卡位权重`}
                       className="filter-select"
-                      style={{ padding: '5px 8px', textAlign: 'right' }}
+                      style={{ padding: '5px 8px', textAlign: 'right', width: '100%' }}
                       value={cur.standardWeight}
                       onChange={(e) =>
                         handleVariantWeightChange(v.id, 'variantWeightsStandard', Number(e.target.value))
@@ -282,8 +288,9 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
                       min={0}
                       step={1}
                       title="保底/高光卡位权重"
+                      aria-label={`${v.name} 高光卡位权重`}
                       className="filter-select"
-                      style={{ padding: '5px 8px', textAlign: 'right' }}
+                      style={{ padding: '5px 8px', textAlign: 'right', width: '100%' }}
                       value={cur.specialSlotWeight}
                       onChange={(e) =>
                         handleVariantWeightChange(v.id, 'variantWeightsSpecialSlot', Number(e.target.value))

@@ -344,10 +344,25 @@ export const BinderView: React.FC<BinderViewProps> = ({
         </select>
       </div>
 
-      <div style={{ marginBottom: '12px', fontSize: '0.82rem', color: 'var(--text-secondary)', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '8px' }}>
+      <div style={{ marginBottom: '12px', fontSize: '0.82rem', color: 'var(--text-secondary)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
         <span>
           当前筛选显示 <strong>{filteredCards.length}</strong> 张独立卡号（点击任意卡面可预览平行/签字/物料工艺与高清大图）
         </span>
+        {(search.trim() !== '' || seriesFilter !== 'all' || ownershipFilter !== 'all' || rarityFilter !== 'all') && (
+          <button
+            type="button"
+            className="btn-secondary"
+            style={{ padding: '4px 10px', fontSize: '0.76rem' }}
+            onClick={() => {
+              setSearch('');
+              setSeriesFilter('all');
+              setOwnershipFilter('all');
+              setRarityFilter('all');
+            }}
+          >
+            清空筛选
+          </button>
+        )}
       </div>
 
       {filteredCards.length === 0 ? (
@@ -374,6 +389,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
             const entry = binder[card.cardNo];
             if (!entry) {
               const s = SERIES_MAP[card.series];
+              const showDistinctSubject = card.subject.toLowerCase() !== card.title.toLowerCase();
               return (
                 <button
                   key={card.cardNo}
@@ -388,13 +404,13 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     className="binder-slot-ghost-img"
                     style={{ objectPosition: card.photoPosition || '50% 20%' }}
                   />
-                  <div style={{ position: 'relative', zIndex: 1, display: 'flex', justifyContent: 'space-between', width: '100%' }}>
+                  <div style={{ position: 'relative', zIndex: 2, display: 'flex', justifyContent: 'space-between', width: '100%' }}>
                     <span className="badge-code">{card.code}</span>
                     <span style={{ fontSize: '0.68rem', color: 'var(--text-muted)', fontWeight: 700 }}>
                       未拥有
                     </span>
                   </div>
-                  <div style={{ position: 'relative', zIndex: 1 }}>
+                  <div style={{ position: 'relative', zIndex: 2 }}>
                     <span
                       className="series-pill"
                       style={{
@@ -406,16 +422,16 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     >
                       {s.name}
                     </span>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#cbd5e1' }}>
+                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#e2e8f0', lineHeight: 1.2 }}>
                       {card.title}
                     </div>
-                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginTop: '2px' }}>
-                      {card.subject} · {card.subtitle}
+                    <div style={{ fontSize: '0.71rem', color: '#94a3b8', marginTop: '3px', lineHeight: 1.3 }}>
+                      {showDistinctSubject ? `${card.subject} · ${card.subtitle}` : card.subtitle}
                     </div>
                     {card.numberedTiers.length > 0 && (
-                      <div style={{ fontSize: '0.68rem', color: 'var(--champ-gold)', marginTop: '6px', display: 'flex', alignItems: 'center', gap: 4 }}>
-                        <Sparkles size={11} />
-                        含带编：{card.numberedTiers.map((t) => (t === 1 ? '1/1' : `/${t}`)).join(' ')}
+                      <div className="binder-tiers-line">
+                        <Sparkles size={10} />
+                        <span>含带编 {card.numberedTiers.map((t) => (t === 1 ? '1/1' : `/${t}`)).join(' · ')}</span>
                       </div>
                     )}
                   </div>
@@ -426,6 +442,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
             const highestVariant = getHighestOwnedVariant(entry);
             const bestSerial = getBestSerialForDisplay(entry);
             const totalCount = getBinderCardTotalCount(entry);
+            const highestCfg = VARIANT_MAP[highestVariant];
 
             return (
               <div key={card.cardNo} className="binder-owned-wrap">
@@ -438,12 +455,22 @@ export const BinderView: React.FC<BinderViewProps> = ({
                   onInspect={() => onInspectCard(card.cardNo)}
                   compact
                 />
-                <span className="binder-count-chip" title="累计拥有张数">
-                  <CheckCircle2 size={10} color="#4ade80" style={{ verticalAlign: 'middle', marginRight: 3 }} />
-                  {bestSerial
-                    ? `${formatSerial(bestSerial.serialNumber, bestSerial.printRun)} · 共${totalCount}张`
-                    : `×${totalCount}`}
-                </span>
+                <div className="binder-card-meta-bar">
+                  <span className="binder-meta-left" style={{ color: highestCfg.badgeColor }}>
+                    <span className="binder-meta-code">{card.code}</span>
+                    <span>
+                      {bestSerial
+                        ? formatSerial(bestSerial.serialNumber, bestSerial.printRun)
+                        : highestVariant !== 'base'
+                        ? highestCfg.shortLabel
+                        : 'BASE'}
+                    </span>
+                  </span>
+                  <span className="binder-meta-count" title="累计拥有张数">
+                    <CheckCircle2 size={11} color="#4ade80" />
+                    <span>×{totalCount}</span>
+                  </span>
+                </div>
               </div>
             );
           })}
