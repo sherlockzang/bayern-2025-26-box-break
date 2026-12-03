@@ -1171,6 +1171,8 @@ textarea {
   flex-direction: column;
   align-items: flex-end;
   gap: 4px;
+  min-width: 0;
+  max-width: 62%;
 }
 
 .topps-front-logo {
@@ -1192,6 +1194,9 @@ textarea {
   background: rgba(9, 10, 15, 0.76);
   letter-spacing: 0.04em;
   white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
@@ -2348,6 +2353,71 @@ textarea {
   .pool-weight-row {
     grid-template-columns: 1fr 68px 68px;
     gap: 6px;
+  }
+
+  /* Ensure 2-column mobile pack review cards use compact Topps badges & nameplate spacing */
+  .rip-cards-row .topps-front-header {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    gap: 4px;
+  }
+
+  .rip-cards-row .topps-front-logo {
+    height: 14px;
+  }
+
+  .rip-cards-row .topps-foil-stamp {
+    font-size: 0.54rem;
+    padding: 1px 4px;
+  }
+
+  .rip-cards-row .badge-new {
+    font-size: 0.5rem;
+    padding: 1px 4px;
+  }
+
+  .rip-cards-row .topps-bar-crest-wrap {
+    left: 5px;
+    bottom: 4px;
+    width: 26px;
+    height: 26px;
+    border-width: 1.5px;
+    padding: 2px;
+  }
+
+  .rip-cards-row .topps-bar-upper {
+    border-top-width: 1.5px;
+    border-right-width: 4px;
+    padding: 3px 6px 2px 35px;
+  }
+
+  .rip-cards-row .topps-bar-lower {
+    padding: 2px 6px 3px 35px;
+  }
+
+  .rip-cards-row .topps-headline {
+    font-size: 0.66rem;
+    line-height: 1.14;
+  }
+
+  .rip-cards-row .topps-subline {
+    font-size: 0.48rem;
+    line-height: 1.16;
+  }
+
+  .rip-cards-row .topps-auto-strip {
+    height: 28px;
+  }
+
+  .rip-cards-row .topps-auto-strip img.sig-img {
+    max-height: 22px;
+  }
+
+  .rip-cards-row .topps-relic-window {
+    width: 34px;
+    height: 28px;
+    padding: 2px;
   }
 }
 

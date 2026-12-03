@@ -4893,11 +4893,382 @@
     "cardNo": 123,
     "code": "FCB-123",
     "series": "moments",
+    "title": "卡尔攻破门兴",
+    "subtitle": "2025-10-25 · 2025–26 德甲第8轮",
+    "subject": "门兴格拉德巴赫",
+    "description": "2025-10-25 2025–26 德甲第8轮对阵门兴格拉德巴赫（客场大胜）。小将伦纳特·卡尔攻入球队第三球后挥拳庆祝。",
+    "photoPath": "/cards/FCB-123.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-18-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/union-berlin-vs-bayern-munich-predicted-line-ups-attacking-changes-for-the-visitors/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-18-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/lennart-karl.svg",
+    "players": [
+      "Lennart Karl"
+    ],
+    "matchMeta": {
+      "date": "2025-10-25",
+      "competition": "2025–26 德甲第8轮",
+      "opponent": "门兴格拉德巴赫",
+      "score": "客场大胜",
+      "event": "小将伦纳特·卡尔攻入球队第三球后挥拳庆祝"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 124,
+    "code": "FCB-124",
+    "series": "moments",
+    "title": "卡尔热身赛破门",
+    "subtitle": "2026-01-06 · 冬歇期热身赛",
+    "subject": "萨尔茨堡红牛",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。伦纳特·卡尔热身赛破门后庆祝，展现一线队冲击力。",
+    "photoPath": "/cards/FCB-124.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-red-bull-salzburg-v-fc-bayern-munchen-friendly-match-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/preview-bayern-munich-vs-vfl-wolfsburg-harry-kane-and-co-return-to-bundesliga-action/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-red-bull-salzburg-v-fc-bayern-munchen-friendly-match-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/lennart-karl.svg",
+    "players": [
+      "Lennart Karl"
+    ],
+    "matchMeta": {
+      "date": "2026-01-06",
+      "competition": "冬歇期热身赛",
+      "opponent": "萨尔茨堡红牛",
+      "score": "5–0（客胜）",
+      "event": "伦纳特·卡尔热身赛破门后庆祝，展现一线队冲击力"
+    },
+    "photoPosition": "46% 20%"
+  },
+  {
+    "cardNo": 125,
+    "code": "FCB-125",
+    "series": "moments",
+    "title": "卡尔主场建功",
+    "subtitle": "2025-11-22 · 2025–26 德甲第11轮",
+    "subject": "弗赖堡",
+    "description": "2025-11-22 2025–26 德甲第11轮对阵弗赖堡（主场取胜）。伦纳特·卡尔接应破门后欢呼庆祝，为球队打开胜利之门。",
+    "photoPath": "/cards/FCB-125.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sport-club-freiburg-bundesliga-22-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bundesliga-3-things-md-11/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-sport-club-freiburg-bundesliga-22-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/lennart-karl.svg",
+    "players": [
+      "Lennart Karl"
+    ],
+    "matchMeta": {
+      "date": "2025-11-22",
+      "competition": "2025–26 德甲第11轮",
+      "opponent": "弗赖堡",
+      "score": "主场取胜",
+      "event": "伦纳特·卡尔接应破门后欢呼庆祝，为球队打开胜利之门"
+    },
+    "photoPosition": "57% 20%"
+  },
+  {
+    "cardNo": 126,
+    "code": "FCB-126",
+    "series": "moments",
+    "title": "卡尔欧冠破门",
+    "subtitle": "2025-10-22 · 2025–26 欧冠联赛阶段",
+    "subject": "布鲁日",
+    "description": "2025-10-22 2025–26 欧冠联赛阶段对阵布鲁日（主场取胜）。伦纳特·卡尔欧冠赛场打入精彩进球，点燃安联南看台。",
+    "photoPath": "/cards/FCB-126.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munichs-lennart-karl-becomes-germanys-youngest-ever-champions-league-goalscorer/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/lennart-karl.svg",
+    "players": [
+      "Lennart Karl"
+    ],
+    "matchMeta": {
+      "date": "2025-10-22",
+      "competition": "2025–26 欧冠联赛阶段",
+      "opponent": "布鲁日",
+      "score": "主场取胜",
+      "event": "伦纳特·卡尔欧冠赛场打入精彩进球，点燃安联南看台"
+    },
+    "photoPosition": "44% 20%"
+  },
+  {
+    "cardNo": 127,
+    "code": "FCB-127",
+    "series": "moments",
+    "title": "凯恩点射斯图加特",
+    "subtitle": "2025-12-06 · 2025–26 德甲客场",
+    "subject": "斯图加特",
+    "description": "2025-12-06 2025–26 德甲客场对阵斯图加特（客场大胜）。凯恩冷静主罚点球打入拜仁第四球后张开双臂庆祝。",
+    "photoPath": "/cards/FCB-127.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/vfb-stuttgart-v-fc-bayern-munchen-bundesliga-17-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/harry-kane-bundesliga-super-sub/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:vfb-stuttgart-v-fc-bayern-munchen-bundesliga-17-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "matchMeta": {
+      "date": "2025-12-06",
+      "competition": "2025–26 德甲客场",
+      "opponent": "斯图加特",
+      "score": "客场大胜",
+      "event": "凯恩冷静主罚点球打入拜仁第四球后张开双臂庆祝"
+    },
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 128,
+    "code": "FCB-128",
+    "series": "moments",
+    "title": "国家德比推进",
+    "subtitle": "2025-10-18 · 2025–26 德甲国家德比",
+    "subject": "多特蒙德",
+    "description": "2025-10-18 2025–26 德甲国家德比对阵多特蒙德（主场全取三分）。哈里·凯恩在德国国家德比高压逼抢下带球向前推进。",
+    "photoPath": "/cards/FCB-128.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-24-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/preview-dortmund-bayern/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-borussia-dortmund-bundesliga-24-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "matchMeta": {
+      "date": "2025-10-18",
+      "competition": "2025–26 德甲国家德比",
+      "opponent": "多特蒙德",
+      "score": "主场全取三分",
+      "event": "哈里·凯恩在德国国家德比高压逼抢下带球向前推进"
+    },
+    "photoPosition": "45% 20%"
+  },
+  {
+    "cardNo": 129,
+    "code": "FCB-129",
+    "series": "moments",
+    "title": "奥利塞客战莱比锡",
+    "subtitle": "2026-01-17 · 2025–26 德甲第18轮",
+    "subject": "RB莱比锡",
+    "description": "2026-01-17 2025–26 德甲第18轮对阵RB莱比锡（5–1（客胜））。奥利塞客战红牛竞技场边路强突摆脱防守。",
+    "photoPath": "/cards/FCB-129.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bundesliga-player-of-the-week-round-18-michael-olise/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/michael-olise.svg",
+    "players": [
+      "Michael Olise"
+    ],
+    "matchMeta": {
+      "date": "2026-01-17",
+      "competition": "2025–26 德甲第18轮",
+      "opponent": "RB莱比锡",
+      "score": "5–1（客胜）",
+      "event": "奥利塞客战红牛竞技场边路强突摆脱防守"
+    },
+    "photoPosition": "92% 20%"
+  },
+  {
+    "cardNo": 130,
+    "code": "FCB-130",
+    "series": "moments",
+    "title": "凯恩国家德比破门",
+    "subtitle": "2024-11-04 · 德甲国家德比",
+    "subject": "多特蒙德",
+    "description": "2024-11-04 德甲国家德比对阵多特蒙德（客场大胜）。哈里·凯恩伊杜纳信号公园攻入拜仁第四球后庆祝。",
+    "photoPath": "/cards/FCB-130.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/borussia-dortmund-v-fc-bayern-munchen-bundesliga-18-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/preview-borussia-dortmund-vs-bayern-munich/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:borussia-dortmund-v-fc-bayern-munchen-bundesliga-18-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "matchMeta": {
+      "date": "2024-11-04",
+      "competition": "德甲国家德比",
+      "opponent": "多特蒙德",
+      "score": "客场大胜",
+      "event": "哈里·凯恩伊杜纳信号公园攻入拜仁第四球后庆祝"
+    },
+    "photoPosition": "69% 20%"
+  },
+  {
+    "cardNo": 131,
+    "code": "FCB-131",
+    "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-123.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-131.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -4927,19 +5298,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 124,
-    "code": "FCB-124",
+    "cardNo": 132,
+    "code": "FCB-132",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-124.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-132.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -4969,19 +5340,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "75% 20%"
   },
   {
-    "cardNo": 125,
-    "code": "FCB-125",
+    "cardNo": 133,
+    "code": "FCB-133",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-125.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-133.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5011,19 +5382,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "0% 20%"
   },
   {
-    "cardNo": 126,
-    "code": "FCB-126",
+    "cardNo": 134,
+    "code": "FCB-134",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-126.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-134.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5053,19 +5424,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "65% 20%"
   },
   {
-    "cardNo": 127,
-    "code": "FCB-127",
+    "cardNo": 135,
+    "code": "FCB-135",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-127.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-135.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5095,19 +5466,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 128,
-    "code": "FCB-128",
+    "cardNo": 136,
+    "code": "FCB-136",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-128.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-136.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5137,187 +5508,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "6% 20%"
   },
   {
-    "cardNo": 129,
-    "code": "FCB-129",
-    "series": "moments",
-    "title": "5–0 萨尔茨堡",
-    "subtitle": "2026-01-06 · 冬歇期热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-129.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_17.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 17.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2026-01-06",
-      "competition": "冬歇期热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
-    },
-    "photoPosition": "50% 0%"
-  },
-  {
-    "cardNo": 130,
-    "code": "FCB-130",
-    "series": "moments",
-    "title": "5–0 萨尔茨堡",
-    "subtitle": "2026-01-06 · 冬歇期热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-130.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_19.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 19.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2026-01-06",
-      "competition": "冬歇期热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
-    },
-    "photoPosition": "50% 0%"
-  },
-  {
-    "cardNo": 131,
-    "code": "FCB-131",
-    "series": "moments",
-    "title": "5–0 萨尔茨堡",
-    "subtitle": "2026-01-06 · 冬歇期热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-131.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_20.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 20.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2026-01-06",
-      "competition": "冬歇期热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
-    },
-    "photoPosition": "50% 0%"
-  },
-  {
-    "cardNo": 132,
-    "code": "FCB-132",
-    "series": "moments",
-    "title": "5–0 萨尔茨堡",
-    "subtitle": "2026-01-06 · 冬歇期热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-132.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_21.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 21.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2026-01-06",
-      "competition": "冬歇期热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
-    },
-    "photoPosition": "50% 20%"
-  },
-  {
-    "cardNo": 133,
-    "code": "FCB-133",
+    "cardNo": 137,
+    "code": "FCB-137",
     "series": "moments",
     "title": "第35冠市政厅庆典",
     "subtitle": "2026-05-17 · 2025–26 德甲冠军庆典",
-    "subject": "拜仁第35座德甲冠军",
-    "description": "2026-05-17 2025–26 德甲冠军庆典对阵拜仁第35座德甲冠军（89分·122球夺冠）。玛利亚广场第35冠全城狂欢，纪念单赛季狂轰122球的进攻狂潮。",
-    "photoPath": "/cards/FCB-133.jpg",
+    "subject": "德甲第35冠庆典",
+    "description": "2026-05-17 2025–26 德甲冠军庆典（89分·122球夺冠）。玛利亚广场第35冠全城狂欢，纪念拜仁单赛季狂轰122球的德甲冠军征程。",
+    "photoPath": "/cards/FCB-137.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Partynia",
@@ -5345,21 +5548,21 @@
     "matchMeta": {
       "date": "2026-05-17",
       "competition": "2025–26 德甲冠军庆典",
-      "opponent": "拜仁第35座德甲冠军",
+      "opponent": "德甲第35冠庆典",
       "score": "89分·122球夺冠",
-      "event": "玛利亚广场第35冠全城狂欢，纪念单赛季狂轰122球的进攻狂潮"
+      "event": "玛利亚广场第35冠全城狂欢，纪念拜仁单赛季狂轰122球的德甲冠军征程"
     },
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 134,
-    "code": "FCB-134",
+    "cardNo": 138,
+    "code": "FCB-138",
     "series": "moments",
     "title": "6–0 萨尔茨堡",
     "subtitle": "2025-01-06 · 冬歇热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-134.jpg",
+    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态。",
+    "photoPath": "/cards/FCB-138.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5389,19 +5592,19 @@
       "competition": "冬歇热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
+      "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态"
     },
     "photoPosition": "54% 20%"
   },
   {
-    "cardNo": 135,
-    "code": "FCB-135",
+    "cardNo": 139,
+    "code": "FCB-139",
     "series": "moments",
     "title": "6–0 萨尔茨堡",
     "subtitle": "2025-01-06 · 冬歇热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-135.jpg",
+    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态。",
+    "photoPath": "/cards/FCB-139.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5431,19 +5634,19 @@
       "competition": "冬歇热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
+      "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态"
     },
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 136,
-    "code": "FCB-136",
+    "cardNo": 140,
+    "code": "FCB-140",
     "series": "moments",
     "title": "6–0 萨尔茨堡",
     "subtitle": "2025-01-06 · 冬歇热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-136.jpg",
+    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态。",
+    "photoPath": "/cards/FCB-140.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5473,19 +5676,19 @@
       "competition": "冬歇热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
+      "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态"
     },
     "photoPosition": "47% 20%"
   },
   {
-    "cardNo": 137,
-    "code": "FCB-137",
+    "cardNo": 141,
+    "code": "FCB-141",
     "series": "moments",
     "title": "6–0 萨尔茨堡",
     "subtitle": "2025-01-06 · 冬歇热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-137.jpg",
+    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态。",
+    "photoPath": "/cards/FCB-141.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5515,19 +5718,19 @@
       "competition": "冬歇热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
+      "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态"
     },
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 138,
-    "code": "FCB-138",
+    "cardNo": 142,
+    "code": "FCB-142",
     "series": "moments",
     "title": "6–0 萨尔茨堡",
     "subtitle": "2025-01-06 · 冬歇热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-138.jpg",
+    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态。",
+    "photoPath": "/cards/FCB-142.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -5557,61 +5760,19 @@
       "competition": "冬歇热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
+      "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态"
     },
     "photoPosition": "0% 20%"
   },
   {
-    "cardNo": 139,
-    "code": "FCB-139",
-    "series": "moments",
-    "title": "6–0 萨尔茨堡",
-    "subtitle": "2025-01-06 · 冬歇热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2025-01-06 冬歇热身赛对阵萨尔茨堡红牛（6–0（客胜））。奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开。",
-    "photoPath": "/cards/FCB-139.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_16_(cropped).jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 16 (cropped).jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 1.05,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2025-01-06",
-      "competition": "冬歇热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "6–0（客胜）",
-      "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开"
-    },
-    "photoPosition": "0% 20%"
-  },
-  {
-    "cardNo": 140,
-    "code": "FCB-140",
+    "cardNo": 143,
+    "code": "FCB-143",
     "series": "moments",
     "title": "第34冠重夺银盘",
     "subtitle": "2025-05-18 · 2024–25 德甲冠军庆典",
-    "subject": "拜仁第34座德甲冠军",
-    "description": "2025-05-18 2024–25 德甲冠军庆典对阵拜仁第34座德甲冠军（重夺德甲银盘）。重夺联赛银盘并催生凯费尔餐厅瓷鹦鹉“卡卡杜”传说。",
-    "photoPath": "/cards/FCB-140.jpg",
+    "subject": "德甲第34冠庆典",
+    "description": "2025-05-18 2024–25 德甲冠军庆典（重夺德甲银盘）。全队登上慕尼黑新市政厅阳台展示德甲冠军银盘，与玛利亚广场红白海洋同庆。",
+    "photoPath": "/cards/FCB-143.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Partynia",
@@ -5639,21 +5800,21 @@
     "matchMeta": {
       "date": "2025-05-18",
       "competition": "2024–25 德甲冠军庆典",
-      "opponent": "拜仁第34座德甲冠军",
+      "opponent": "德甲第34冠庆典",
       "score": "重夺德甲银盘",
-      "event": "重夺联赛银盘并催生凯费尔餐厅瓷鹦鹉“卡卡杜”传说"
+      "event": "全队登上慕尼黑新市政厅阳台展示德甲冠军银盘，与玛利亚广场红白海洋同庆"
     },
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 141,
-    "code": "FCB-141",
+    "cardNo": 144,
+    "code": "FCB-144",
     "series": "moments",
     "title": "第34冠重夺银盘",
     "subtitle": "2025-05-18 · 2024–25 德甲冠军庆典",
-    "subject": "拜仁第34座德甲冠军",
-    "description": "2025-05-18 2024–25 德甲冠军庆典对阵拜仁第34座德甲冠军（重夺德甲银盘）。重夺联赛银盘并催生凯费尔餐厅瓷鹦鹉“卡卡杜”传说。",
-    "photoPath": "/cards/FCB-141.jpg",
+    "subject": "德甲第34冠庆典",
+    "description": "2025-05-18 2024–25 德甲冠军庆典（重夺德甲银盘）。全队登上慕尼黑新市政厅阳台展示德甲冠军银盘，与玛利亚广场红白海洋同庆。",
+    "photoPath": "/cards/FCB-144.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Partynia",
@@ -5681,21 +5842,21 @@
     "matchMeta": {
       "date": "2025-05-18",
       "competition": "2024–25 德甲冠军庆典",
-      "opponent": "拜仁第34座德甲冠军",
+      "opponent": "德甲第34冠庆典",
       "score": "重夺德甲银盘",
-      "event": "重夺联赛银盘并催生凯费尔餐厅瓷鹦鹉“卡卡杜”传说"
+      "event": "全队登上慕尼黑新市政厅阳台展示德甲冠军银盘，与玛利亚广场红白海洋同庆"
     },
     "photoPosition": "54% 20%"
   },
   {
-    "cardNo": 142,
-    "code": "FCB-142",
+    "cardNo": 145,
+    "code": "FCB-145",
     "series": "moments",
     "title": "超级杯 5–3 莱比锡",
     "subtitle": "2022-07-30 · 德国超级杯决赛",
     "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-142.jpg",
+    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠。",
+    "photoPath": "/cards/FCB-145.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Original: Steffen Prößdorf; Derivative work: Nagae Iku",
@@ -5725,19 +5886,19 @@
       "competition": "德国超级杯决赛",
       "opponent": "RB莱比锡",
       "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
+      "event": "2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠"
     },
     "photoPosition": "100% 20%"
   },
   {
-    "cardNo": 143,
-    "code": "FCB-143",
+    "cardNo": 146,
+    "code": "FCB-146",
     "series": "moments",
     "title": "超级杯 5–3 莱比锡",
     "subtitle": "2022-07-30 · 德国超级杯决赛",
     "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-143.jpg",
+    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠。",
+    "photoPath": "/cards/FCB-146.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "crop by Sepguilherme",
@@ -5767,19 +5928,19 @@
       "competition": "德国超级杯决赛",
       "opponent": "RB莱比锡",
       "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
+      "event": "2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠"
     },
     "photoPosition": "100% 20%"
   },
   {
-    "cardNo": 144,
-    "code": "FCB-144",
+    "cardNo": 147,
+    "code": "FCB-147",
     "series": "moments",
     "title": "超级杯 5–3 莱比锡",
     "subtitle": "2022-07-30 · 德国超级杯决赛",
     "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-144.jpg",
+    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠。",
+    "photoPath": "/cards/FCB-147.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Derivative work: MajorPrince",
@@ -5809,19 +5970,19 @@
       "competition": "德国超级杯决赛",
       "opponent": "RB莱比锡",
       "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
+      "event": "2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠"
     },
     "photoPosition": "100% 20%"
   },
   {
-    "cardNo": 145,
-    "code": "FCB-145",
+    "cardNo": 148,
+    "code": "FCB-148",
     "series": "moments",
     "title": "超级杯 5–3 莱比锡",
     "subtitle": "2022-07-30 · 德国超级杯决赛",
     "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-145.jpg",
+    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠。",
+    "photoPath": "/cards/FCB-148.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -5851,103 +6012,19 @@
       "competition": "德国超级杯决赛",
       "opponent": "RB莱比锡",
       "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
+      "event": "2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠"
     },
     "photoPosition": "56% 20%"
   },
   {
-    "cardNo": 146,
-    "code": "FCB-146",
+    "cardNo": 149,
+    "code": "FCB-149",
     "series": "moments",
-    "title": "超级杯 5–3 莱比锡",
-    "subtitle": "2022-07-30 · 德国超级杯决赛",
-    "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-146.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Steffen Prößdorf",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3161_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3161_by_Stepro-2.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3161 by Stepro-2.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.92,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/thomas-mueller.svg",
-    "matchMeta": {
-      "date": "2022-07-30",
-      "competition": "德国超级杯决赛",
-      "opponent": "RB莱比锡",
-      "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
-    },
-    "photoPosition": "0% 20%"
-  },
-  {
-    "cardNo": 147,
-    "code": "FCB-147",
-    "series": "moments",
-    "title": "超级杯 5–3 莱比锡",
-    "subtitle": "2022-07-30 · 德国超级杯决赛",
-    "subject": "RB莱比锡",
-    "description": "2022-07-30 德国超级杯决赛对阵RB莱比锡（5–3（胜））。红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠。",
-    "photoPath": "/cards/FCB-147.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Steffen Prößdorf",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3161_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3161_by_Stepro.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3161 by Stepro.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.92,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/thomas-mueller.svg",
-    "matchMeta": {
-      "date": "2022-07-30",
-      "competition": "德国超级杯决赛",
-      "opponent": "RB莱比锡",
-      "score": "5–3（胜）",
-      "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠"
-    },
-    "photoPosition": "40% 20%"
-  },
-  {
-    "cardNo": 148,
-    "code": "FCB-148",
-    "series": "moments",
-    "title": "雪夜倒钩 2–1 基辅",
+    "title": "基辅雪夜 2–1 客胜",
     "subtitle": "2021-11-23 · 欧冠小组赛第5轮",
     "subject": "基辅迪纳摩",
-    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜。",
-    "photoPath": "/cards/FCB-148.jpg",
+    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜。",
+    "photoPath": "/cards/FCB-149.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Olga Shcherbytska",
@@ -5977,19 +6054,19 @@
       "competition": "欧冠小组赛第5轮",
       "opponent": "基辅迪纳摩",
       "score": "2–1（客胜）",
-      "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜"
+      "event": "基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜"
     },
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 149,
-    "code": "FCB-149",
+    "cardNo": 150,
+    "code": "FCB-150",
     "series": "moments",
-    "title": "雪夜倒钩 2–1 基辅",
+    "title": "基辅雪夜 2–1 客胜",
     "subtitle": "2021-11-23 · 欧冠小组赛第5轮",
     "subject": "基辅迪纳摩",
-    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜。",
-    "photoPath": "/cards/FCB-149.jpg",
+    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜。",
+    "photoPath": "/cards/FCB-150.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Olga Shcherbytska",
@@ -6019,19 +6096,19 @@
       "competition": "欧冠小组赛第5轮",
       "opponent": "基辅迪纳摩",
       "score": "2–1（客胜）",
-      "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜"
+      "event": "基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜"
     },
     "photoPosition": "55% 20%"
   },
   {
-    "cardNo": 150,
-    "code": "FCB-150",
+    "cardNo": 151,
+    "code": "FCB-151",
     "series": "moments",
-    "title": "雪夜倒钩 2–1 基辅",
+    "title": "基辅雪夜 2–1 客胜",
     "subtitle": "2021-11-23 · 欧冠小组赛第5轮",
     "subject": "基辅迪纳摩",
-    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜。",
-    "photoPath": "/cards/FCB-150.jpg",
+    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜。",
+    "photoPath": "/cards/FCB-151.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Olga Shcherbytska",
@@ -6061,19 +6138,19 @@
       "competition": "欧冠小组赛第5轮",
       "opponent": "基辅迪纳摩",
       "score": "2–1（客胜）",
-      "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜"
+      "event": "基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜"
     },
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 151,
-    "code": "FCB-151",
+    "cardNo": 152,
+    "code": "FCB-152",
     "series": "moments",
-    "title": "雪夜倒钩 2–1 基辅",
+    "title": "基辅雪夜 2–1 客胜",
     "subtitle": "2021-11-23 · 欧冠小组赛第5轮",
     "subject": "基辅迪纳摩",
-    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜。",
-    "photoPath": "/cards/FCB-151.jpg",
+    "description": "2021-11-23 欧冠小组赛第5轮对阵基辅迪纳摩（2–1（客胜））。基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜。",
+    "photoPath": "/cards/FCB-152.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Olga Shcherbytska",
@@ -6103,19 +6180,19 @@
       "competition": "欧冠小组赛第5轮",
       "opponent": "基辅迪纳摩",
       "score": "2–1（客胜）",
-      "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜"
+      "event": "基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜"
     },
     "photoPosition": "73% 20%"
   },
   {
-    "cardNo": 152,
-    "code": "FCB-152",
+    "cardNo": 153,
+    "code": "FCB-153",
     "series": "moments",
     "title": "安联 6–0 狼堡",
     "subtitle": "2019-03-09 · 德甲第25轮",
     "subject": "沃尔夫斯堡",
-    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王。",
-    "photoPath": "/cards/FCB-152.jpg",
+    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-153.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -6145,19 +6222,19 @@
       "competition": "德甲第25轮",
       "opponent": "沃尔夫斯堡",
       "score": "6–0（主场大胜）",
-      "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王"
+      "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡"
     },
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 153,
-    "code": "FCB-153",
+    "cardNo": 154,
+    "code": "FCB-154",
     "series": "moments",
     "title": "安联 6–0 狼堡",
     "subtitle": "2019-03-09 · 德甲第25轮",
     "subject": "沃尔夫斯堡",
-    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王。",
-    "photoPath": "/cards/FCB-153.jpg",
+    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-154.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -6187,19 +6264,19 @@
       "competition": "德甲第25轮",
       "opponent": "沃尔夫斯堡",
       "score": "6–0（主场大胜）",
-      "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王"
+      "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡"
     },
     "photoPosition": "52% 20%"
   },
   {
-    "cardNo": 154,
-    "code": "FCB-154",
+    "cardNo": 155,
+    "code": "FCB-155",
     "series": "moments",
     "title": "安联 6–0 狼堡",
     "subtitle": "2019-03-09 · 德甲第25轮",
     "subject": "沃尔夫斯堡",
-    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王。",
-    "photoPath": "/cards/FCB-154.jpg",
+    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-155.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -6229,19 +6306,19 @@
       "competition": "德甲第25轮",
       "opponent": "沃尔夫斯堡",
       "score": "6–0（主场大胜）",
-      "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王"
+      "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡"
     },
     "photoPosition": "35% 20%"
   },
   {
-    "cardNo": 155,
-    "code": "FCB-155",
+    "cardNo": 156,
+    "code": "FCB-156",
     "series": "moments",
     "title": "安联 6–0 狼堡",
     "subtitle": "2019-03-09 · 德甲第25轮",
     "subject": "沃尔夫斯堡",
-    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王。",
-    "photoPath": "/cards/FCB-155.jpg",
+    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-156.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -6271,19 +6348,19 @@
       "competition": "德甲第25轮",
       "opponent": "沃尔夫斯堡",
       "score": "6–0（主场大胜）",
-      "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王"
+      "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡"
     },
     "photoPosition": "44% 20%"
   },
   {
-    "cardNo": 156,
-    "code": "FCB-156",
+    "cardNo": 157,
+    "code": "FCB-157",
     "series": "moments",
     "title": "安联 6–0 狼堡",
     "subtitle": "2019-03-09 · 德甲第25轮",
     "subject": "沃尔夫斯堡",
-    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王。",
-    "photoPath": "/cards/FCB-156.jpg",
+    "description": "2019-03-09 德甲第25轮对阵沃尔夫斯堡（6–0（主场大胜））。安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-157.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -6313,19 +6390,19 @@
       "competition": "德甲第25轮",
       "opponent": "沃尔夫斯堡",
       "score": "6–0（主场大胜）",
-      "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王"
+      "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡"
     },
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 157,
-    "code": "FCB-157",
+    "cardNo": 158,
+    "code": "FCB-158",
     "series": "moments",
     "title": "巴伐利亚德比",
     "subtitle": "2019-04-27 · 德甲第31轮",
     "subject": "纽伦堡",
-    "description": "2019-04-27 德甲第31轮对阵纽伦堡（1–1（平））。巴伐利亚德比苦战，格纳布里扳平抢回关键1分稳住争冠先机。",
-    "photoPath": "/cards/FCB-157.jpg",
+    "description": "2019-04-27 德甲第31轮对阵纽伦堡（1–1（平））。巴伐利亚德比客场激战，拜仁在纽伦堡抢回关键 1 分稳住争冠先机。",
+    "photoPath": "/cards/FCB-158.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Granada",
@@ -6355,19 +6432,19 @@
       "competition": "德甲第31轮",
       "opponent": "纽伦堡",
       "score": "1–1（平）",
-      "event": "巴伐利亚德比苦战，格纳布里扳平抢回关键1分稳住争冠先机"
+      "event": "巴伐利亚德比客场激战，拜仁在纽伦堡抢回关键 1 分稳住争冠先机"
     },
     "photoPosition": "58% 20%"
   },
   {
-    "cardNo": 158,
-    "code": "FCB-158",
+    "cardNo": 159,
+    "code": "FCB-159",
     "series": "moments",
     "title": "巴伐利亚德比",
     "subtitle": "2019-04-27 · 德甲第31轮",
     "subject": "纽伦堡",
-    "description": "2019-04-27 德甲第31轮对阵纽伦堡（1–1（平））。巴伐利亚德比苦战，格纳布里扳平抢回关键1分稳住争冠先机。",
-    "photoPath": "/cards/FCB-158.jpg",
+    "description": "2019-04-27 德甲第31轮对阵纽伦堡（1–1（平））。巴伐利亚德比客场激战，拜仁在纽伦堡抢回关键 1 分稳住争冠先机。",
+    "photoPath": "/cards/FCB-159.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Granada",
@@ -6397,19 +6474,19 @@
       "competition": "德甲第31轮",
       "opponent": "纽伦堡",
       "score": "1–1（平）",
-      "event": "巴伐利亚德比苦战，格纳布里扳平抢回关键1分稳住争冠先机"
+      "event": "巴伐利亚德比客场激战，拜仁在纽伦堡抢回关键 1 分稳住争冠先机"
     },
     "photoPosition": "38% 20%"
   },
   {
-    "cardNo": 159,
-    "code": "FCB-159",
+    "cardNo": 160,
+    "code": "FCB-160",
     "series": "moments",
-    "title": "诺坎普 3–0 巴萨",
+    "title": "2013 诺坎普欧冠夜",
     "subtitle": "2013-05-01 · 欧冠半决赛次回合",
     "subject": "巴塞罗那",
-    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨。",
-    "photoPath": "/cards/FCB-159.jpg",
+    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛。",
+    "photoPath": "/cards/FCB-160.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Little Savage",
@@ -6439,19 +6516,19 @@
       "competition": "欧冠半决赛次回合",
       "opponent": "巴塞罗那",
       "score": "3–0（总比分7–0）",
-      "event": "罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨"
+      "event": "诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛"
     },
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 160,
-    "code": "FCB-160",
+    "cardNo": 161,
+    "code": "FCB-161",
     "series": "moments",
-    "title": "诺坎普 3–0 巴萨",
+    "title": "2013 诺坎普欧冠夜",
     "subtitle": "2013-05-01 · 欧冠半决赛次回合",
     "subject": "巴塞罗那",
-    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨。",
-    "photoPath": "/cards/FCB-160.jpg",
+    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛。",
+    "photoPath": "/cards/FCB-161.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Little Savage",
@@ -6481,19 +6558,19 @@
       "competition": "欧冠半决赛次回合",
       "opponent": "巴塞罗那",
       "score": "3–0（总比分7–0）",
-      "event": "罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨"
+      "event": "诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛"
     },
     "photoPosition": "54% 20%"
   },
   {
-    "cardNo": 161,
-    "code": "FCB-161",
+    "cardNo": 162,
+    "code": "FCB-162",
     "series": "moments",
-    "title": "诺坎普 3–0 巴萨",
+    "title": "2013 诺坎普欧冠夜",
     "subtitle": "2013-05-01 · 欧冠半决赛次回合",
     "subject": "巴塞罗那",
-    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨。",
-    "photoPath": "/cards/FCB-161.jpg",
+    "description": "2013-05-01 欧冠半决赛次回合对阵巴塞罗那（3–0（总比分7–0））。诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛。",
+    "photoPath": "/cards/FCB-162.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Little Savage",
@@ -6523,19 +6600,19 @@
       "competition": "欧冠半决赛次回合",
       "opponent": "巴塞罗那",
       "score": "3–0（总比分7–0）",
-      "event": "罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨"
+      "event": "诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛"
     },
     "photoPosition": "28% 20%"
   },
   {
-    "cardNo": 162,
-    "code": "FCB-162",
+    "cardNo": 163,
+    "code": "FCB-163",
     "series": "moments",
-    "title": "安联欧冠决赛夜",
+    "title": "2012 欧冠决赛慕尼黑",
     "subtitle": "2012-05-19 · 欧冠决赛",
     "subject": "切尔西",
-    "description": "2012-05-19 欧冠决赛对阵切尔西（1–1（点球3–4））。安联主场决赛穆勒第83分钟头球破门，虽惜败点球但铸就次年三冠信念。",
-    "photoPath": "/cards/FCB-162.jpg",
+    "description": "2012-05-19 欧冠决赛对阵切尔西（1–1（点球3–4））。2012 年安联主场欧冠决赛之日，慕尼黑全城球迷汇聚见证红蓝决战。",
+    "photoPath": "/cards/FCB-163.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Markus Unger from Vienna, Austria",
@@ -6565,19 +6642,19 @@
       "competition": "欧冠决赛",
       "opponent": "切尔西",
       "score": "1–1（点球3–4）",
-      "event": "安联主场决赛穆勒第83分钟头球破门，虽惜败点球但铸就次年三冠信念"
+      "event": "2012 年安联主场欧冠决赛之日，慕尼黑全城球迷汇聚见证红蓝决战"
     },
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 163,
-    "code": "FCB-163",
+    "cardNo": 164,
+    "code": "FCB-164",
     "series": "moments",
-    "title": "安联欧冠决赛夜",
+    "title": "2012 欧冠决赛慕尼黑",
     "subtitle": "2012-05-19 · 欧冠决赛",
     "subject": "切尔西",
-    "description": "2012-05-19 欧冠决赛对阵切尔西（1–1（点球3–4））。安联主场决赛穆勒第83分钟头球破门，虽惜败点球但铸就次年三冠信念。",
-    "photoPath": "/cards/FCB-163.jpg",
+    "description": "2012-05-19 欧冠决赛对阵切尔西（1–1（点球3–4））。2012 年安联主场欧冠决赛之日，慕尼黑全城球迷汇聚见证红蓝决战。",
+    "photoPath": "/cards/FCB-164.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Markus Unger from Vienna, Austria",
@@ -6607,19 +6684,19 @@
       "competition": "欧冠决赛",
       "opponent": "切尔西",
       "score": "1–1（点球3–4）",
-      "event": "安联主场决赛穆勒第83分钟头球破门，虽惜败点球但铸就次年三冠信念"
+      "event": "2012 年安联主场欧冠决赛之日，慕尼黑全城球迷汇聚见证红蓝决战"
     },
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 164,
-    "code": "FCB-164",
+    "cardNo": 165,
+    "code": "FCB-165",
     "series": "moments",
-    "title": "91分钟绝杀狼堡",
+    "title": "2010–11 德甲揭幕战",
     "subtitle": "2010-08-20 · 德甲揭幕战",
     "subject": "沃尔夫斯堡",
-    "description": "2010-08-20 德甲揭幕战对阵沃尔夫斯堡（2–1（绝杀））。穆勒首开纪录、施魏因斯泰格第91分钟铲射绝杀，掀开赛季序幕。",
-    "photoPath": "/cards/FCB-164.jpg",
+    "description": "2010-08-20 德甲揭幕战对阵沃尔夫斯堡（2–1（绝杀））。安联球场 2010–11 赛季德甲揭幕战赛前入场仪式，拜仁最终 2–1 绝杀沃尔夫斯堡。",
+    "photoPath": "/cards/FCB-165.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "funky1opti from Wolfsburg, Deutschland",
@@ -6649,19 +6726,19 @@
       "competition": "德甲揭幕战",
       "opponent": "沃尔夫斯堡",
       "score": "2–1（绝杀）",
-      "event": "穆勒首开纪录、施魏因斯泰格第91分钟铲射绝杀，掀开赛季序幕"
+      "event": "安联球场 2010–11 赛季德甲揭幕战赛前入场仪式，拜仁最终 2–1 绝杀沃尔夫斯堡"
     },
     "photoPosition": "55% 20%"
   },
   {
-    "cardNo": 165,
-    "code": "FCB-165",
+    "cardNo": 166,
+    "code": "FCB-166",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-165.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-166.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -6690,19 +6767,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "49% 20%"
   },
   {
-    "cardNo": 166,
-    "code": "FCB-166",
+    "cardNo": 167,
+    "code": "FCB-167",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-166.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-167.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -6731,19 +6808,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 167,
-    "code": "FCB-167",
+    "cardNo": 168,
+    "code": "FCB-168",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-167.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-168.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -6772,19 +6849,19 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 168,
-    "code": "FCB-168",
+    "cardNo": 169,
+    "code": "FCB-169",
     "series": "moments",
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-168.jpg",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
+    "photoPath": "/cards/FCB-169.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -6813,48 +6890,7 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
-    },
-    "photoPosition": "48% 20%"
-  },
-  {
-    "cardNo": 169,
-    "code": "FCB-169",
-    "series": "moments",
-    "title": "5–0 萨尔茨堡",
-    "subtitle": "2026-01-06 · 冬歇期热身赛",
-    "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
-    "photoPath": "/cards/FCB-169.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_18.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 18.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "matchMeta": {
-      "date": "2026-01-06",
-      "competition": "冬歇期热身赛",
-      "opponent": "萨尔茨堡红牛",
-      "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
     "photoPosition": "48% 20%"
   },
@@ -6865,14 +6901,14 @@
     "title": "5–0 萨尔茨堡",
     "subtitle": "2026-01-06 · 冬歇期热身赛",
     "subject": "萨尔茨堡红牛",
-    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺。",
+    "description": "2026-01-06 冬歇期热身赛对阵萨尔茨堡红牛（5–0（客胜））。拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合。",
     "photoPath": "/cards/FCB-170.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_22.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 22.jpg"
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_17.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 17.jpg"
     },
     "isSpecialTheme": true,
     "availableParallels": [
@@ -6895,25 +6931,25 @@
       "competition": "冬歇期热身赛",
       "opponent": "萨尔茨堡红牛",
       "score": "5–0（客胜）",
-      "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺"
+      "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合"
     },
-    "photoPosition": "41% 20%"
+    "photoPosition": "50% 0%"
   },
   {
     "cardNo": 171,
     "code": "FCB-171",
     "series": "duos_team",
-    "title": "KANE & TEAMMATES",
-    "subtitle": "2026-10-17 · FC BAYERN DUOS",
-    "subject": "Harry Kane & Teammates",
-    "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
+    "title": "FC BAYERN XI",
+    "subtitle": "2026-04-22 · DFB-POKAL SEMIFINAL",
+    "subject": "FC Bayern XI",
+    "description": "2026 年 4 月 22 日德国杯半决赛客战勒沃库森赛前，拜仁首发十一人整齐合影。",
     "photoPath": "/cards/FCB-171.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-rb-leipzig-bundesliga-2026-27-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2026/ratings-bayern-leipzig/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-rb-leipzig-bundesliga-2026-27-scaled.jpg"
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/GettyImages-2272749639-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/bayern-announce-squad-stuttgart/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:GettyImages-2272749639-scaled.jpg"
     },
     "isSpecialTheme": true,
     "availableParallels": [
@@ -6928,26 +6964,306 @@
       5,
       1
     ],
-    "baseWeight": 1.1,
+    "baseWeight": 1.08,
     "supportsAuto": true,
     "supportsRelic": true,
     "relicStyle": "gold_patch",
     "signaturePath": "/signatures/harry-kane.svg",
     "players": [
-      "Harry Kane",
-      "哈里·凯恩"
+      "FC Bayern XI"
     ],
-    "photoPosition": "78% 20%"
+    "photoPosition": "25% 20%"
   },
   {
     "cardNo": 172,
     "code": "FCB-172",
     "series": "duos_team",
+    "title": "FC BAYERN XI",
+    "subtitle": "2025-11-04 · UCL PARIS",
+    "subject": "FC Bayern XI",
+    "description": "2025 年 11 月 4 日欧冠客战巴黎圣日耳曼赛前，拜仁首发阵容在王子公园球场合影留念。",
+    "photoPath": "/cards/FCB-172.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-5-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2026/how-bayern-munich-can-beat-psg-champions-league/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-5-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "FC Bayern XI"
+    ],
+    "photoPosition": "58% 20%"
+  },
+  {
+    "cardNo": 173,
+    "code": "FCB-173",
+    "series": "duos_team",
+    "title": "FC BAYERN TEAM",
+    "subtitle": "2024-11-09 · AWAY FANS",
+    "subject": "FC Bayern Team",
+    "description": "德甲客场取胜后，拜仁全队走向客队看台鼓掌致谢远征助威的红白球迷。",
+    "photoPath": "/cards/FCB-173.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-st-pauli-1910-v-fc-bayern-munchen-bundesliga-1-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/predicted-bayern-munich-xi-vs-augsburg/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-st-pauli-1910-v-fc-bayern-munchen-bundesliga-1-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "away_white",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
+    "players": [
+      "FC Bayern Team"
+    ],
+    "photoPosition": "55% 20%"
+  },
+  {
+    "cardNo": 174,
+    "code": "FCB-174",
+    "series": "duos_team",
+    "title": "OLISE × KANE",
+    "subtitle": "2024-09-14 · FC BAYERN DUOS",
+    "subject": "Michael Olise × Harry Kane",
+    "description": "德甲客战荷尔斯泰因基尔，Michael Olise 破门后与 Harry Kane 并肩击掌庆祝。",
+    "photoPath": "/cards/FCB-174.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/holstein-kiel-v-fc-bayern-munchen-bundesliga-1-1-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2024/werder-bremen-vs-bayern-munich-predicted-xi-confirmed-team-news-and-injury-latest/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:holstein-kiel-v-fc-bayern-munchen-bundesliga-1-1-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Michael Olise",
+      "Harry Kane",
+      "迈克尔·奥利塞",
+      "哈里·凯恩"
+    ],
+    "photoPosition": "55% 20%"
+  },
+  {
+    "cardNo": 175,
+    "code": "FCB-175",
+    "series": "duos_team",
+    "title": "MUSIALA × KIMMICH",
+    "subtitle": "2025-02-15 · FC BAYERN TRIO",
+    "subject": "Jamal Musiala × Joshua Kimmich",
+    "description": "德甲焦点战中，Jamal Musiala、Joshua Kimmich 与 Dayot Upamecano 赛场即时交流战术。",
+    "photoPath": "/cards/FCB-175.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/bayer-04-leverkusen-v-fc-bayern-munchen-bundesliga2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/opinion-joshua-kimmich-is-making-a-mistake-in-not-signing-bayern-munich-contract/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:bayer-04-leverkusen-v-fc-bayern-munchen-bundesliga2-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/joshua-kimmich.svg",
+    "players": [
+      "Jamal Musiala",
+      "Joshua Kimmich",
+      "Dayot Upamecano"
+    ],
+    "photoPosition": "40% 20%"
+  },
+  {
+    "cardNo": 176,
+    "code": "FCB-176",
+    "series": "duos_team",
+    "title": "NEUER × URBIG",
+    "subtitle": "2025-03-05 · BAYERN GOALKEEPERS",
+    "subject": "Manuel Neuer × Jonas Urbig",
+    "description": "欧冠淘汰赛安联主场，老队长 Manuel Neuer 与年轻门将 Jonas Urbig 场边交流传承。",
+    "photoPath": "/cards/FCB-176.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-bayer-04-leverkusen-uefa-champions-league-2024-25-round-of-16-first-leg-2-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/bayern-munichs-manuel-neuer-out-until-the-international-break-with-a-calf-strain/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-bayer-04-leverkusen-uefa-champions-league-2024-25-round-of-16-first-leg-2-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "captain_band",
+    "signaturePath": "/signatures/manuel-neuer.svg",
+    "players": [
+      "Manuel Neuer",
+      "Jonas Urbig"
+    ],
+    "photoPosition": "26% 20%"
+  },
+  {
+    "cardNo": 177,
+    "code": "FCB-177",
+    "series": "duos_team",
+    "title": "MUSIALA × DIER",
+    "subtitle": "2025-02-07 · FC BAYERN DUOS",
+    "subject": "Jamal Musiala × Eric Dier",
+    "description": "安联主场赛后，Jamal Musiala 与队友 Eric Dier 在场上轻松交流。",
+    "photoPath": "/cards/FCB-177.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-sv-werder-bremen-bundesliga-8-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/official-jamal-musiala-extends-his-contract-at-bayern-munich-until-2030/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-sv-werder-bremen-bundesliga-8-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "home_red",
+    "signaturePath": "/signatures/jamal-musiala.svg",
+    "players": [
+      "Jamal Musiala",
+      "Eric Dier"
+    ],
+    "photoPosition": "91% 20%"
+  },
+  {
+    "cardNo": 178,
+    "code": "FCB-178",
+    "series": "duos_team",
+    "title": "LAHM × RUMMENIGGE",
+    "subtitle": "2016-05-15 · MARIENPLATZ",
+    "subject": "Philipp Lahm × Karl-Heinz Rummenigge",
+    "description": "2016 年 5 月 15 日慕尼黑市政厅阳台，队长 Philipp Lahm 与 Karl-Heinz Rummenigge 共同展示德甲银盘。",
+    "photoPath": "/cards/FCB-178.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Michael Lucan",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2016-05-15_Lahm_-Rummenigge_-_Starke_2346.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2016-05-15_Lahm_-Rummenigge_-_Starke_2346.JPG",
+      "licenseOrNote": "CC BY-SA 3.0 de · File:2016-05-15 Lahm -Rummenigge - Starke 2346.JPG"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/philipp-lahm.svg",
+    "players": [
+      "Philipp Lahm",
+      "Karl-Heinz Rummenigge"
+    ],
+    "photoPosition": "67% 20%"
+  },
+  {
+    "cardNo": 179,
+    "code": "FCB-179",
+    "series": "duos_team",
     "title": "OLISE × DÍAZ",
     "subtitle": "2026-08-28 · FC BAYERN DUOS",
     "subject": "Michael Olise × Luis Díaz",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Michael Olise、Luis Díaz 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-172.jpg",
+    "photoPath": "/cards/FCB-179.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -6982,14 +7298,14 @@
     "photoPosition": "45% 20%"
   },
   {
-    "cardNo": 173,
-    "code": "FCB-173",
+    "cardNo": 180,
+    "code": "FCB-180",
     "series": "duos_team",
     "title": "OLISE & TEAMMATES",
     "subtitle": "2026-08-22 · FC BAYERN DUOS",
     "subject": "Michael Olise & Teammates",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Michael Olise 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-173.jpg",
+    "photoPath": "/cards/FCB-180.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7022,14 +7338,14 @@
     "photoPosition": "43% 20%"
   },
   {
-    "cardNo": 174,
-    "code": "FCB-174",
+    "cardNo": 181,
+    "code": "FCB-181",
     "series": "duos_team",
     "title": "KIMMICH × DÍAZ",
     "subtitle": "2025-10-25 · FC BAYERN DUOS",
     "subject": "Joshua Kimmich × Luis Díaz",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Joshua Kimmich、Luis Díaz 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-174.jpg",
+    "photoPath": "/cards/FCB-181.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7064,14 +7380,14 @@
     "photoPosition": "69% 20%"
   },
   {
-    "cardNo": 175,
-    "code": "FCB-175",
+    "cardNo": 182,
+    "code": "FCB-182",
     "series": "duos_team",
     "title": "KANE × OLISE",
     "subtitle": "2025-10-17 · FC BAYERN DUOS",
     "subject": "Harry Kane × Michael Olise",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane、Michael Olise 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-175.jpg",
+    "photoPath": "/cards/FCB-182.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7106,14 +7422,14 @@
     "photoPosition": "64% 20%"
   },
   {
-    "cardNo": 176,
-    "code": "FCB-176",
+    "cardNo": 183,
+    "code": "FCB-183",
     "series": "duos_team",
     "title": "DÍAZ & TEAMMATES",
     "subtitle": "2025-09-13 · FC BAYERN DUOS",
     "subject": "Luis Díaz & Teammates",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Luis Díaz 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-176.jpg",
+    "photoPath": "/cards/FCB-183.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7146,14 +7462,14 @@
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 177,
-    "code": "FCB-177",
+    "cardNo": 184,
+    "code": "FCB-184",
     "series": "duos_team",
     "title": "KANE × DÍAZ",
     "subtitle": "2025-08-22 · FC BAYERN DUOS",
     "subject": "Harry Kane × Luis Díaz",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane、Luis Díaz 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-177.jpg",
+    "photoPath": "/cards/FCB-184.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7188,14 +7504,14 @@
     "photoPosition": "8% 20%"
   },
   {
-    "cardNo": 178,
-    "code": "FCB-178",
+    "cardNo": 185,
+    "code": "FCB-185",
     "series": "duos_team",
     "title": "KANE × DÍAZ",
     "subtitle": "2025-08-22 · FC BAYERN DUOS",
     "subject": "Harry Kane × Luis Díaz",
     "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane、Luis Díaz 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-178.jpg",
+    "photoPath": "/cards/FCB-185.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7230,54 +7546,14 @@
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 179,
-    "code": "FCB-179",
+    "cardNo": 186,
+    "code": "FCB-186",
     "series": "duos_team",
-    "title": "KANE & TEAMMATES",
-    "subtitle": "2025-05-28 · FC BAYERN DUOS",
-    "subject": "Harry Kane & Teammates",
-    "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-179.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-muenchen-teams-celebrate-winning-the-leagues-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/revealed-bayern-munich-paid/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-muenchen-teams-celebrate-winning-the-leagues-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 1.1,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "signaturePath": "/signatures/harry-kane.svg",
-    "players": [
-      "Harry Kane",
-      "哈里·凯恩"
-    ],
-    "photoPosition": "69% 20%"
-  },
-  {
-    "cardNo": 180,
-    "code": "FCB-180",
-    "series": "duos_team",
-    "title": "KANE & TEAMMATES",
+    "title": "KANE × LAIMER",
     "subtitle": "2025-04-16 · FC BAYERN DUOS",
-    "subject": "Harry Kane & Teammates",
-    "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
-    "photoPath": "/cards/FCB-180.jpg",
+    "subject": "Harry Kane × Konrad Laimer",
+    "description": "2025–26 赛季拜仁慕尼黑赛场同框纪念。Harry Kane、Konrad Laimer 在攻防两端默契呼应，定格南部之星并肩欢庆的高光瞬间。",
+    "photoPath": "/cards/FCB-186.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -7305,19 +7581,65 @@
     "signaturePath": "/signatures/harry-kane.svg",
     "players": [
       "Harry Kane",
-      "哈里·凯恩"
+      "Konrad Laimer",
+      "哈里·凯恩",
+      "康拉德·莱默尔"
     ],
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 181,
-    "code": "FCB-181",
+    "cardNo": 187,
+    "code": "FCB-187",
+    "series": "duos_team",
+    "title": "KANE × UPAMECANO",
+    "subtitle": "2026-01-06 · FC BAYERN DUOS",
+    "subject": "Harry Kane × Dayot Upamecano × Raphaël Guerreiro",
+    "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Harry Kane、Dayot Upamecano、Raphaël Guerreiro。",
+    "photoPath": "/cards/FCB-187.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Werner100359",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%282026-01-06_Testspiel%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_(2026-01-06_Testspiel)_18.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FC RB Salzburg gegen FC Bayern München (2026-01-06 Testspiel) 18.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.1,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/harry-kane.svg",
+    "players": [
+      "Harry Kane",
+      "Dayot Upamecano",
+      "Raphaël Guerreiro",
+      "哈里·凯恩",
+      "达约特·于帕梅卡诺",
+      "拉斐尔·格雷罗"
+    ],
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 188,
+    "code": "FCB-188",
     "series": "duos_team",
     "title": "KARL × DÍAZ",
     "subtitle": "2026-01-06 · FC BAYERN DUOS",
     "subject": "Lennart Karl × Luis Díaz",
     "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Lennart Karl、Luis Díaz。",
-    "photoPath": "/cards/FCB-181.jpg",
+    "photoPath": "/cards/FCB-188.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7352,14 +7674,14 @@
     "photoPosition": "50% 0%"
   },
   {
-    "cardNo": 182,
-    "code": "FCB-182",
+    "cardNo": 189,
+    "code": "FCB-189",
     "series": "duos_team",
     "title": "FC BAYERN XI",
     "subtitle": "2026-01-06 · FC BAYERN TEAM",
     "subject": "FC Bayern XI",
     "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Serge Gnabry、Konrad Laimer、Kim Min-jae、Lennart Karl、Aleksandar Pavlović、Jonathan Tah、Luis Díaz。",
-    "photoPath": "/cards/FCB-182.jpg",
+    "photoPath": "/cards/FCB-189.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7403,14 +7725,14 @@
     "photoPosition": "40% 20%"
   },
   {
-    "cardNo": 183,
-    "code": "FCB-183",
+    "cardNo": 190,
+    "code": "FCB-190",
     "series": "duos_team",
     "title": "FC BAYERN XI",
     "subtitle": "2026-01-06 · FC BAYERN TEAM",
     "subject": "FC Bayern XI",
     "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Konrad Laimer、Kim Min-jae、Tom Bischof、Aleksandar Pavlović、Jonathan Tah。",
-    "photoPath": "/cards/FCB-183.jpg",
+    "photoPath": "/cards/FCB-190.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7450,14 +7772,14 @@
     "photoPosition": "63% 20%"
   },
   {
-    "cardNo": 184,
-    "code": "FCB-184",
+    "cardNo": 191,
+    "code": "FCB-191",
     "series": "duos_team",
     "title": "BISCHOF × PAVLOVIĆ",
     "subtitle": "2026-01-06 · FC BAYERN DUOS",
     "subject": "Tom Bischof × Aleksandar Pavlović",
     "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Tom Bischof、Aleksandar Pavlović。",
-    "photoPath": "/cards/FCB-184.jpg",
+    "photoPath": "/cards/FCB-191.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7492,14 +7814,14 @@
     "photoPosition": "56% 20%"
   },
   {
-    "cardNo": 185,
-    "code": "FCB-185",
+    "cardNo": 192,
+    "code": "FCB-192",
     "series": "duos_team",
     "title": "FC BAYERN XI",
     "subtitle": "2026-01-06 · FC BAYERN TEAM",
     "subject": "FC Bayern XI",
     "description": "2026-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Konrad Laimer、Kim Min-jae、Sven Ulreich、Aleksandar Pavlović、Jonathan Tah。",
-    "photoPath": "/cards/FCB-185.jpg",
+    "photoPath": "/cards/FCB-192.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7539,14 +7861,14 @@
     "photoPosition": "10% 20%"
   },
   {
-    "cardNo": 186,
-    "code": "FCB-186",
+    "cardNo": 193,
+    "code": "FCB-193",
     "series": "duos_team",
     "title": "UPAMECANO × GUERREIRO",
     "subtitle": "2025-01-06 · FC BAYERN DUOS",
     "subject": "Dayot Upamecano × Raphaël Guerreiro × Aleksandar Pavlović",
     "description": "2025-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Dayot Upamecano、Raphaël Guerreiro、Aleksandar Pavlović。",
-    "photoPath": "/cards/FCB-186.jpg",
+    "photoPath": "/cards/FCB-193.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7583,14 +7905,14 @@
     "photoPosition": "42% 20%"
   },
   {
-    "cardNo": 187,
-    "code": "FCB-187",
+    "cardNo": 194,
+    "code": "FCB-194",
     "series": "duos_team",
     "title": "UPAMECANO × PAVLOVIĆ",
     "subtitle": "2025-01-06 · FC BAYERN DUOS",
     "subject": "Dayot Upamecano × Aleksandar Pavlović",
     "description": "2025-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Dayot Upamecano、Aleksandar Pavlović。",
-    "photoPath": "/cards/FCB-187.jpg",
+    "photoPath": "/cards/FCB-194.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7625,14 +7947,14 @@
     "photoPosition": "41% 20%"
   },
   {
-    "cardNo": 188,
-    "code": "FCB-188",
+    "cardNo": 195,
+    "code": "FCB-195",
     "series": "duos_team",
     "title": "OLISE × SANÉ",
     "subtitle": "2025-01-06 · FC BAYERN DUOS",
     "subject": "Michael Olise × Leroy Sané",
     "description": "2025-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Michael Olise、Leroy Sané。",
-    "photoPath": "/cards/FCB-188.jpg",
+    "photoPath": "/cards/FCB-195.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Werner100359",
@@ -7667,208 +7989,14 @@
     "photoPosition": "62% 20%"
   },
   {
-    "cardNo": 189,
-    "code": "FCB-189",
+    "cardNo": 196,
+    "code": "FCB-196",
     "series": "duos_team",
-    "title": "UPAMECANO × GUERREIRO",
-    "subtitle": "2025-01-06 · FC BAYERN DUOS",
-    "subject": "Dayot Upamecano × Raphaël Guerreiro",
-    "description": "2025-01-06 拜仁慕尼黑客战萨尔茨堡真实同框镜头，出镜球员包括：Dayot Upamecano、Raphaël Guerreiro。",
-    "photoPath": "/cards/FCB-189.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Werner100359",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_98.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:FC Red Bull Salzburg gegen Bayern München (2025-01-06 Testspiel) 98.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 0.95,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "home_red",
-    "signaturePath": "/signatures/dayot-upamecano.svg",
-    "players": [
-      "Dayot Upamecano",
-      "Raphaël Guerreiro",
-      "达约特·于帕梅卡诺",
-      "拉斐尔·格雷罗"
-    ],
-    "photoPosition": "49% 20%"
-  },
-  {
-    "cardNo": 190,
-    "code": "FCB-190",
-    "series": "duos_team",
-    "title": "玛利亚广场同框",
-    "subtitle": "Marienplatz Champions Duo",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑玛利亚广场同框珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-190.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Michael Lucan",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2016-05-15_Lahm_-Rummenigge_-_Starke_2346.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2016-05-15_Lahm_-Rummenigge_-_Starke_2346.JPG",
-      "licenseOrNote": "CC BY-SA 3.0 de · File:2016-05-15 Lahm -Rummenigge - Starke 2346.JPG"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "67% 20%"
-  },
-  {
-    "cardNo": 191,
-    "code": "FCB-191",
-    "series": "duos_team",
-    "title": "玛利亚广场同框",
-    "subtitle": "Marienplatz Champions Duo",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑玛利亚广场同框珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-191.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Michael Lucan",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2016-05-15_Mueller_-_reiter_2439.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2016-05-15_Mueller_-_reiter_2439.JPG",
-      "licenseOrNote": "CC BY-SA 3.0 de · File:2016-05-15 Mueller - reiter 2439.JPG"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "50% 100%"
-  },
-  {
-    "cardNo": 192,
-    "code": "FCB-192",
-    "series": "duos_team",
-    "title": "玛利亚广场同框",
-    "subtitle": "Marienplatz Champions Duo",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑玛利亚广场同框珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-192.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Andreas Thum",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Meisterfeier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:Meisterfeier.JPG",
-      "licenseOrNote": "CC BY-SA 3.0 · File:Meisterfeier.JPG"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "45% 20%"
-  },
-  {
-    "cardNo": 193,
-    "code": "FCB-193",
-    "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-193.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Steffen Prößdorf",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2591_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2591_by_Stepro.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2591 by Stepro.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "50% 0%"
-  },
-  {
-    "cardNo": 194,
-    "code": "FCB-194",
-    "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-194.jpg",
+    "title": "拜仁赛场对抗瞬间",
+    "subtitle": "FC Bayern Match Action",
+    "subject": "拜仁赛场同框",
+    "description": "拜仁慕尼黑拜仁赛场对抗瞬间真实赛场镜头，记录红白军团并肩作战的团队配合。",
+    "photoPath": "/cards/FCB-196.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -7894,19 +8022,19 @@
     "relicStyle": "away_white",
     "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "拜仁全队 / 多人同框"
+      "FC Bayern Team"
     ],
     "photoPosition": "46% 20%"
   },
   {
-    "cardNo": 195,
-    "code": "FCB-195",
+    "cardNo": 197,
+    "code": "FCB-197",
     "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-195.jpg",
+    "title": "拜仁赛场对抗瞬间",
+    "subtitle": "FC Bayern Match Action",
+    "subject": "拜仁赛场同框",
+    "description": "拜仁慕尼黑拜仁赛场对抗瞬间真实赛场镜头，记录红白军团并肩作战的团队配合。",
+    "photoPath": "/cards/FCB-197.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -7932,19 +8060,19 @@
     "relicStyle": "away_white",
     "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "拜仁全队 / 多人同框"
+      "FC Bayern Team"
     ],
     "photoPosition": "55% 20%"
   },
   {
-    "cardNo": 196,
-    "code": "FCB-196",
+    "cardNo": 198,
+    "code": "FCB-198",
     "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-196.jpg",
+    "title": "拜仁赛场对抗瞬间",
+    "subtitle": "FC Bayern Match Action",
+    "subject": "拜仁赛场同框",
+    "description": "拜仁慕尼黑拜仁赛场对抗瞬间真实赛场镜头，记录红白军团并肩作战的团队配合。",
+    "photoPath": "/cards/FCB-198.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -7970,57 +8098,19 @@
     "relicStyle": "away_white",
     "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "拜仁全队 / 多人同框"
+      "FC Bayern Team"
     ],
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 197,
-    "code": "FCB-197",
+    "cardNo": 199,
+    "code": "FCB-199",
     "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-197.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Steffen Prößdorf",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2620_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2620_by_Stepro.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2620 by Stepro.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "51% 20%"
-  },
-  {
-    "cardNo": 198,
-    "code": "FCB-198",
-    "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-198.jpg",
+    "title": "拜仁赛场对抗瞬间",
+    "subtitle": "FC Bayern Match Action",
+    "subject": "拜仁赛场同框",
+    "description": "拜仁慕尼黑拜仁赛场对抗瞬间真实赛场镜头，记录红白军团并肩作战的团队配合。",
+    "photoPath": "/cards/FCB-199.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -8046,19 +8136,19 @@
     "relicStyle": "away_white",
     "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "拜仁全队 / 多人同框"
+      "FC Bayern Team"
     ],
     "photoPosition": "17% 20%"
   },
   {
-    "cardNo": 199,
-    "code": "FCB-199",
+    "cardNo": 200,
+    "code": "FCB-200",
     "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-199.jpg",
+    "title": "拜仁赛场对抗瞬间",
+    "subtitle": "FC Bayern Match Action",
+    "subject": "拜仁赛场同框",
+    "description": "拜仁慕尼黑拜仁赛场对抗瞬间真实赛场镜头，记录红白军团并肩作战的团队配合。",
+    "photoPath": "/cards/FCB-200.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -8084,47 +8174,9 @@
     "relicStyle": "away_white",
     "signaturePath": "/signatures/joshua-kimmich.svg",
     "players": [
-      "拜仁全队 / 多人同框"
+      "FC Bayern Team"
     ],
     "photoPosition": "46% 20%"
-  },
-  {
-    "cardNo": 200,
-    "code": "FCB-200",
-    "series": "duos_team",
-    "title": "安联全队合影",
-    "subtitle": "Allianz Team Action",
-    "subject": "拜仁全队/双人同框",
-    "description": "拜仁慕尼黑安联全队合影珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
-    "photoPath": "/cards/FCB-200.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Steffen Prößdorf",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2650_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2650_by_Stepro.jpg",
-      "licenseOrNote": "CC BY-SA 4.0 · File:2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2650 by Stepro.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.9,
-    "supportsAuto": true,
-    "supportsRelic": true,
-    "relicStyle": "away_white",
-    "signaturePath": "/signatures/joshua-kimmich.svg",
-    "players": [
-      "拜仁全队 / 多人同框"
-    ],
-    "photoPosition": "1% 20%"
   },
   {
     "cardNo": 201,
@@ -10206,10 +10258,10 @@
     "cardNo": 247,
     "code": "FCB-247",
     "series": "culture",
-    "title": "安联南看台围巾",
-    "subtitle": "Allianz Arena · Fan Culture",
-    "subject": "球迷文化",
-    "description": "安联球场内红白交织的球迷看台文化，每一声助威汇成南看台震耳欲聋的主场气势。",
+    "title": "拜仁球迷博物馆",
+    "subtitle": "FC Bayern Fanmuseum · Archive",
+    "subject": "拜仁球迷博物馆",
+    "description": "拜仁球迷博物馆内陈列的珍贵历史球衣、老照片与球迷助威藏品，见证南部之星百年传承。",
     "photoPath": "/cards/FCB-247.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
@@ -10311,11 +10363,113 @@
     "cardNo": 250,
     "code": "FCB-250",
     "series": "culture",
-    "title": "安联球场红夜灯影",
-    "subtitle": "Allianz Arena · Red Illumination",
-    "subject": "安联球场",
-    "description": "夜幕下整座安联球场亮起拜仁标志性的红宝石外墙灯光，映照慕尼黑北郊夜空。",
+    "title": "赛本纳训练基地",
+    "subtitle": "Säbener Straße · Training Pitch",
+    "subject": "赛本纳大街",
+    "description": "位于慕尼黑赛本纳大街 53 号的拜仁一线队室外训练场与基地建筑实景，是球队日常备战的大本营。",
     "photoPath": "/cards/FCB-250.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "User:Mattes",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/FCB-Trainingsplatz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FCB-Trainingsplatz.JPG",
+      "licenseOrNote": "Public domain · File:FCB-Trainingsplatz.JPG"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "relicStyle": "home_red",
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 251,
+    "code": "FCB-251",
+    "series": "culture",
+    "title": "赛本纳基地建筑群",
+    "subtitle": "Säbener Straße · Club Complex",
+    "subject": "赛本纳大街",
+    "description": "慕尼黑吉辛区赛本纳大街拜仁俱乐部大楼与外场训练区风貌。",
+    "photoPath": "/cards/FCB-251.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "User:Mattes",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/FCB-Geb%C3%A4ude_und_Trainingsgel%C3%A4nde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FCB-Geb%C3%A4ude_und_Trainingsgel%C3%A4nde.JPG",
+      "licenseOrNote": "Public domain · File:FCB-Gebäude und Trainingsgelände.JPG"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "relicStyle": "home_red",
+    "photoPosition": "40% 20%"
+  },
+  {
+    "cardNo": 252,
+    "code": "FCB-252",
+    "series": "culture",
+    "title": "赛本纳办公与商店",
+    "subtitle": "FC Bayern Shop · Säbener Straße",
+    "subject": "赛本纳大街",
+    "description": "赛本纳大街拜仁官方办公区与球迷周边商店实景。",
+    "photoPath": "/cards/FCB-252.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Robot8A",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/FC_Bayern_M%C3%BCnchen_offices_and_shop.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_offices_and_shop.jpeg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FC Bayern München offices and shop.jpeg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "relicStyle": "home_red",
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 253,
+    "code": "FCB-253",
+    "series": "culture",
+    "title": "安联球场红夜立面",
+    "subtitle": "Allianz Arena · Red Night Exterior",
+    "subject": "安联球场",
+    "description": "夜幕下点亮经典拜仁红外墙灯光的安联球场弧形外立面，菱形气垫在慕尼黑夜空中格外醒目。",
+    "photoPath": "/cards/FCB-253.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Ungry Young Man from Vienna, Austria",
@@ -10342,14 +10496,14 @@
     "photoPosition": "50% 20%"
   },
   {
-    "cardNo": 251,
-    "code": "FCB-251",
+    "cardNo": 254,
+    "code": "FCB-254",
     "series": "culture",
-    "title": "安联球场看台全景",
-    "subtitle": "Allianz Arena · Bowl View",
+    "title": "安联球场红光夜景",
+    "subtitle": "Allianz Arena · Red Illumination",
     "subject": "安联球场",
-    "description": "可容纳 75,024 名观众的安联球场内景，南看台如红白堡垒般矗立球门后方。",
-    "photoPath": "/cards/FCB-251.jpg",
+    "description": "比赛之夜整座安联球场外墙亮起炽热拜仁红光，映照球场外围通道与夜空。",
+    "photoPath": "/cards/FCB-254.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Malte Buschmann from Bünde, Germany",
@@ -10376,14 +10530,14 @@
     "photoPosition": "65% 20%"
   },
   {
-    "cardNo": 252,
-    "code": "FCB-252",
+    "cardNo": 255,
+    "code": "FCB-255",
     "series": "culture",
-    "title": "安联菱格气垫外立面",
-    "subtitle": "ETFE Facade · Iconic Diamonds",
+    "title": "安联标志灯牌与外墙",
+    "subtitle": "Allianz Arena · Iconic Facade",
     "subject": "安联球场",
-    "description": "由 2,760 块菱形气垫组成的安联球场外墙，是世界足坛极具辨识度的现代建筑地标。",
-    "photoPath": "/cards/FCB-252.jpg",
+    "description": "近景视角下的安联球场标志灯牌与发光红白菱形 ETFE 气垫外墙。",
+    "photoPath": "/cards/FCB-255.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "JasonParis from Toronto, Canada",
@@ -10410,14 +10564,14 @@
     "photoPosition": "39% 20%"
   },
   {
-    "cardNo": 253,
-    "code": "FCB-253",
+    "cardNo": 256,
+    "code": "FCB-256",
     "series": "culture",
-    "title": "安联主场日出光影",
-    "subtitle": "Home of FC Bayern · Munich",
+    "title": "安联菱格气垫特写",
+    "subtitle": "ETFE Facade · Red Diamonds",
     "subject": "安联球场",
-    "description": "比赛日来临前的安联球场外广场与台阶，等待红白浪潮涌入看台。",
-    "photoPath": "/cards/FCB-253.jpg",
+    "description": "由 2,760 块发光菱形气垫组成的安联球场外墙近景，展现标志性的拜仁红纹理。",
+    "photoPath": "/cards/FCB-256.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "JasonParis from Toronto, Canada",
@@ -10444,48 +10598,14 @@
     "photoPosition": "53% 20%"
   },
   {
-    "cardNo": 254,
-    "code": "FCB-254",
+    "cardNo": 257,
+    "code": "FCB-257",
     "series": "culture",
-    "title": "赛本纳大街基地街景",
-    "subtitle": "Säbener Straße · Giesing",
-    "subject": "赛本纳大街",
-    "description": "慕尼黑赛本纳大街俱乐部办公区与球迷商店周边风貌。",
-    "photoPath": "/cards/FCB-254.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "JasonParis from Toronto, Canada",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Allianz_Arena_%286225481306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(6225481306).jpg",
-      "licenseOrNote": "CC BY 2.0 · File:Allianz Arena (6225481306).jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.85,
-    "supportsAuto": false,
-    "supportsRelic": false,
-    "relicStyle": "home_red",
-    "photoPosition": "48% 20%"
-  },
-  {
-    "cardNo": 255,
-    "code": "FCB-255",
-    "series": "culture",
-    "title": "安联球场红色穹顶",
-    "subtitle": "Red Fortress · Night View",
+    "title": "安联红色气垫穹顶",
+    "subtitle": "Red Fortress · Night Glow",
     "subject": "安联球场",
-    "description": "欧冠与德甲焦点夜战时通体通红的安联球场，令客队望而生畏。",
-    "photoPath": "/cards/FCB-255.jpg",
+    "description": "夜战时通体流光溢彩的安联球场红宝石外观，是欧洲足坛极具辨识度的主场建筑地标。",
+    "photoPath": "/cards/FCB-257.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "JasonParis from Toronto, Canada",
@@ -10512,81 +10632,13 @@
     "photoPosition": "42% 20%"
   },
   {
-    "cardNo": 256,
-    "code": "FCB-256",
-    "series": "culture",
-    "title": "安联球场草皮与角旗",
-    "subtitle": "Pitchside · Allianz Arena",
-    "subject": "安联球场",
-    "description": "安联球场内场草皮与三层环形看台视角，记录拜仁主场每一次进攻起势。",
-    "photoPath": "/cards/FCB-256.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "JasonParis from Toronto, Canada",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Allianz_Arena_%286225481806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(6225481806).jpg",
-      "licenseOrNote": "CC BY 2.0 · File:Allianz Arena (6225481806).jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.85,
-    "supportsAuto": false,
-    "supportsRelic": false,
-    "relicStyle": "home_red",
-    "photoPosition": "49% 20%"
-  },
-  {
-    "cardNo": 257,
-    "code": "FCB-257",
-    "series": "culture",
-    "title": "安联球场荣誉之路",
-    "subtitle": "Esplanade · Allianz Arena",
-    "subject": "安联球场",
-    "description": "通往安联球场的主广场大道，赛前数万名拜仁球迷在此汇合歌唱。",
-    "photoPath": "/cards/FCB-257.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Christian Scheja from Munich, Germany",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Allianz_Arena_2_0_%288573147304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_2_0_(8573147304).jpg",
-      "licenseOrNote": "CC BY 2.0 · File:Allianz Arena 2 0 (8573147304).jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      50,
-      25,
-      10,
-      5
-    ],
-    "baseWeight": 0.85,
-    "supportsAuto": false,
-    "supportsRelic": false,
-    "relicStyle": "home_red",
-    "photoPosition": "53% 20%"
-  },
-  {
     "cardNo": 258,
     "code": "FCB-258",
     "series": "culture",
-    "title": "安联球场红夜灯影",
-    "subtitle": "Allianz Arena · Red Illumination",
+    "title": "安联散场红夜远景",
+    "subtitle": "Allianz Arena · Post-Match Night",
     "subject": "安联球场",
-    "description": "夜幕下整座安联球场亮起拜仁标志性的红宝石外墙灯光，映照慕尼黑北郊夜空。",
+    "description": "比赛结束后的慕尼黑夜色中，远处依然亮起拜仁红灯光的安联球场剪影。",
     "photoPath": "/cards/FCB-258.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
@@ -10945,11 +10997,52 @@
     "cardNo": 267,
     "code": "FCB-267",
     "series": "trophies",
+    "title": "2016 穆勒夺冠夜",
+    "subtitle": "Müller · 26th League Title",
+    "subject": "德甲冠军（第26冠）",
+    "description": "2016 年 5 月 15 日托马斯·穆勒身着冠军纪念衫亮相玛利亚广场，与球迷共庆德甲四连冠。",
+    "photoPath": "/cards/FCB-267.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Michael Lucan",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2016-05-15_Mueller_-_reiter_2439.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2016-05-15_Mueller_-_reiter_2439.JPG",
+      "licenseOrNote": "CC BY-SA 3.0 de · File:2016-05-15 Mueller - reiter 2439.JPG"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "signaturePath": "/signatures/philipp-lahm.svg",
+    "trophyMeta": {
+      "competition": "德国足球甲级联赛",
+      "season": "2015–16",
+      "liftDate": "2016-05-15",
+      "venue": "慕尼黑玛利亚广场"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 268,
+    "code": "FCB-268",
+    "series": "trophies",
     "title": "1957 德国杯银杯",
     "subtitle": "FC Bayern Museum · Heritage Cup",
     "subject": "德国杯历史传承",
     "description": "安联球场拜仁体验世界博物馆陈列的传统德国杯银杯复刻珍品，见证南部之星百年杯赛传统。",
-    "photoPath": "/cards/FCB-267.jpg",
+    "photoPath": "/cards/FCB-268.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Ranofuchs",
@@ -10983,14 +11076,14 @@
     "photoPosition": "48% 20%"
   },
   {
-    "cardNo": 268,
-    "code": "FCB-268",
+    "cardNo": 269,
+    "code": "FCB-269",
     "series": "trophies",
     "title": "格雷茨卡怀抱沙拉盘",
     "subtitle": "Meisterschale · Allianz Arena",
     "subject": "德甲冠军银盘",
     "description": "拜仁中场格雷茨卡赛后怀抱德甲冠军银盘庆祝球队夺得联赛冠军荣耀。",
-    "photoPath": "/cards/FCB-268.jpg",
+    "photoPath": "/cards/FCB-269.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -11023,14 +11116,14 @@
     "photoPosition": "29% 20%"
   },
   {
-    "cardNo": 269,
-    "code": "FCB-269",
+    "cardNo": 270,
+    "code": "FCB-270",
     "series": "trophies",
     "title": "穆勒与德甲冠军银盘",
     "subtitle": "Thomas Müller · Meisterschale",
     "subject": "德甲第34冠",
     "description": "拜仁传奇 Thomas Müller（托马斯·穆勒）在安联主场高举第13座个人德甲冠军银盘与球迷同庆。",
-    "photoPath": "/cards/FCB-269.jpg",
+    "photoPath": "/cards/FCB-270.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -11063,14 +11156,58 @@
     "photoPosition": "57% 20%"
   },
   {
-    "cardNo": 270,
-    "code": "FCB-270",
+    "cardNo": 271,
+    "code": "FCB-271",
     "series": "trophies",
-    "title": "市政厅冠军盛大入场",
-    "subtitle": "Marienplatz Champions · 2025",
+    "title": "凯恩捧起德甲银盘",
+    "subtitle": "Harry Kane · Meisterschale 2025",
+    "subject": "德甲冠军银盘",
+    "description": "2025年5月18日慕尼黑市政厅，Harry Kane 手捧职业生涯首座德甲冠军银盘庆祝夺冠。",
+    "photoPath": "/cards/FCB-271.jpg",
+    "photoSource": {
+      "provider": "Get Football News Germany",
+      "credit": "Imago / Editorial Archive",
+      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-muenchen-teams-celebrate-winning-the-leagues-scaled.jpg",
+      "originPage": "https://www.getfootballnewsgermany.com/2025/revealed-bayern-munich-paid/",
+      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-muenchen-teams-celebrate-winning-the-leagues-scaled.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.84,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "relicStyle": "gold_patch",
+    "players": [
+      "Harry Kane",
+      "哈里·凯恩"
+    ],
+    "trophyMeta": {
+      "competition": "德甲冠军银盘",
+      "season": "2024–25",
+      "liftDate": "2025-05-18",
+      "venue": "慕尼黑新市政厅"
+    },
+    "photoPosition": "69% 20%"
+  },
+  {
+    "cardNo": 272,
+    "code": "FCB-272",
+    "series": "trophies",
+    "title": "赫内斯见证夺冠庆典",
+    "subtitle": "Uli Hoeneß · Champions Celebration 2025",
     "subject": "德甲冠军庆典",
-    "description": "拜仁冠军团队抵达慕尼黑市政厅盛典现场，共庆球队登顶德国足坛。",
-    "photoPath": "/cards/FCB-270.jpg",
+    "description": "2025年5月拜仁德甲冠军庆典现场，名誉主席 Uli Hoeneß 出席见证球队重夺德甲银盘。",
+    "photoPath": "/cards/FCB-272.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -11103,14 +11240,14 @@
     "photoPosition": "16% 20%"
   },
   {
-    "cardNo": 271,
-    "code": "FCB-271",
+    "cardNo": 273,
+    "code": "FCB-273",
     "series": "trophies",
     "title": "德国联赛杯冠军奖杯",
     "subtitle": "DFL-Ligapokal · Record 6 Wins",
     "subject": "德国联赛杯（6冠纪录）",
     "description": "拜仁慕尼黑创纪录 6 次夺得德国联赛杯，俱乐部荣誉陈列室珍藏冠军奖杯。",
-    "photoPath": "/cards/FCB-271.jpg",
+    "photoPath": "/cards/FCB-273.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Ranofuchs",
@@ -11143,14 +11280,14 @@
     "photoPosition": "50% 100%"
   },
   {
-    "cardNo": 272,
-    "code": "FCB-272",
+    "cardNo": 274,
+    "code": "FCB-274",
     "series": "trophies",
     "title": "拜仁俱乐部冠军陈列",
     "subtitle": "FC Bayern Museum · Trophies",
     "subject": "俱乐部冠军荣誉",
     "description": "拜仁慕尼黑荣誉展厅内成排陈列的联赛银盘、德国杯与国际大赛奖杯。",
-    "photoPath": "/cards/FCB-272.jpg",
+    "photoPath": "/cards/FCB-274.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Carla Wosniak from Pato Branco, Brasil",
@@ -11183,14 +11320,14 @@
     "photoPosition": "56% 20%"
   },
   {
-    "cardNo": 273,
-    "code": "FCB-273",
+    "cardNo": 275,
+    "code": "FCB-275",
     "series": "trophies",
     "title": "2013 历史五冠王展柜",
     "subtitle": "Rekordjahr 2013 · Museum Display",
     "subject": "2013 历史五冠王",
     "description": "2013 创纪录年份专柜集中展示欧冠、德甲、德国杯、欧洲超级杯与世俱杯五座金杯。",
-    "photoPath": "/cards/FCB-273.jpg",
+    "photoPath": "/cards/FCB-275.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Ank kumar",
@@ -11223,14 +11360,14 @@
     "photoPosition": "54% 20%"
   },
   {
-    "cardNo": 274,
-    "code": "FCB-274",
+    "cardNo": 276,
+    "code": "FCB-276",
     "series": "trophies",
     "title": "1932 队史首冠维多利亚杯",
     "subtitle": "1932 German Champions · Viktoria",
     "subject": "1932 德国足球首冠",
     "description": "1932 年拜仁慕尼黑首夺德国全国冠军所捧起的维多利亚女神冠军奖杯复刻珍品。",
-    "photoPath": "/cards/FCB-274.jpg",
+    "photoPath": "/cards/FCB-276.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "OdinFK",
@@ -11263,14 +11400,14 @@
     "photoPosition": "100% 20%"
   },
   {
-    "cardNo": 275,
-    "code": "FCB-275",
+    "cardNo": 277,
+    "code": "FCB-277",
     "series": "trophies",
     "title": "德国超级杯官方展杯",
     "subtitle": "DFL-Supercup · FC Bayern Museum",
     "subject": "德国超级杯荣誉",
     "description": "安联球场拜仁体验世界博物馆展出的德国超级杯冠军银杯珍藏。",
-    "photoPath": "/cards/FCB-275.jpg",
+    "photoPath": "/cards/FCB-277.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Ranofuchs",
@@ -11303,14 +11440,14 @@
     "photoPosition": "50% 76%"
   },
   {
-    "cardNo": 276,
-    "code": "FCB-276",
+    "cardNo": 278,
+    "code": "FCB-278",
     "series": "trophies",
     "title": "2022 超级杯金杯与用球",
     "subtitle": "2022 DFL-Supercup Trophy",
     "subject": "德国超级杯冠军",
     "description": "2022 年德国超级杯赛前场边陈列的官方冠军奖杯与决赛比赛用球。",
-    "photoPath": "/cards/FCB-276.jpg",
+    "photoPath": "/cards/FCB-278.jpg",
     "photoSource": {
       "provider": "Wikimedia Commons",
       "credit": "Steffen Prößdorf",
@@ -11343,14 +11480,14 @@
     "photoPosition": "32% 20%"
   },
   {
-    "cardNo": 277,
-    "code": "FCB-277",
+    "cardNo": 279,
+    "code": "FCB-279",
     "series": "trophies",
     "title": "2026 德国杯淘汰赛胜局",
     "subtitle": "2025–26 DFB-Pokal · Quarter-Final",
     "subject": "德国杯冠军（第21冠）",
     "description": "2026 年 2 月 11 日安联球场德国杯 1/4 决赛击败莱比锡后，拜仁全队相拥庆祝挺进四强并最终夺冠。",
-    "photoPath": "/cards/FCB-277.jpg",
+    "photoPath": "/cards/FCB-279.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -11383,14 +11520,14 @@
     "photoPosition": "51% 20%"
   },
   {
-    "cardNo": 278,
-    "code": "FCB-278",
+    "cardNo": 280,
+    "code": "FCB-280",
     "series": "trophies",
     "title": "柏林德国杯决赛盛景",
     "subtitle": "2025–26 DFB-Pokal Final · Berlin",
     "subject": "德国杯冠军（第21冠）",
     "description": "2026 年 5 月 23 日柏林奥林匹克球场德国杯决赛前夕，看台上的拜仁球迷展示冠军助威横幅与红白旗帜。",
-    "photoPath": "/cards/FCB-278.jpg",
+    "photoPath": "/cards/FCB-280.jpg",
     "photoSource": {
       "provider": "Get Football News Germany",
       "credit": "Imago / Editorial Archive",
@@ -11421,85 +11558,5 @@
       "venue": "柏林奥林匹克体育场"
     },
     "photoPosition": "48% 20%"
-  },
-  {
-    "cardNo": 279,
-    "code": "FCB-279",
-    "series": "trophies",
-    "title": "国家德比制胜狂欢",
-    "subtitle": "2025–26 Bundesliga Champions Run",
-    "subject": "德甲第35冠征程",
-    "description": "2025–26 赛季德甲国家德比关键胜局，哈里·凯恩赛后激动庆祝全取三分，为第35座联赛冠军奠定关键积分优势。",
-    "photoPath": "/cards/FCB-279.jpg",
-    "photoSource": {
-      "provider": "Get Football News Germany",
-      "credit": "Imago / Editorial Archive",
-      "sourceUrl": "https://www.getfootballnewsgermany.com/assets/fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg",
-      "originPage": "https://www.getfootballnewsgermany.com/2025/3-things-bayern-dortmund/",
-      "licenseOrNote": "Editorial Match Photography · GFNG:fc-bayern-munchen-v-borussia-dortmund-bundesliga-1-10-scaled.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 0.84,
-    "supportsAuto": false,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "trophyMeta": {
-      "competition": "德甲第35冠征程",
-      "season": "2025–26",
-      "liftDate": "2025-10-18",
-      "venue": "慕尼黑安联球场"
-    },
-    "photoPosition": "36% 20%"
-  },
-  {
-    "cardNo": 280,
-    "code": "FCB-280",
-    "series": "trophies",
-    "title": "2013 温布利欧冠决赛夜",
-    "subtitle": "Wembley 2013 · UCL Champions",
-    "subject": "2013 欧冠冠军（第5冠）",
-    "description": "2013 年 5 月 25 日伦敦温布利大球场欧冠决赛盛大开幕式，拜仁最终 2–1 登顶欧洲之巅。",
-    "photoPath": "/cards/FCB-280.jpg",
-    "photoSource": {
-      "provider": "Wikimedia Commons",
-      "credit": "Radoslaw Rafael Zak",
-      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Er%C3%B6ffnungszeremonie_Wembley_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "originPage": "https://commons.wikimedia.org/wiki/File:Er%C3%B6ffnungszeremonie_Wembley_2013.jpg",
-      "licenseOrNote": "CC BY-SA 3.0 · File:Eröffnungszeremonie Wembley 2013.jpg"
-    },
-    "isSpecialTheme": true,
-    "availableParallels": [
-      "silver_prism",
-      "red_refractor",
-      "allianz_diamond"
-    ],
-    "numberedTiers": [
-      25,
-      10,
-      5,
-      1
-    ],
-    "baseWeight": 0.84,
-    "supportsAuto": false,
-    "supportsRelic": true,
-    "relicStyle": "gold_patch",
-    "trophyMeta": {
-      "competition": "2013 欧冠冠军（第5冠）",
-      "season": "2012–13",
-      "liftDate": "2013-05-25",
-      "venue": "伦敦温布利大球场"
-    },
-    "photoPosition": "58% 20%"
   }
 ]

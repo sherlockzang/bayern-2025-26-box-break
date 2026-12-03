@@ -276,6 +276,11 @@ EXCLUDED_MEDIA_FRAGMENTS = (
     "1dx 3377",
     "1dx 3378",
     "stp 2645",
+    # Redundant warmup / mismatched / crowd-only shots
+    "1dx 3161 by stepro-2.jpg",
+    "1dx 3161 by stepro.jpg",
+    "stp 2591",
+    "stp 2620",
 )
 
 
@@ -806,6 +811,69 @@ def main():
             "score": "主场大胜",
             "event": "凯恩主罚命中并迅速与队友围拢庆祝，火力全开",
         }, "冬雪安联胜局", "Harry Kane"),
+        ("borussia-monchengladbach-v-fc-bayern-munchen-bundesliga-18-scaled", {
+            "date": "2025-10-25",
+            "competition": "2025–26 德甲第8轮",
+            "opponent": "门兴格拉德巴赫",
+            "score": "客场大胜",
+            "event": "小将伦纳特·卡尔攻入球队第三球后挥拳庆祝",
+        }, "卡尔攻破门兴", "Lennart Karl"),
+        ("fc-bayern-munchen-v-vfl-wolfsburg-bundesliga-24-scaled", {
+            "date": "2026-01-11",
+            "competition": "2025–26 德甲主场",
+            "opponent": "沃尔夫斯堡",
+            "score": "主场大胜",
+            "event": "奥利塞攻入拜仁第七球后振臂欢呼，安联主场火力狂潮",
+        }, "奥利塞大胜狼堡", "Michael Olise"),
+        ("fc-red-bull-salzburg-v-fc-bayern-munchen-friendly-match-1-scaled", {
+            "date": "2026-01-06",
+            "competition": "冬歇期热身赛",
+            "opponent": "萨尔茨堡红牛",
+            "score": "5–0（客胜）",
+            "event": "伦纳特·卡尔热身赛破门后庆祝，展现一线队冲击力",
+        }, "卡尔热身赛破门", "Lennart Karl"),
+        ("fc-bayern-munchen-v-sport-club-freiburg-bundesliga-22-scaled", {
+            "date": "2025-11-22",
+            "competition": "2025–26 德甲第11轮",
+            "opponent": "弗赖堡",
+            "score": "主场取胜",
+            "event": "伦纳特·卡尔接应破门后欢呼庆祝，为球队打开胜利之门",
+        }, "卡尔主场建功", "Lennart Karl"),
+        ("fc-bayern-munchen-v-club-brugge-kv-uefa-champions-league-2025-26-league-phase-md3-scaled", {
+            "date": "2025-10-22",
+            "competition": "2025–26 欧冠联赛阶段",
+            "opponent": "布鲁日",
+            "score": "主场取胜",
+            "event": "伦纳特·卡尔欧冠赛场打入精彩进球，点燃安联南看台",
+        }, "卡尔欧冠破门", "Lennart Karl"),
+        ("vfb-stuttgart-v-fc-bayern-munchen-bundesliga-17-scaled", {
+            "date": "2025-12-06",
+            "competition": "2025–26 德甲客场",
+            "opponent": "斯图加特",
+            "score": "客场大胜",
+            "event": "凯恩冷静主罚点球打入拜仁第四球后张开双臂庆祝",
+        }, "凯恩点射斯图加特", "Harry Kane"),
+        ("fc-bayern-munchen-v-borussia-dortmund-bundesliga-24-scaled", {
+            "date": "2025-10-18",
+            "competition": "2025–26 德甲国家德比",
+            "opponent": "多特蒙德",
+            "score": "主场全取三分",
+            "event": "哈里·凯恩在德国国家德比高压逼抢下带球向前推进",
+        }, "国家德比推进", "Harry Kane"),
+        ("rb-leipzig-v-fc-bayern-munchen-bundesliga-8-1-scaled", {
+            "date": "2026-01-17",
+            "competition": "2025–26 德甲第18轮",
+            "opponent": "RB莱比锡",
+            "score": "5–1（客胜）",
+            "event": "奥利塞客战红牛竞技场边路强突摆脱防守",
+        }, "奥利塞客战莱比锡", "Michael Olise"),
+        ("borussia-dortmund-v-fc-bayern-munchen-bundesliga-18-scaled", {
+            "date": "2024-11-04",
+            "competition": "德甲国家德比",
+            "opponent": "多特蒙德",
+            "score": "客场大胜",
+            "event": "哈里·凯恩伊杜纳信号公园攻入拜仁第四球后庆祝",
+        }, "凯恩国家德比破门", "Harry Kane"),
     ]
 
     for url_frag, mmeta, mtitle, sig_eng in GFNG_2526_MOMENTS:
@@ -842,90 +910,83 @@ def main():
         )
 
     MOMENT_CAMPAIGNS = [
-        ("FC RB Salzburg gegen FC Bayern München (2026-01-06)", 10, {
+        ("FC RB Salzburg gegen FC Bayern München (2026-01-06)", 6, {
             "date": "2026-01-06",
             "competition": "冬歇期热身赛",
             "opponent": "萨尔茨堡红牛",
             "score": "5–0（客胜）",
-            "event": "卡尔、比朔夫、乌尔比希与迪亚斯齐亮相，冬歇 5–0 完胜开启下半程冲刺",
+            "event": "拜仁冬歇期赴奥地利热身赛以 5–0 完胜萨尔茨堡红牛，一线队与新星轮番登场磨合",
         }, "5–0 萨尔茨堡"),
         ("FC Bayern Meisterschaftsfeier 2026", 1, {
             "date": "2026-05-17",
             "competition": "2025–26 德甲冠军庆典",
-            "opponent": "拜仁第35座德甲冠军",
+            "opponent": "德甲第35冠庆典",
             "score": "89分·122球夺冠",
-            "event": "玛利亚广场第35冠全城狂欢，纪念单赛季狂轰122球的进攻狂潮",
+            "event": "玛利亚广场第35冠全城狂欢，纪念拜仁单赛季狂轰122球的德甲冠军征程",
         }, "第35冠市政厅庆典"),
-        ("FC Red Bull Salzburg gegen Bayern München (2025-01-06)", 6, {
+        ("FC Red Bull Salzburg gegen Bayern München (2025-01-06)", 5, {
             "date": "2025-01-06",
             "competition": "冬歇热身赛",
             "opponent": "萨尔茨堡红牛",
             "score": "6–0（客胜）",
-            "event": "奥利塞双响、穆勒与基米希建功，孔帕尼麾下火力全开",
+            "event": "拜仁冬歇期热身赛客场 6–0 大胜萨尔茨堡红牛，全队展现出火热竞技状态",
         }, "6–0 萨尔茨堡"),
         ("FC Bayern Meisterschaftsfeier 2025", 2, {
             "date": "2025-05-18",
             "competition": "2024–25 德甲冠军庆典",
-            "opponent": "拜仁第34座德甲冠军",
+            "opponent": "德甲第34冠庆典",
             "score": "重夺德甲银盘",
-            "event": "重夺联赛银盘并催生凯费尔餐厅瓷鹦鹉“卡卡杜”传说",
+            "event": "全队登上慕尼黑新市政厅阳台展示德甲冠军银盘，与玛利亚广场红白海洋同庆",
         }, "第34冠重夺银盘"),
-        ("2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München", 6, {
+        ("2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München", 4, {
             "date": "2022-07-30",
             "competition": "德国超级杯决赛",
             "opponent": "RB莱比锡",
             "score": "5–3（胜）",
-            "event": "红牛竞技场8球对攻大战，穆西亚拉、马内、帕瓦尔、格纳布里、萨内建功夺冠",
+            "event": "2022 年德国超级杯客战红牛竞技场，拜仁 5–3 力克 RB 莱比锡捧起赛季首冠",
         }, "超级杯 5–3 莱比锡"),
-        ("FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022)", 5, {
-            "date": "2022-02-16",
-            "competition": "欧冠 1/8 决赛首回合",
-            "opponent": "萨尔茨堡红牛",
-            "score": "1–1（平）",
-            "event": "第90分钟科曼凌空劲射绝平，守住欧冠客场连续不败纪录",
-        }, "90分钟绝平欧冠"),
         ("2021-11-23 Dynamo Kyiv vs Bayern München", 4, {
             "date": "2021-11-23",
             "competition": "欧冠小组赛第5轮",
             "opponent": "基辅迪纳摩",
             "score": "2–1（客胜）",
-            "event": "基辅大雪夜莱万惊艳倒钩破门，豪取小组赛五连胜",
-        }, "雪夜倒钩 2–1 基辅"),
+            "event": "基辅大雪夜欧冠客场激战，拜仁 2–1 击败基辅迪纳摩豪取小组赛五连胜",
+        }, "基辅雪夜 2–1 客胜"),
         ("2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg", 5, {
             "date": "2019-03-09",
             "competition": "德甲第25轮",
             "opponent": "沃尔夫斯堡",
             "score": "6–0（主场大胜）",
-            "event": "安联球场6球横扫狼堡，莱万梅开二度登顶德甲外籍历史射手王",
+            "event": "安联球场德甲第 25 轮实景，拜仁全场压制并以 6–0 主场横扫沃尔夫斯堡",
         }, "安联 6–0 狼堡"),
         ("20190427 DFL Bundesliga Saison 2018/19 31.Spieltag 1. FC Nürnberg gegen FC Bayern München", 2, {
             "date": "2019-04-27",
             "competition": "德甲第31轮",
             "opponent": "纽伦堡",
             "score": "1–1（平）",
-            "event": "巴伐利亚德比苦战，格纳布里扳平抢回关键1分稳住争冠先机",
+            "event": "巴伐利亚德比客场激战，拜仁在纽伦堡抢回关键 1 分稳住争冠先机",
         }, "巴伐利亚德比"),
         ("FC Barcelona v FC Bayern Munich, 1 May 2013", 3, {
             "date": "2013-05-01",
             "competition": "欧冠半决赛次回合",
             "opponent": "巴塞罗那",
             "score": "3–0（总比分7–0）",
-            "event": "罗本、皮克乌龙与穆勒破门，诺坎普客场完胜两回合7–0淘汰巴萨",
-        }, "诺坎普 3–0 巴萨"),
+            "event": "诺坎普球场欧冠半决赛次回合现场，拜仁客场 3–0 完胜巴萨、两回合 7–0 晋级决赛",
+        }, "2013 诺坎普欧冠夜"),
         ("UEFA Champions League Final 2012", 2, {
             "date": "2012-05-19",
             "competition": "欧冠决赛",
             "opponent": "切尔西",
             "score": "1–1（点球3–4）",
-            "event": "安联主场决赛穆勒第83分钟头球破门，虽惜败点球但铸就次年三冠信念",
-        }, "安联欧冠决赛夜"),
+            "event": "2012 年安联主场欧冠决赛之日，慕尼黑全城球迷汇聚见证红蓝决战",
+        }, "2012 欧冠决赛慕尼黑"),
         ("FC Bayern München v VfL Wolfsburg, 20 August 2010", 1, {
             "date": "2010-08-20",
             "competition": "德甲揭幕战",
             "opponent": "沃尔夫斯堡",
             "score": "2–1（绝杀）",
-            "event": "穆勒首开纪录、施魏因斯泰格第91分钟铲射绝杀，掀开赛季序幕",
-        }, "91分钟绝杀狼堡"),
+            "event": "安联球场 2010–11 赛季德甲揭幕战赛前入场仪式，拜仁最终 2–1 绝杀沃尔夫斯堡",
+        }, "2010–11 德甲揭幕战"),
     ]
 
     BAYERN_MOMENT_NAMES = [sp[0] for sp in SQUAD_SPEC] + ["Thomas Müller", "Leroy Sané", "Kingsley Coman", "Robert Lewandowski", "Mathys Tel", "Dayot Upamecano", "Alphonso Davies", "FC Bayern"]
@@ -962,13 +1023,19 @@ def main():
             if not is_bayern_moment_item(item, cat_name):
                 continue
             is_kane_era = any(y in mmeta["date"] for y in ("2025", "2026"))
+            is_celebration = "庆典" in mmeta["competition"]
+            m_desc = (
+                f"{mmeta['date']} {mmeta['competition']}（{mmeta['score']}）。{mmeta['event']}。"
+                if is_celebration
+                else f"{mmeta['date']} {mmeta['competition']}对阵{mmeta['opponent']}（{mmeta['score']}）。{mmeta['event']}。"
+            )
             ok = builder.try_add_card(
                 item=item,
                 series="moments",
                 title=title_base,
                 subtitle=f"{mmeta['date']} · {mmeta['competition']}",
                 subject=mmeta["opponent"],
-                description=f"{mmeta['date']} {mmeta['competition']}对阵{mmeta['opponent']}（{mmeta['score']}）。{mmeta['event']}。",
+                description=m_desc,
                 available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                 numbered_tiers=[50, 25, 10, 5],
                 base_weight=1.05 if is_kane_era else 0.92,
@@ -991,13 +1058,19 @@ def main():
                 if not is_bayern_moment_item(item, cat_name):
                     continue
                 is_kane_era = any(y in mmeta["date"] for y in ("2025", "2026"))
+                is_celebration = "庆典" in mmeta["competition"]
+                m_desc = (
+                    f"{mmeta['date']} {mmeta['competition']}（{mmeta['score']}）。{mmeta['event']}。"
+                    if is_celebration
+                    else f"{mmeta['date']} {mmeta['competition']}对阵{mmeta['opponent']}（{mmeta['score']}）。{mmeta['event']}。"
+                )
                 builder.try_add_card(
                     item=item,
                     series="moments",
                     title=title_base,
                     subtitle=f"{mmeta['date']} · {mmeta['competition']}",
                     subject=mmeta["opponent"],
-                    description=f"{mmeta['date']} {mmeta['competition']}对阵{mmeta['opponent']}（{mmeta['score']}）。{mmeta['event']}。",
+                    description=m_desc,
                     available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                     numbered_tiers=[50, 25, 10],
                     base_weight=0.9,
@@ -1044,10 +1117,72 @@ def main():
     # =========================================================================
     # 3. DUOS & TEAM (30 cards: FCB-171 .. FCB-200)
     # =========================================================================
+    CURATED_DUOS_TEAM = [
+        (next((it for it in gfng_pool if "gettyimages-2272749639" in it["title"].lower()), None),
+         "FC BAYERN XI", "2026-04-22 · DFB-POKAL SEMIFINAL", "FC Bayern XI",
+         "2026 年 4 月 22 日德国杯半决赛客战勒沃库森赛前，拜仁首发十一人整齐合影。",
+         ["FC Bayern XI"], "Harry Kane", "gold_patch"),
+        (next((it for it in gfng_pool if "paris-saint-germain-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md4-5-scaled" in it["title"].lower()), None),
+         "FC BAYERN XI", "2025-11-04 · UCL PARIS", "FC Bayern XI",
+         "2025 年 11 月 4 日欧冠客战巴黎圣日耳曼赛前，拜仁首发阵容在王子公园球场合影留念。",
+         ["FC Bayern XI"], "Harry Kane", "gold_patch"),
+        (next((it for it in gfng_pool if "fc-st-pauli-1910-v-fc-bayern-munchen-bundesliga-1-1-scaled" in it["title"].lower()), None),
+         "FC BAYERN TEAM", "2024-11-09 · AWAY FANS", "FC Bayern Team",
+         "德甲客场取胜后，拜仁全队走向客队看台鼓掌致谢远征助威的红白球迷。",
+         ["FC Bayern Team"], "Joshua Kimmich", "away_white"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-10-scaled" in it["title"].lower()), None),
+         "OLISE × KANE", "2026-03-21 · FC BAYERN DUOS", "Michael Olise × Harry Kane",
+         "2026 年 3 月 21 日安联主场迎战柏林联合，Michael Olise 首开纪录后与 Harry Kane 激情庆祝。",
+         ["Michael Olise", "Harry Kane", "迈克尔·奥利塞", "哈里·凯恩"], "Harry Kane", "gold_patch"),
+        (next((it for it in gfng_pool if "holstein-kiel-v-fc-bayern-munchen-bundesliga-1-1-scaled" in it["title"].lower()), None),
+         "OLISE × KANE", "2024-09-14 · FC BAYERN DUOS", "Michael Olise × Harry Kane",
+         "德甲客战荷尔斯泰因基尔，Michael Olise 破门后与 Harry Kane 并肩击掌庆祝。",
+         ["Michael Olise", "Harry Kane", "迈克尔·奥利塞", "哈里·凯恩"], "Harry Kane", "gold_patch"),
+        (next((it for it in gfng_pool if "bayer-04-leverkusen-v-fc-bayern-munchen-bundesliga2-scaled" in it["title"].lower()), None),
+         "MUSIALA × KIMMICH", "2025-02-15 · FC BAYERN TRIO", "Jamal Musiala × Joshua Kimmich",
+         "德甲焦点战中，Jamal Musiala、Joshua Kimmich 与 Dayot Upamecano 赛场即时交流战术。",
+         ["Jamal Musiala", "Joshua Kimmich", "Dayot Upamecano"], "Joshua Kimmich", "captain_band"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-bayer-04-leverkusen-uefa-champions-league-2024-25-round-of-16-first-leg-2-scaled" in it["title"].lower()), None),
+         "NEUER × URBIG", "2025-03-05 · BAYERN GOALKEEPERS", "Manuel Neuer × Jonas Urbig",
+         "欧冠淘汰赛安联主场，老队长 Manuel Neuer 与年轻门将 Jonas Urbig 场边交流传承。",
+         ["Manuel Neuer", "Jonas Urbig"], "Manuel Neuer", "captain_band"),
+        (next((it for it in gfng_pool if "fc-bayern-munchen-v-sv-werder-bremen-bundesliga-8-scaled" in it["title"].lower()), None),
+         "MUSIALA × DIER", "2025-02-07 · FC BAYERN DUOS", "Jamal Musiala × Eric Dier",
+         "安联主场赛后，Jamal Musiala 与队友 Eric Dier 在场上轻松交流。",
+         ["Jamal Musiala", "Eric Dier"], "Jamal Musiala", "home_red"),
+        (by_title.get("File:2016-05-15 Lahm -Rummenigge - Starke 2346.JPG"),
+         "LAHM × RUMMENIGGE", "2016-05-15 · MARIENPLATZ", "Philipp Lahm × Karl-Heinz Rummenigge",
+         "2016 年 5 月 15 日慕尼黑市政厅阳台，队长 Philipp Lahm 与 Karl-Heinz Rummenigge 共同展示德甲银盘。",
+         ["Philipp Lahm", "Karl-Heinz Rummenigge"], "Philipp Lahm", "gold_patch"),
+    ]
+    for it, d_title, d_sub, d_subj, d_desc, d_players, sig_p, r_style in CURATED_DUOS_TEAM:
+        if builder.next_no > 200 or not it:
+            continue
+        builder.try_add_card(
+            item=it,
+            series="duos_team",
+            title=d_title,
+            subtitle=d_sub,
+            subject=d_subj,
+            description=d_desc,
+            available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
+            numbered_tiers=[50, 25, 10, 5, 1],
+            base_weight=1.08 if "Harry Kane" in d_players or "XI" in d_title else 0.96,
+            players=d_players,
+            supports_auto=True,
+            supports_relic=True,
+            signature_path=sig_map.get(sig_p),
+            relic_style=r_style,
+        )
+
     # 0) 2025-26 GFNG real teammate/celebration frames
     for it in sorted(gfng_pool, key=lambda x: x.get("date", ""), reverse=True):
-        if builder.next_no > 180:
+        if builder.next_no > 186:
             break
+        tl_it = it.get("title", "").lower()
+        # Reserve Harry Kane holding Meisterschale for Trophies and skip mismatched Jackson/26-27 Leipzig photo
+        if "teams-celebrate-winning-the-leagues-scaled" in tl_it or "bundesliga-2026-27-scaled" in tl_it:
+            continue
         desc_c = clean_text(it.get("description", ""))
         dl = norm_ascii(desc_c)
         if "bayern" not in dl:
@@ -1068,13 +1203,23 @@ def main():
             ("Lennart Karl", "Lennart Karl", "KARL", "伦纳特·卡尔"),
             ("Leon Goretzka", "Leon Goretzka", "GORETZKA", "莱昂·格雷茨卡"),
             ("Dayot Upamecano", "Dayot Upamecano", "UPAMECANO", "达约特·于帕梅卡诺"),
+            ("Konrad Laimer", "Konrad Laimer", "LAIMER", "康拉德·莱默尔"),
+            ("Jonas Urbig", "Jonas Urbig", "URBIG", "约纳斯·乌尔比希"),
+            ("Jonathan Tah", "Jonathan Tah", "TAH", "若纳坦·塔"),
+            ("Alphonso Davies", "Alphonso Davies", "DAVIES", "阿方索·戴维斯"),
+            ("Serge Gnabry", "Serge Gnabry", "GNABRY", "塞尔日·格纳布里"),
+            ("Kim Min-jae", "Kim Min-jae", "KIM", "金玟哉"),
+            ("Raphael Guerreiro", "Raphaël Guerreiro", "GUERREIRO", "拉斐尔·格雷罗"),
+            ("Tom Bischof", "Tom Bischof", "BISCHOF", "汤姆·比朔夫"),
+            ("Aleksandar Pavlovic", "Aleksandar Pavlović", "PAVLOVIĆ", "亚历山大·帕夫洛维奇"),
+            ("Nicolas Jackson", "Nicolas Jackson", "JACKSON", "尼古拉·雅克松"),
         ]:
             if norm_ascii(eng_ascii) in dl or eng_ascii.split()[-1].lower() in dl:
                 matched_en.append(eng_disp)
                 matched_last.append(last_disp)
                 matched_cn.append(cn)
                 if len(matched_en) == 1:
-                    sig_pick = eng_disp if eng_disp != "Luis Díaz" else "Luis Díaz"
+                    sig_pick = eng_disp
         if not matched_en:
             continue
         if len(matched_en) >= 2:
@@ -1116,7 +1261,7 @@ def main():
 
     # 1) Verified multi-player frames from Salzburg 2025 & 2026
     for title, cats in sorted(salzburg_cats.items()):
-        if builder.next_no > 190:
+        if builder.next_no > 195:
             break
         joined = " | ".join(cats)
         matched = [pl for pl in PLAYERS_CN if pl in joined]
@@ -1148,13 +1293,12 @@ def main():
             relic_style="gold_patch" if "Harry Kane" in matched else "home_red",
         )
 
-    # 2) Fill remaining duos_team slots up to 200 with real multi-player celebration/training/team photos
+    # 2) Fill remaining duos_team slots up to 200 with real multi-player match action/celebration photos
     EXTRA_DUO_SOURCES = [
-        (extra_tc.get("FC Bayern Meisterfeier", []), "玛利亚广场同框", "Marienplatz Champions Duo"),
         (training_pool.get("Training FC Bayern Muenchen", []), "赛本纳合练同框", "Säbener Straße Training"),
-        (match_pool.get("2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München", []), "超级杯全队庆祝", "Supercup Team Celebration"),
-        (match_pool.get("2021-11-23 Dynamo Kyiv vs Bayern München", []), "欧冠全队并肩", "UCL Squad Together"),
-        (match_pool.get("2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg", []), "安联全队合影", "Allianz Team Action"),
+        (match_pool.get("2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München", []), "超级杯并肩作战", "Supercup Team Action"),
+        (match_pool.get("2021-11-23 Dynamo Kyiv vs Bayern München", []), "欧冠并肩作战", "UCL Squad Together"),
+        (match_pool.get("2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg", []), "拜仁赛场对抗瞬间", "FC Bayern Match Action"),
     ]
     for arr, c_title, c_sub in EXTRA_DUO_SOURCES:
         for it in arr:
@@ -1167,20 +1311,20 @@ def main():
             dl = desc_text.lower()
             if any(solo in tl or solo in dl for solo in ("leonie maier", "sebatian rode", "serdar tasci", "lukas raeder", "mitchell weiser", "hansi flick", "casteels", "domenico tedesco", "rangnick", "mintzlaff", "nkunku", "forsberg", "tv-experte", "zuschauer", "supercup-pokal", "tolisso", "rudy", "weghorst", "wolfsburg)")):
                 continue
-            if "bayern" not in dl and "fcb" not in tl and "meisterfeier" not in tl:
+            if "bayern" not in dl and "fcb" not in tl:
                 continue
-            if "jubel" in dl or "celebration" in dl or "und" in dl or "team" in dl or "lahm -rummenigge" in tl or "fans" in dl:
+            if "jubel" in dl or "celebration" in dl or "und" in dl or "team" in dl:
                 builder.try_add_card(
                     item=it,
                     series="duos_team",
                     title=c_title,
                     subtitle=c_sub,
-                    subject="拜仁全队/双人同框",
-                    description=f"拜仁慕尼黑{c_title}珍贵同框镜头，记录红白军团并肩作战与共享荣耀的团队时刻。",
+                    subject="拜仁赛场同框",
+                    description=f"拜仁慕尼黑{c_title}真实赛场镜头，记录红白军团并肩作战的团队配合。",
                     available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                     numbered_tiers=[50, 25, 10, 5],
                     base_weight=0.9,
-                    players=["拜仁全队 / 多人同框"],
+                    players=["FC Bayern Team"],
                     supports_auto=True,
                     supports_relic=True,
                     signature_path=sig_map.get("Joshua Kimmich"),
@@ -1190,7 +1334,6 @@ def main():
         for mc_key in [
             "FC RB Salzburg gegen FC Bayern München (2026-01-06)",
             "FC Red Bull Salzburg gegen Bayern München (2025-01-06)",
-            "FC Salzburg gegen FC Bayern München (Championsleague Achtelfinale Hinspiel 16. Februar 2022)",
             "2021-11-23 Dynamo Kyiv vs Bayern München",
             "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
         ]:
@@ -1208,14 +1351,14 @@ def main():
                 builder.try_add_card(
                     item=it,
                     series="duos_team",
-                    title="拜仁赛场并肩同框",
+                    title="拜仁赛场对抗瞬间",
                     subtitle="FC Bayern Matchday Frame",
-                    subject="拜仁全队/双人同框",
-                    description="拜仁慕尼黑赛场全队并肩同框瞬间，展现红白将士默契协作与必胜信念。",
+                    subject="拜仁赛场同框",
+                    description="拜仁慕尼黑比赛日真实赛场同框瞬间，记录红白将士攻防配合。",
                     available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
                     numbered_tiers=[50, 25, 10, 5],
                     base_weight=0.9,
-                    players=["拜仁赛场群像"],
+                    players=["FC Bayern Team"],
                     supports_auto=True,
                     supports_relic=True,
                     signature_path=sig_map.get("Harry Kane"),
@@ -1348,8 +1491,8 @@ def main():
          "2008 年 5 月 15 日奥利弗·卡恩在赛本纳大街训练场的最后一练，绿茵草皮留存拜仁代代传承的职业精神。", None),
         ("File:Meisterschaftsfeier FC Bayern 2026.jpg", "玛利亚广场庆典", "Marienplatz · 2026-05-17", "玛利亚广场庆典",
          "2026 年 5 月 17 日慕尼黑玛利亚广场，数万名拜仁球迷高举围巾迎接德甲第 35 冠英雄凯旋。", None),
-        ("File:FC Bayern Fanmuseum (403987733).jpg", "安联南看台围巾", "Allianz Arena · Fan Culture", "球迷文化",
-         "安联球场内红白交织的球迷看台文化，每一声助威汇成南看台震耳欲聋的主场气势。", None),
+        ("File:FC Bayern Fanmuseum (403987733).jpg", "拜仁球迷博物馆", "FC Bayern Fanmuseum · Archive", "拜仁球迷博物馆",
+         "拜仁球迷博物馆内陈列的珍贵历史球衣、老照片与球迷助威藏品，见证南部之星百年传承。", None),
         ("File:Fans (6247554977).jpg", "弗洛特马宁夜行", "Matchday Walk · Fröttmaning", "拜仁球迷",
          "比赛结束后的弗洛特马宁地铁站步道，满场红白球衣的球迷携手穿行夜色。", None),
         ("File:Denkmal FC Bayern München.jpg", "拜仁建队纪念碑", "Est. 27.02.1900 · Munich", "建队纪念碑",
@@ -1378,40 +1521,49 @@ def main():
                 relic_style="gold_patch" if is_mascot else "home_red",
             )
 
-    # Fill remaining culture cards up to 258 with distinct Allianz Arena exterior/night/red illumination/interior & Säbener photos
-    arena_cands = []
-    for key in ["Allianz Arena red illumination", "Allianz Arena", "Allianz Arena interior", "Säbener Straße"]:
-        for it in (culture_trophy.get(key, []) + [x for x in by_title.values() if x.get("tag") == key]):
-            if "allianz" in it["title"].lower() or "säbener" in it["title"].lower() or "fcb" in it["title"].lower():
-                arena_cands.append(it)
-
-    ARENA_TITLES = [
-        ("安联球场红夜灯影", "Allianz Arena · Red Illumination", "夜幕下整座安联球场亮起拜仁标志性的红宝石外墙灯光，映照慕尼黑北郊夜空。"),
-        ("安联球场看台全景", "Allianz Arena · Bowl View", "可容纳 75,024 名观众的安联球场内景，南看台如红白堡垒般矗立球门后方。"),
-        ("安联菱格气垫外立面", "ETFE Facade · Iconic Diamonds", "由 2,760 块菱形气垫组成的安联球场外墙，是世界足坛极具辨识度的现代建筑地标。"),
-        ("安联主场日出光影", "Home of FC Bayern · Munich", "比赛日来临前的安联球场外广场与台阶，等待红白浪潮涌入看台。"),
-        ("赛本纳大街基地街景", "Säbener Straße · Giesing", "慕尼黑赛本纳大街俱乐部办公区与球迷商店周边风貌。"),
-        ("安联球场红色穹顶", "Red Fortress · Night View", "欧冠与德甲焦点夜战时通体通红的安联球场，令客队望而生畏。"),
-        ("安联球场草皮与角旗", "Pitchside · Allianz Arena", "安联球场内场草皮与三层环形看台视角，记录拜仁主场每一次进攻起势。"),
-        ("安联球场荣誉之路", "Esplanade · Allianz Arena", "通往安联球场的主广场大道，赛前数万名拜仁球迷在此汇合歌唱。"),
+    # Strict 1-to-1 curated Säbener Straße & Allianz Arena exterior landmarks (no cyclic labels)
+    CULTURE_LANDMARKS_CURATED = [
+        ("File:FCB-Trainingsplatz.JPG", "赛本纳训练基地", "Säbener Straße · Training Pitch", "赛本纳大街",
+         "位于慕尼黑赛本纳大街 53 号的拜仁一线队室外训练场与基地建筑实景，是球队日常备战的大本营。"),
+        ("File:FCB-Gebäude und Trainingsgelände.JPG", "赛本纳基地建筑群", "Säbener Straße · Club Complex", "赛本纳大街",
+         "慕尼黑吉辛区赛本纳大街拜仁俱乐部大楼与外场训练区风貌。"),
+        ("File:FC Bayern München offices and shop.jpeg", "赛本纳办公与商店", "FC Bayern Shop · Säbener Straße", "赛本纳大街",
+         "赛本纳大街拜仁官方办公区与球迷周边商店实景。"),
+        ("File:2017-11-19 AllianzArena (26752975359).jpg", "安联球场红夜立面", "Allianz Arena · Red Night Exterior", "安联球场",
+         "夜幕下点亮经典拜仁红外墙灯光的安联球场弧形外立面，菱形气垫在慕尼黑夜空中格外醒目。"),
+        ("File:Allianz Arena (389465926).jpg", "安联球场红光夜景", "Allianz Arena · Red Illumination", "安联球场",
+         "比赛之夜整座安联球场外墙亮起炽热拜仁红光，映照球场外围通道与夜空。"),
+        ("File:Allianz Arena (6224962315).jpg", "安联标志灯牌与外墙", "Allianz Arena · Iconic Facade", "安联球场",
+         "近景视角下的安联球场标志灯牌与发光红白菱形 ETFE 气垫外墙。"),
+        ("File:Allianz Arena (6225481122).jpg", "安联菱格气垫特写", "ETFE Facade · Red Diamonds", "安联球场",
+         "由 2,760 块发光菱形气垫组成的安联球场外墙近景，展现标志性的拜仁红纹理。"),
+        ("File:Allianz Arena (6225481484).jpg", "安联红色气垫穹顶", "Red Fortress · Night Glow", "安联球场",
+         "夜战时通体流光溢彩的安联球场红宝石外观，是欧洲足坛极具辨识度的主场建筑地标。"),
+        ("File:Allianz Arena after soccer game.jpg", "安联散场红夜远景", "Allianz Arena · Post-Match Night", "安联球场",
+         "比赛结束后的慕尼黑夜色中，远处依然亮起拜仁红灯光的安联球场剪影。"),
+        ("File:Allianz Arena (6225481306).jpg", "安联外立面红夜光影", "Allianz Arena · Red Facade", "安联球场",
+         "仰视视角下的安联球场亮红发光菱形气垫外立面，展现现代体育场建筑张力。"),
+        ("File:Allianz Arena (6225481806).jpg", "安联夜战外墙剪影", "Allianz Arena · Crimson Glow", "安联球场",
+         "夜幕下通体泛出深邃红光的安联球场建筑外立面剪影。"),
+        ("File:Allianz Arena 2 0 (8573147304).jpg", "安联夜色远景灯影", "Allianz Arena · Munich North", "安联球场",
+         "慕尼黑北郊夜色中整座通红点亮的安联球场全景灯光剪影。"),
     ]
-    idx_a = 0
-    for it in arena_cands:
+    for exact_title, t_cn, t_sub, t_subj, t_desc in CULTURE_LANDMARKS_CURATED:
         if builder.next_no > 258:
             break
-        t_cn, t_sub, t_desc = ARENA_TITLES[idx_a % len(ARENA_TITLES)]
-        if builder.try_add_card(
-            item=it,
-            series="culture",
-            title=t_cn,
-            subtitle=t_sub,
-            subject="安联球场" if "安联" in t_cn else "赛本纳大街",
-            description=t_desc,
-            available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
-            numbered_tiers=[50, 25, 10, 5],
-            base_weight=0.85,
-        ):
-            idx_a += 1
+        it = by_title.get(exact_title)
+        if it:
+            builder.try_add_card(
+                item=it,
+                series="culture",
+                title=t_cn,
+                subtitle=t_sub,
+                subject=t_subj,
+                description=t_desc,
+                available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
+                numbered_tiers=[50, 25, 10, 5],
+                base_weight=0.85,
+            )
     print(f"After CULTURE: next_no = {builder.next_no} (target 259)")
 
     # =========================================================================
@@ -1605,8 +1757,10 @@ def main():
          "格雷茨卡怀抱沙拉盘", "Meisterschale · Allianz Arena", "德甲冠军银盘", "拜仁中场格雷茨卡赛后怀抱德甲冠军银盘庆祝球队夺得联赛冠军荣耀。", "2024–25", "2025-05-10", "慕尼黑安联球场"),
         (next((it for it in gfng_pool if "fc-bayern-munchen-v-borussia-monchengladbach-bundesliga-18" in it["title"].lower()), None),
          "穆勒与德甲冠军银盘", "Thomas Müller · Meisterschale", "德甲第34冠", "拜仁传奇 Thomas Müller（托马斯·穆勒）在安联主场高举第13座个人德甲冠军银盘与球迷同庆。", "2024–25", "2025-05-10", "慕尼黑安联球场"),
-        (next((it for it in gfng_pool if "teams-celebrate-winning-the-leagues-2" in it["title"].lower()), None),
-         "市政厅冠军盛大入场", "Marienplatz Champions · 2025", "德甲冠军庆典", "拜仁冠军团队抵达慕尼黑市政厅盛典现场，共庆球队登顶德国足坛。", "2024–25", "2025-05-18", "慕尼黑新市政厅"),
+        (next((it for it in gfng_pool if "teams-celebrate-winning-the-leagues-scaled" in it["title"].lower()), None),
+         "凯恩捧起德甲银盘", "Harry Kane · Meisterschale 2025", "德甲冠军银盘", "2025年5月18日慕尼黑市政厅，Harry Kane 手捧职业生涯首座德甲冠军银盘庆祝夺冠。", "2024–25", "2025-05-18", "慕尼黑新市政厅"),
+        (next((it for it in gfng_pool if "fc-bayern-muenchen-teams-celebrate-winning-the-leagues-2" in it["title"].lower()), None),
+         "赫内斯见证夺冠庆典", "Uli Hoeneß · Champions Celebration 2025", "德甲冠军庆典", "2025年5月拜仁德甲冠军庆典现场，名誉主席 Uli Hoeneß 出席见证球队重夺德甲银盘。", "2024–25", "2025-05-18", "慕尼黑新市政厅"),
         (next((it for it in gfng_pool if "franz-beckenbauer-supercup-2025-1-1-scaled" in it["title"].lower()), None),
          "迪亚斯超级杯建功", "2025 Supercup · Goalscorer", "德国超级杯冠军", "2025年8月16日弗朗茨·贝肯鲍尔超级杯，Luis Díaz 攻入关键第二球助拜仁2–1捧杯。", "2025–26", "2025-08-16", "斯图加特 MHP 竞技场"),
         (next((it for it in gfng_pool if "borussia-dortmund-v-fc-bayern-munchen-franz-beckenbauer-supercup-scaled" in it["title"].lower()), None),
@@ -1653,6 +1807,7 @@ def main():
             available_parallels=["silver_prism", "red_refractor", "allianz_diamond"],
             numbered_tiers=[25, 10, 5, 1],
             base_weight=0.84,
+            players=["Harry Kane", "哈里·凯恩"] if "凯恩" in mt_title else None,
             trophy_meta={
                 "competition": mt_comp,
                 "season": mt_season,
