@@ -42,6 +42,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
   const showAuto = Boolean(variant.isAuto && card.supportsAuto && card.signaturePath);
   const showRelic = Boolean(variant.isRelic && card.supportsRelic);
   const useGoldInk = variantId === 'num_1' || variantId === 'auto_relic_5';
+  const isHeritageGold = card.series === 'legends' || card.series === 'trophies';
   const isTrophyOrOne = card.series === 'trophies' || variantId === 'num_1';
   const enableTilt = interactive && !compact;
 
@@ -53,10 +54,12 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
     const ny = (e.clientY - rect.top) / rect.height;
     const tiltY = (nx - 0.5) * 14;
     const tiltX = (0.5 - ny) * 14;
+    const foilAngle = 105 + nx * 50;
     e.currentTarget.style.setProperty('--tilt-x', `${tiltX.toFixed(2)}deg`);
     e.currentTarget.style.setProperty('--tilt-y', `${tiltY.toFixed(2)}deg`);
     e.currentTarget.style.setProperty('--glare-x', `${(nx * 100).toFixed(1)}%`);
     e.currentTarget.style.setProperty('--glare-y', `${(ny * 100).toFixed(1)}%`);
+    e.currentTarget.style.setProperty('--foil-angle', `${foilAngle.toFixed(1)}deg`);
   };
 
   const handlePointerLeave = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -65,11 +68,13 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
     e.currentTarget.style.setProperty('--tilt-y', '0deg');
     e.currentTarget.style.setProperty('--glare-x', '50%');
     e.currentTarget.style.setProperty('--glare-y', '50%');
+    e.currentTarget.style.setProperty('--foil-angle', '118deg');
   };
 
   return (
     <div
-      className={`card-face card-front variant-${variantId} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''} ${enableTilt ? 'has-tilt' : ''}`}
+      className={`card-face card-front variant-${variantId} ${isHeritageGold ? 'is-heritage' : ''} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''} ${enableTilt ? 'has-tilt' : ''}`}
+      data-series={card.series}
       onClick={() => onClick && onClick()}
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
@@ -92,9 +97,12 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
           className="card-fullbleed-photo"
           style={{ objectPosition: card.photoPosition || '50% 20%' }}
         />
+        <div className="card-bottom-vignette" aria-hidden="true" />
+        <div className="card-stock-microframe" aria-hidden="true" />
         {variantId !== 'base' && (
           <div className={`foil-overlay foil-${variantId}`} aria-hidden="true" />
         )}
+        {interactive && !compact && <div className="card-reveal-sheen" aria-hidden="true" />}
         {enableTilt && <div className="card-glare-layer" aria-hidden="true" />}
 
         {/* Top Photo Header: Topps NOW Lockup (Left) + Foil Stamp Serial (Right) */}

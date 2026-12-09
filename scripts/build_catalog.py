@@ -252,6 +252,26 @@ GLOBAL_REJECT_FRAGMENTS = (
     "atalanta-bc-v-fc-bayern-munchen-uefa-champions-league-2025-26-round-of-16-first-leg-2-scaled.jpg",
     "1-fc-heidenheim-1846-v-fc-bayern-munchen-bundesliga-7-scaled.jpg",
     "transparent-protest", "imago1067892595",
+    # Flagged in v7 5-sheet audit & semantic editorial quality filters
+    "fails to make a save", "fails to save", "looks dejected", "dejected",
+    "warms up", "as a substitute", "reacts to referee", "reacts towards referee",
+    "paul wanner", "inspects teammate", "looks on following", "looks on after",
+    "tsg-hoffenheim-v-fc-bayern-munchen-bundesliga-13-scaled.jpg",
+    "fc-bayern-munchen-v-borussia-monchengladbach-bundesliga-1-4-scaled.jpg",
+    "rb-leipzig-v-fc-bayern-munchen-bundesliga-23-scaled.jpg",
+    "eintracht-frankfurt-v-fc-bayern-munchen-bundesliga-21-scaled.jpg",
+    "hamburger-sv-v-fc-bayern-munchen-bundesliga-4-scaled.jpg",
+    "fc-bayern-munchen-v-paris-saint-germain-uefa-champions-league-2025-26-semi-final-second-leg-2-1-scaled-e1778261708355.jpg",
+    "vfb-stuttgart-v-fc-bayern-munchen-bundesliga-16-scaled.jpg",
+    "fc-bayern-munchen-v-1-fsv-mainz-05-bundesliga-9-scaled.jpg",
+    "fc-bayern-munchen-v-1-fc-union-berlin-bundesliga-scaled.jpg",
+    "fc-bayern-munchen-v-fc-st-pauli-1910-bundesliga-3-scaled.jpg",
+    "vfb-stuttgart-v-fc-bayern-munchen-bundesliga-10-scaled.jpg",
+    "fc-barcelona-v-fc-bayern-munchen-uefa-champions-league-2024-25-league-phase-md3-4-scaled.jpg",
+    "fc-bayern-munchen-v-real-madrid-cf-uefa-champions-league-2025-26-quarter-final-second-leg-3-scaled.jpg",
+    "psv-eindhoven-v-fc-bayern-munchen-uefa-champions-league-2025-26-league-phase-md8-scaled.jpg",
+    "sv-werder-bremen-v-fc-bayern-munchen-bundesliga-16-scaled.jpg",
+    "fc-bayern-munchen-v-rb-leipzig-bundesliga-23-scaled.jpg",
 )
 
 
@@ -374,6 +394,7 @@ OPPONENT_CN = {
     "slovan bratislava": "布拉迪斯拉发", "ssv ulm": "乌尔姆",
     "wehen wiesbaden": "韦恩威斯巴登", "dynamo": "萨格勒布迪纳摩",
     "olympique lyonnais": "里昂",
+    "psv eindhoven": "埃因霍温", "psv": "埃因霍温",
 }
 
 
@@ -411,7 +432,7 @@ PLAYER_LOOKUP = [
 
 def detect_opponent_cn(hay: str) -> str:
     for eng, cn in OPPONENT_CN.items():
-        if eng in hay:
+        if re.search(r"\b" + re.escape(eng) + r"\b", hay):
             return cn
     return "德甲及欧战劲旅"
 
@@ -953,7 +974,12 @@ def main():
         and any(b in norm_ascii(clean_text(it.get("caption") or it.get("description") or "")) for b in ("of bayern", "of fc bayern", "of munchen", "of muenchen", "bayern munich", "fc bayern"))
         and any(w in item_text(it) for w in ("celebrat", "scores", "scoring", "victory", "winner", "champions", "action"))
         and not any(dup in item_text(it) for dup in ("team photograph", "team photo", "teammate", "celebrates with"))
-        and not any(b in item_text(it) for b in ("friendly", "pre-season", "injury", "injured", "red card", "yellow card", "looks on while", "telekom cup", "head coach", "back in 20"))
+        and not any(b in item_text(it) for b in (
+            "friendly", "pre-season", "injury", "injured", "red card", "yellow card",
+            "looks on while", "telekom cup", "head coach", "back in 20",
+            "robert lewandowski", "lewandowski", "thiago", "robben", "ribery", "david alaba",
+            "2020/", "2021/", "2022/",
+        ))
     ]
     moment_pool.sort(key=lambda x: (score_matchday_drama(x), x.get("date", "")), reverse=True)
 
@@ -967,8 +993,12 @@ def main():
         matched_pl = detect_players_in_caption(it)
         hero_eng, _, hero_cn = matched_pl[0] if matched_pl else ("Harry Kane", "KANE", "拜仁全队")
         last_name = hero_cn.split("·")[-1]
+        is_keeper = hero_eng in ("Manuel Neuer", "Jonas Urbig", "Sven Ulreich")
 
-        if "celebrates scoring" in hay or "scores" in hay:
+        if is_keeper:
+            m_title = f"{last_name}门线神扑"
+            verb = "高接抵挡守护拜仁城门，定格关键扑救瞬间"
+        elif "celebrates scoring" in hay or "scores" in hay:
             m_title = f"{last_name}攻破{opp_cn}" if opp_cn != "德甲及欧战劲旅" else f"{last_name}破门瞬间"
             verb = "破门得分并振臂庆祝，点燃赛场红白浪潮"
         elif "celebrates with teammates" in hay or "celebrates after" in hay:
@@ -1084,7 +1114,11 @@ def main():
             ))
             or len(detect_players_in_caption(it)) >= 2
         )
-        and not any(bad in item_text(it) for bad in ("friendly", "pre-season", "injured", "injury", "treatment", "telekom cup", "head coach"))
+        and not any(bad in item_text(it) for bad in (
+            "friendly", "pre-season", "injured", "injury", "treatment", "telekom cup", "head coach",
+            "robert lewandowski", "lewandowski", "thiago", "robben", "ribery", "david alaba",
+            "2020/", "2021/", "2022/",
+        ))
     ]
     duo_cands.sort(key=lambda x: (score_matchday_drama(x), x.get("date", "")), reverse=True)
 
@@ -1225,9 +1259,9 @@ def main():
         ("manchester-united-v-bayern-muenchen-uefa-champions-league", "Arjen Robben", "阿尔扬·罗本", "2009–2019", "右边锋 RW",
          "8座德甲 · 2010 老特拉福德世界波", "2010-04-07 · OLD TRAFFORD VOLLEY",
          "2010 年老特拉福德欧冠 1/4 决赛，Arjen Robben 轰出惊天角球凌空抽射晋级，高呼庆祝名留青史。", ("2010-04-07", "曼联", "2–3（总比分4–4客场进球晋级）")),
-        ("im-text-2009-bongarts", "Arjen Robben", "阿尔扬·罗本", "2009–2019", "右边锋 RW",
-         "8座德甲 · 招牌内切兜射大师", "2009-08-29 · DEBUT BRACE",
-         "2009 年 8 月 29 日安联首秀替补登场即梅开二度横扫沃尔夫斯堡，Arjen Robben 的内切传奇就此开启。", ("2009-08-29", "沃尔夫斯堡", "3–0")),
+        ("bayern-dortmund-header.jpg", "Arjen Robben", "阿尔扬·罗本", "2009–2019", "右边锋 RW",
+         "8座德甲 · 2013 温布利绝杀英雄", "2017-04-08 · DER KLASSIKER GOAL",
+         "2017 年 4 月 8 日安联球场国家德比 4–1 大胜多特蒙德，Arjen Robben 标志性内切破门后振臂怒吼与队友欢庆。", ("2017-04-08", "多特蒙德", "4–1")),
         ("fc-bayern-muenchen-v-fc-augsburg-bundesliga-scaled", "Thomas Müller", "托马斯·穆勒", "2008–2025", "前腰 / 空间阅读者",
          "13座德甲纪录 · 两度三冠王 · 队史出场王", "2022-05-22 · RAUMDEUTER LIFTS TROPHY",
          "拜仁队史出场王 Thomas Müller 高高举起德甲十连冠银盘，13 座联赛冠军缔造足坛前无古人传奇。", None),

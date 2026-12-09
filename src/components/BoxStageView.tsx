@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
   Award,
@@ -16,9 +16,23 @@ import {
   VARIANT_MAP,
 } from '../config/poolConfig';
 import { isCurrentBoxFinished } from '../engine/packEngine';
+import { playPackTearSound } from '../engine/sound';
 import type { CardDefinition, GameSaveState } from '../types/game';
 import { TradingCard } from './TradingCard';
 import { assetUrl } from '../utils/assetUrl';
+
+const CONFETTI_SHARDS = Array.from({ length: 18 }, (_, i) => {
+  const angle = (i * 20 - 170) * (Math.PI / 180);
+  const dist = 135 + (i % 4) * 34;
+  return {
+    id: i,
+    tx: Math.round(Math.cos(angle) * dist),
+    ty: Math.round(Math.sin(angle) * dist - 30),
+    rot: (i % 2 === 0 ? 1 : -1) * (140 + i * 24),
+    delay: (i % 5) * 30,
+    hue: i % 3 === 0 ? '#fde047' : i % 3 === 1 ? '#dc052d' : '#f8fafc',
+  };
+});
 
 interface BoxStageViewProps {
   save: GameSaveState;
@@ -56,6 +70,47 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
   // Sequential one-by-one spotlight index (0..4), or 5 = full 5-card pack review
   const [spotlightIndex, setSpotlightIndex] = useState<number>(0);
+  const [rippingPackNo, setRippingPackNo] = useState<number | null>(null);
+  const ripTimerRef = useRef<number | null>(null);
+
+  const finishPackRip = useCallback(
+    (packNo: number) => {
+      if (ripTimerRef.current !== null) {
+        window.clearTimeout(ripTimerRef.current);
+        ripTimerRef.current = null;
+      }
+      setRippingPackNo(null);
+      onOpenPack(packNo);
+    },
+    [onOpenPack]
+  );
+
+  const startPackRip = useCallback(
+    (packNo: number) => {
+      if (rippingPackNo !== null) return;
+      playPackTearSound(save.preferences.soundEnabled);
+      const reducedMotion =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion) {
+        onOpenPack(packNo);
+        return;
+      }
+      setRippingPackNo(packNo);
+      ripTimerRef.current = window.setTimeout(() => {
+        finishPackRip(packNo);
+      }, 820);
+    },
+    [rippingPackNo, save.preferences.soundEnabled, onOpenPack, finishPackRip]
+  );
+
+  useEffect(() => {
+    return () => {
+      if (ripTimerRef.current !== null) {
+        window.clearTimeout(ripTimerRef.current);
+      }
+    };
+  }, []);
 
   // Sync spotlight on initial load / reload / new pack opened
   const activePackKey = save.activePack
@@ -155,6 +210,10 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           ? 'hit-aura-tier-mid'
           : ''
         : '';
+      const showHitShockwave = currentPulled.revealed && vCfg.rarityRank >= 4;
+      const showMajorConfetti =
+        currentPulled.revealed &&
+        (vCfg.isAuto || vCfg.isRelic || currentPulled.printRun === 1 || vCfg.rarityRank >= 8);
 
       const handleNextCard = () => {
         if (nextUnrevealedAfterCurrent !== -1) {
@@ -228,6 +287,35 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             )}
 
             <div className={`spotlight-stack-wrap ${hitAuraClass}`}>
+              {showHitShockwave && (
+                <div
+                  key={`wave-${currentPulled.instanceId}`}
+                  className="hit-shockwave-ring"
+                  style={{ ['--hit-color' as string]: vCfg.badgeColor }}
+                  aria-hidden="true"
+                />
+              )}
+              {showMajorConfetti && (
+                <div
+                  key={`confetti-${currentPulled.instanceId}`}
+                  className="hit-confetti-burst"
+                  aria-hidden="true"
+                >
+                  {CONFETTI_SHARDS.map((shard) => (
+                    <span
+                      key={shard.id}
+                      className="hit-confetti-shard"
+                      style={{
+                        ['--tx' as string]: `${shard.tx}px`,
+                        ['--ty' as string]: `${shard.ty}px`,
+                        ['--rot' as string]: `${shard.rot}deg`,
+                        ['--delay' as string]: `${shard.delay}ms`,
+                        background: shard.hue,
+                      }}
+                    />
+                  ))}
+                </div>
+              )}
               {idx < cards.length - 1 && (
                 <>
                   <div className="stack-shadow-card stack-back-2" />
@@ -235,18 +323,20 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 </>
               )}
               {def && (
-                <TradingCard
-                  key={currentPulled.instanceId}
-                  card={def}
-                  variantId={currentPulled.variantId}
-                  serialNumber={currentPulled.serialNumber}
-                  printRun={currentPulled.printRun}
-                  revealed={currentPulled.revealed}
-                  isNewCardNo={currentPulled.revealed && currentPulled.isNewCardNo}
-                  onFlip={() => onRevealSlot(idx)}
-                  onInspect={() => onInspectCard(def.cardNo)}
-                  spotlight
-                />
+                <div key={`deal-${currentPulled.instanceId}`} className="spotlight-card-deal">
+                  <TradingCard
+                    key={currentPulled.instanceId}
+                    card={def}
+                    variantId={currentPulled.variantId}
+                    serialNumber={currentPulled.serialNumber}
+                    printRun={currentPulled.printRun}
+                    revealed={currentPulled.revealed}
+                    isNewCardNo={currentPulled.revealed && currentPulled.isNewCardNo}
+                    onFlip={() => onRevealSlot(idx)}
+                    onInspect={() => onInspectCard(def.cardNo)}
+                    spotlight
+                  />
+                </div>
               )}
             </div>
 
@@ -374,11 +464,20 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         </div>
 
         <div className="rip-cards-row">
-          {cards.map((pulled) => {
+          {cards.map((pulled, rIdx) => {
             const def = catalogMap.get(pulled.cardNo);
             if (!def) return null;
             return (
-              <div key={pulled.instanceId} style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <div
+                key={pulled.instanceId}
+                className="rip-review-item"
+                style={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  ['--stagger-i' as string]: rIdx,
+                }}
+              >
                 <TradingCard
                   card={def}
                   variantId={pulled.variantId}
@@ -564,26 +663,65 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     .slice(0, 8);
 
   return (
-    <div className="box-dashboard">
+    <>
+      {rippingPackNo !== null && (
+        <div
+          className="pack-rip-overlay"
+          onClick={() => finishPackRip(rippingPackNo)}
+          role="button"
+          tabIndex={0}
+          aria-label={`正在撕开第 ${rippingPackNo} 包，点击跳过`}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') {
+              e.preventDefault();
+              finishPackRip(rippingPackNo);
+            }
+          }}
+        >
+          <div className="pack-rip-stage">
+            <div className="rip-light-burst" aria-hidden="true" />
+            <div className="rip-foil-cap" aria-hidden="true">
+              <div className="pack-crimp-top" />
+              <div className="rip-cap-band">PACK {String(rippingPackNo).padStart(2, '0')} · TOPPS SEAL</div>
+            </div>
+            <div className="rip-laser-seam" aria-hidden="true" />
+            <div className="rip-foil-body">
+              <div className="pack-foil-seam" aria-hidden="true" />
+              <div className="rip-foil-center">
+                <img src={assetUrl('/assets/fcb-crest.png')} alt="" className="rip-foil-crest" />
+                <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" className="rip-foil-logo" />
+                <div className="rip-foil-sub">2025–26 FC BAYERN TEAM SET</div>
+              </div>
+              <div className="rip-foil-footer">5 CARDS PER PACK</div>
+              <div className="pack-crimp-bottom" />
+            </div>
+            <div className="pack-rip-skip-hint">正在拆开第 {rippingPackNo} 包 · 点击可立即揭晓</div>
+          </div>
+        </div>
+      )}
+
+      <div className="box-dashboard">
       <aside className="box-panel">
         <div className="box-visual-hero">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-            <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '24px' }} />
-            <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '34px', height: '34px' }} />
+          <div className="box-hero-glint" aria-hidden="true" />
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', position: 'relative', zIndex: 1 }}>
+            <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '24px', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }} />
+            <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '36px', height: '36px', filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.55))' }} />
           </div>
-          <div className="box-hero-kicker">2025–26 TEAM SET HOBBY BOX</div>
-          <h2 className="box-hero-title">第 {save.currentBox.boxNumber} 盒</h2>
-          <p className="box-hero-sub">
+          <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>OFFICIAL HOBBY EDITION</div>
+          <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>2025–26 TEAM SET HOBBY BOX</div>
+          <h2 className="box-hero-title" style={{ position: 'relative', zIndex: 1 }}>BOX #{String(save.currentBox.boxNumber).padStart(2, '0')} · 第 {save.currentBox.boxNumber} 盒</h2>
+          <p className="box-hero-sub" style={{ position: 'relative', zIndex: 1 }}>
             10 包 × 5 张 · 含认证签字卡、比赛物料卡、平行折射及 1/1 Foilfractor。
           </p>
 
-          <div className="box-progress-bar">
+          <div className="box-progress-bar" style={{ position: 'relative', zIndex: 1 }}>
             <div
               className="box-progress-fill"
               style={{ width: `${(openedSet.size / packsPerBox) * 100}%` }}
             />
           </div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'var(--text-secondary)', position: 'relative', zIndex: 1 }}>
             <span>已拆 {openedSet.size} / {packsPerBox} 包</span>
             <strong style={{ color: 'var(--champ-gold)' }}>剩余 {remainingPacks} 包</strong>
           </div>
@@ -594,7 +732,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             type="button"
             className="btn-primary"
             style={{ width: '100%', marginBottom: '16px' }}
-            onClick={() => onOpenPack(nextPackNumber)}
+            disabled={rippingPackNo !== null}
+            onClick={() => startPackRip(nextPackNumber)}
           >
             <PackageOpen size={18} />
             <span>拆开第 {nextPackNumber} 包</span>
@@ -680,36 +819,36 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               <button
                 key={packNo}
                 type="button"
-                disabled={isOpened}
-                className={`foil-pack ${isOpened ? 'opened' : ''}`}
-                onClick={() => onOpenPack(packNo)}
+                disabled={isOpened || rippingPackNo !== null}
+                className={`foil-pack ${isOpened ? 'opened' : ''} ${rippingPackNo === packNo ? 'is-ripping' : ''}`}
+                onClick={() => startPackRip(packNo)}
               >
                 <div className="pack-crimp-top" />
-                <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                {!isOpened && <div className="pack-foil-seam" aria-hidden="true" />}
+                <div className="pack-body-content">
+                  <div className="pack-top-row">
                     <div className="pack-num-label">PACK {String(packNo).padStart(2, '0')}</div>
                     {!isOpened && (
-                      <img src={assetUrl('/assets/fcb-crest.png')} alt="" style={{ width: '20px', height: '20px' }} />
+                      <img src={assetUrl('/assets/fcb-crest.png')} alt="" className="pack-mini-crest" />
                     )}
                   </div>
-                  <div style={{ marginTop: '10px' }}>
+                  <div className="pack-center-brand">
                     {!isOpened ? (
-                      <img
-                        src={assetUrl('/assets/topps-now-logo.svg')}
-                        alt="TOPPS NOW"
-                        style={{ height: '16px', width: 'auto', display: 'block', filter: 'drop-shadow(0 1px 3px rgba(0,0,0,0.45))' }}
-                      />
+                      <>
+                        <img
+                          src={assetUrl('/assets/topps-now-logo.svg')}
+                          alt="TOPPS NOW"
+                          className="pack-topps-logo"
+                        />
+                        <div className="pack-series-tag">FC BAYERN 25–26</div>
+                      </>
                     ) : (
-                      <div className="pack-title-center">OPENED</div>
-                    )}
-                  </div>
-                  <div style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.82)', marginTop: '6px' }}>
-                    {isOpened ? (
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                        <CheckCircle2 size={12} color="#4ade80" /> 已拆开
-                      </span>
-                    ) : (
-                      'FC BAYERN 25–26'
+                      <div className="pack-opened-mark">
+                        <div className="pack-title-center">OPENED</div>
+                        <span className="pack-opened-sub">
+                          <CheckCircle2 size={12} color="#4ade80" /> 已拆开
+                        </span>
+                      </div>
                     )}
                   </div>
                 </div>
@@ -725,7 +864,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                         : bestVariant.shortLabel}
                     </span>
                   ) : (
-                    '5 CARDS · 点击拆包'
+                    <span className="pack-tap-cta">5 CARDS · 撕开铝箔包</span>
                   )}
                 </div>
                 <div className="pack-crimp-bottom" />
@@ -735,5 +874,6 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         </div>
       </section>
     </div>
+    </>
   );
 };

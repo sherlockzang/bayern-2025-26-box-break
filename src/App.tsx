@@ -39,10 +39,9 @@ export const App: React.FC = () => {
 
   const handleOpenPack = useCallback(
     (packNumber: number) => {
-      playPackTearSound(save.preferences.soundEnabled);
       setSave((prev) => openPack(prev, packNumber, CARD_CATALOG));
     },
-    [save.preferences.soundEnabled]
+    []
   );
 
   const handleRevealSlot = useCallback(

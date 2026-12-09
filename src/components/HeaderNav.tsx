@@ -47,7 +47,13 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               <span className="season-tag">2025–26</span>
             </h1>
             <div className="brand-sub">
-              TOPPS NOW · FC BAYERN 2025–26
+              <img
+                src={assetUrl('/assets/topps-now-logo.svg')}
+                alt="topps NOW"
+                className="header-topps-pill"
+              />
+              <span className="brand-sub-divider" aria-hidden="true" />
+              <span>FC BAYERN 2025–26<span className="brand-sub-team"> TEAM SET</span></span>
             </div>
           </div>
         </div>
