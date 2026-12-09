@@ -55,7 +55,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   });
   const [isMorphing, setIsMorphing] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMinimized, setIsMinimized] = useState(false);
   const [themeSpin, setThemeSpin] = useState(false);
+
+  const lastScrollYRef = useRef(0);
+  const scrollAccumRef = useRef(0);
 
   const [scrubLeft, setScrubLeft] = useState<number | null>(null);
   const [scrubTargetTab, setScrubTargetTab] = useState<ActiveTab | null>(null);
@@ -88,12 +92,35 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
         ? new ResizeObserver(() => measureActiveDroplet())
         : null;
     ro?.observe(navEl);
-    window.addEventListener('resize', measureActiveDroplet);
+    const onResize = () => {
+      if (window.innerWidth > 960) {
+        setIsMinimized(false);
+      }
+      measureActiveDroplet();
+    };
+    window.addEventListener('resize', onResize);
     return () => {
       ro?.disconnect();
-      window.removeEventListener('resize', measureActiveDroplet);
+      window.removeEventListener('resize', onResize);
     };
   }, [measureActiveDroplet]);
+
+  // Reset minimized orb whenever user switches tab
+  useEffect(() => {
+    setIsMinimized(false);
+  }, [activeTab]);
+
+  // Re-measure droplet once dock finishes expanding
+  useEffect(() => {
+    if (!isMinimized) {
+      const raf = window.requestAnimationFrame(() => measureActiveDroplet());
+      const timer = window.setTimeout(() => measureActiveDroplet(), 380);
+      return () => {
+        window.cancelAnimationFrame(raf);
+        window.clearTimeout(timer);
+      };
+    }
+  }, [isMinimized, measureActiveDroplet]);
 
   // Fluid mercury stretch-morph briefly whenever tab switches
   const prevTabRef = useRef<ActiveTab>(activeTab);
@@ -109,11 +136,47 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
     return () => window.clearTimeout(id);
   }, [activeTab]);
 
-  // Scroll-reactive top Liquid Glass capsule condensation
+  // Scroll-direction Threads-style collapse / expand & top capsule condensation
   useEffect(() => {
+    lastScrollYRef.current = window.scrollY;
     const onScroll = () => {
-      const nextScrolled = window.scrollY > 14;
+      const y = window.scrollY;
+      const nextScrolled = y > 14;
       setIsScrolled((prev) => (prev === nextScrolled ? prev : nextScrolled));
+
+      if (window.innerWidth > 960) {
+        setIsMinimized(false);
+        lastScrollYRef.current = y;
+        scrollAccumRef.current = 0;
+        return;
+      }
+
+      const delta = y - lastScrollYRef.current;
+      lastScrollYRef.current = y;
+
+      if (y <= 36) {
+        scrollAccumRef.current = 0;
+        setIsMinimized(false);
+        return;
+      }
+
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (maxScroll > 0 && y >= maxScroll - 8 && delta > 0) {
+        return;
+      }
+
+      if ((delta > 0 && scrollAccumRef.current < 0) || (delta < 0 && scrollAccumRef.current > 0)) {
+        scrollAccumRef.current = 0;
+      }
+      scrollAccumRef.current += delta;
+
+      if (scrollAccumRef.current > 24 && y > 56) {
+        scrollAccumRef.current = 0;
+        setIsMinimized(true);
+      } else if (scrollAccumRef.current < -18) {
+        scrollAccumRef.current = 0;
+        setIsMinimized(false);
+      }
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -137,6 +200,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   };
 
   const handleNavPointerDown = (e: React.PointerEvent<HTMLElement>) => {
+    if (isMinimized) return;
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     const activeBtn = tabRefs.current[activeTab];
     dragRef.current = {
@@ -213,8 +277,18 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
     ? tabRefs.current[scrubTargetTab]?.offsetWidth ?? dropletRect.width
     : dropletRect.width;
 
+  const handleTabClick = (tab: ActiveTab, e: React.MouseEvent<HTMLButtonElement>) => {
+    if (isMinimized) {
+      e.stopPropagation();
+      setIsMinimized(false);
+      return;
+    }
+    if (suppressNextClickRef.current) return;
+    onTabChange(tab);
+  };
+
   return (
-    <header className={`top-header ${isScrolled ? 'is-scrolled' : ''}`}>
+    <header className={`top-header ${isScrolled ? 'is-scrolled' : ''} ${isMinimized ? 'is-minimized' : ''}`}>
       <div className="header-inner">
         <div className="header-glass-surface" aria-hidden="true" />
 
@@ -246,8 +320,20 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
 
         <nav
           ref={navRef}
-          className={`nav-tabs ${scrubLeft !== null ? 'is-scrubbing' : ''}`}
+          className={`nav-tabs ${scrubLeft !== null ? 'is-scrubbing' : ''} ${
+            isMinimized ? 'is-minimized' : ''
+          }`}
           aria-label="主导航"
+          onClick={() => {
+            if (isMinimized) {
+              setIsMinimized(false);
+            }
+          }}
+          onTransitionEnd={(e) => {
+            if (e.target === navRef.current && !isMinimized) {
+              measureActiveDroplet();
+            }
+          }}
           onPointerDown={handleNavPointerDown}
           onPointerMove={handleNavPointerMove}
           onPointerUp={endScrubGesture}
@@ -273,10 +359,8 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'break' ? 'active' : ''}`}
-            onClick={() => {
-              if (suppressNextClickRef.current) return;
-              onTabChange('break');
-            }}
+            aria-label={isMinimized && activeTab === 'break' ? '展开底部导航栏' : undefined}
+            onClick={(e) => handleTabClick('break', e)}
           >
             <PackageOpen size={18} />
             <span>拆盒台</span>
@@ -291,10 +375,8 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'binder' ? 'active' : ''}`}
-            onClick={() => {
-              if (suppressNextClickRef.current) return;
-              onTabChange('binder');
-            }}
+            aria-label={isMinimized && activeTab === 'binder' ? '展开底部导航栏' : undefined}
+            onClick={(e) => handleTabClick('binder', e)}
           >
             <BookOpen size={18} />
             <span>卡册图鉴</span>
@@ -309,10 +391,8 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'history' ? 'active' : ''}`}
-            onClick={() => {
-              if (suppressNextClickRef.current) return;
-              onTabChange('history');
-            }}
+            aria-label={isMinimized && activeTab === 'history' ? '展开底部导航栏' : undefined}
+            onClick={(e) => handleTabClick('history', e)}
           >
             <History size={18} />
             <span>拆包记录</span>
@@ -324,10 +404,8 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'config' ? 'active' : ''}`}
-            onClick={() => {
-              if (suppressNextClickRef.current) return;
-              onTabChange('config');
-            }}
+            aria-label={isMinimized && activeTab === 'config' ? '展开底部导航栏' : undefined}
+            onClick={(e) => handleTabClick('config', e)}
           >
             <SlidersHorizontal size={18} />
             <span>卡池存档</span>
