@@ -32,6 +32,15 @@ export const App: React.FC = () => {
     persistSaveState(save);
   }, [save]);
 
+  useEffect(() => {
+    const theme = save.preferences.theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', theme === 'light' ? '#eef1f6' : '#07080c');
+    }
+  }, [save.preferences.theme]);
+
   const config = getEffectivePoolConfig(save.poolOverrides);
   const remainingPacks =
     config.packsPerBox - save.currentBox.openedPackNumbers.length;
@@ -92,6 +101,16 @@ export const App: React.FC = () => {
     }));
   }, []);
 
+  const handleToggleTheme = useCallback(() => {
+    setSave((prev) => ({
+      ...prev,
+      preferences: {
+        ...prev.preferences,
+        theme: prev.preferences.theme === 'light' ? 'dark' : 'light',
+      },
+    }));
+  }, []);
+
   const handleUpdateOverrides = useCallback((overrides: PoolConfigOverrides) => {
     setSave((prev) => ({
       ...prev,
@@ -137,6 +156,8 @@ export const App: React.FC = () => {
         remainingPacks={remainingPacks}
         soundEnabled={save.preferences.soundEnabled}
         onToggleSound={handleToggleSound}
+        theme={save.preferences.theme}
+        onToggleTheme={handleToggleTheme}
       />
 
       <main className="main-container">

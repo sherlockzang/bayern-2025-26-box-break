@@ -106,7 +106,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
           <div>
             <h2 style={{ margin: '0 0 4px', fontSize: '1.25rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <ShieldCheck size={20} color="#4ade80" />
+              <ShieldCheck size={20} color="var(--status-success)" />
               本地自动存档与 Topps 编号池状态
             </h2>
             <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
@@ -138,7 +138,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
               <button
                 type="button"
                 className="btn-secondary"
-                style={{ borderColor: 'rgba(239, 68, 68, 0.4)', color: '#fca5a5' }}
+                style={{ borderColor: 'rgba(220, 5, 45, 0.35)', color: 'var(--danger-text)' }}
                 onClick={() => setConfirmReset(true)}
               >
                 <RotateCcw size={15} />
@@ -168,10 +168,14 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(165px, 1fr))', gap: '10px', marginTop: '18px' }}>
           {numberedStats.map((st) => (
             <div key={st.variant.id} className="detail-section">
-              <div style={{ fontSize: '0.76rem', color: st.variant.badgeColor, fontWeight: 700 }}>
+              <div
+                className="variant-accent"
+                data-variant={st.variant.id}
+                style={{ fontSize: '0.76rem', ['--v-accent' as string]: st.variant.badgeColor, fontWeight: 700 }}
+              >
                 {st.variant.name}
               </div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '1.15rem', fontWeight: 800, color: '#ffffff', margin: '4px 0' }}>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '1.15rem', fontWeight: 800, color: 'var(--text-primary)', margin: '4px 0' }}>
                 {st.remaining} / {st.total}
               </div>
               <div style={{ fontSize: '0.71rem', color: 'var(--text-muted)' }}>
@@ -267,7 +271,11 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
                 const cur = config.variants[v.id];
                 return (
                   <div key={v.id} className="pool-weight-row">
-                    <span style={{ fontSize: '0.8rem', fontWeight: 600, color: v.badgeColor, minWidth: 0 }}>
+                    <span
+                      className="variant-accent"
+                      data-variant={v.id}
+                      style={{ fontSize: '0.8rem', fontWeight: 600, ['--v-accent' as string]: v.badgeColor, minWidth: 0 }}
+                    >
                       {v.name}
                     </span>
                     <input

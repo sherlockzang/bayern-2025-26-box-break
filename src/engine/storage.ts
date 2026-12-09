@@ -22,6 +22,7 @@ export function loadSaveState(): GameSaveState {
       ...parsed,
       preferences: {
         soundEnabled: parsed.preferences?.soundEnabled ?? true,
+        theme: parsed.preferences?.theme === 'light' ? 'light' : 'dark',
       },
       poolOverrides: parsed.poolOverrides ?? {},
       binder: parsed.binder ?? {},
@@ -58,6 +59,7 @@ export function parseImportedSave(jsonText: string): GameSaveState | null {
       ...parsed,
       preferences: {
         soundEnabled: parsed.preferences?.soundEnabled ?? true,
+        theme: parsed.preferences?.theme === 'light' ? 'light' : 'dark',
       },
       poolOverrides: parsed.poolOverrides ?? {},
     };

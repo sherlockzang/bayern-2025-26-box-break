@@ -138,7 +138,11 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                       style={{ objectPosition: def.photoPosition || '50% 20%' }}
                     />
                     <div style={{ minWidth: 0, flex: 1 }}>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: variant.badgeColor, fontWeight: 700 }}>
+                      <div
+                        className="variant-accent"
+                        data-variant={variant.id}
+                        style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', ['--v-accent' as string]: variant.badgeColor, fontWeight: 700 }}
+                      >
                         {def.code} ·{' '}
                         {item.serialNumber && item.printRun
                           ? formatSerial(item.serialNumber, item.printRun)

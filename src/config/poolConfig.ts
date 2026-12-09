@@ -10,6 +10,7 @@ export interface SeriesConfig {
   id: SeriesId;
   name: string;
   englishName: string;
+  subsetTag: string;
   description: string;
   accentColor: string;
   isSpecialTheme: boolean;
@@ -37,6 +38,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'squad',
     name: '当季球员',
     englishName: '2025–26 First Team',
+    subsetTag: 'FIRST SQUAD',
     description: 'Topps 2025–26 拜仁一线队主卡（凯恩高占比领衔），含普通、折射、物料与签字版',
     accentColor: '#DC052D',
     isSpecialTheme: false,
@@ -46,6 +48,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'moments',
     name: '比赛纪念',
     englishName: 'Topps NOW Moments',
+    subsetTag: 'PITCH PURSUITS',
     description: 'Topps NOW 关键战役纪念卡，记录精确比赛日期、对手、比分与事件',
     accentColor: '#F59E0B',
     isSpecialTheme: true,
@@ -55,6 +58,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'duos_team',
     name: '双人卡与队卡',
     englishName: 'Duos & Team',
+    subsetTag: 'DIE BAYERN',
     description: '真实同框双人卡、首发阵容合照及全队庆祝瞬间',
     accentColor: '#38BDF8',
     isSpecialTheme: true,
@@ -64,6 +68,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'legends',
     name: '拜仁名宿',
     englishName: 'Club Legends',
+    subsetTag: 'BONA FIDE LEGENDS',
     description: '拜仁传奇球星与功勋主帅经典影像，可出传奇亲签与物料版',
     accentColor: '#A78BFA',
     isSpecialTheme: true,
@@ -73,6 +78,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'culture',
     name: '俱乐部文化',
     englishName: 'Club Culture',
+    subsetTag: 'ALLIANZ CULTURE',
     description: '伯尼熊、冠军鹦鹉卡卡杜、赛本纳大街、安联球场与玛利亚广场',
     accentColor: '#34D399',
     isSpecialTheme: true,
@@ -82,6 +88,7 @@ export const SERIES_LIST: SeriesConfig[] = [
     id: 'trophies',
     name: '冠军捧杯',
     englishName: 'Trophy Lift',
+    subsetTag: 'TROPHY LIFT',
     description: '德甲第35冠、德国杯第21冠、超级杯及历代冠军荣耀，主打低编与 1/1 Foilfractor',
     accentColor: '#D8B05B',
     isSpecialTheme: true,

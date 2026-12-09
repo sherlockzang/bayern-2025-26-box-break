@@ -499,7 +499,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 >
                   <span>
                     {pulled.isNewCardNo ? (
-                      <strong style={{ color: '#4ade80' }}>首次入册</strong>
+                      <strong style={{ color: 'var(--status-success)' }}>首次入册</strong>
                     ) : (
                       <span>重复收藏</span>
                     )}
@@ -605,7 +605,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
           <div className="detail-section">
             <h4>全图鉴进度</h4>
-            <div style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: '#4ade80' }}>
+            <div style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: 'var(--status-success)' }}>
               {Object.keys(save.binder).length} / 280
             </div>
             <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
@@ -656,11 +656,39 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     );
   }
 
-  const currentBoxHits = boxHistory
-    .flatMap((p) => p.cards.map((c) => ({ ...c, packNumber: p.packNumber })))
+  const currentBoxAllCards = boxHistory.flatMap((p) =>
+    p.cards.map((c) => ({ ...c, packNumber: p.packNumber }))
+  );
+  const currentBoxHits = currentBoxAllCards
     .filter((c) => c.variantId !== 'base')
     .sort((a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank)
     .slice(0, 8);
+
+  const boxStaticFoilCount = currentBoxAllCards.filter((c) => {
+    const v = VARIANT_MAP[c.variantId];
+    return v.isSpecial && !v.isNumbered && !v.isAuto && !v.isRelic;
+  }).length;
+  const boxNumberedCount = currentBoxAllCards.filter(
+    (c) => VARIANT_MAP[c.variantId].isNumbered
+  ).length;
+  const boxAutoRelicCount = currentBoxAllCards.filter(
+    (c) => VARIANT_MAP[c.variantId].isAuto || VARIANT_MAP[c.variantId].isRelic
+  ).length;
+  const boxOneOfOneCount = currentBoxAllCards.filter(
+    (c) => c.printRun === 1
+  ).length;
+
+  const RAINBOW_LADDER = [
+    { label: 'BASE', color: '#94A3B8' },
+    { label: 'STATIC', color: '#CBD5E1' },
+    { label: 'RED', color: '#EF4444' },
+    { label: 'HALO', color: '#38BDF8' },
+    { label: '/50', color: '#D8B05B' },
+    { label: '/25', color: '#F97316' },
+    { label: '/10', color: '#F59E0B' },
+    { label: '/5', color: '#F43F5E' },
+    { label: '1/1', color: '#FDE047' },
+  ];
 
   return (
     <>
@@ -704,15 +732,16 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
       <aside className="box-panel">
         <div className="box-visual-hero">
           <div className="box-hero-glint" aria-hidden="true" />
+          <div className="box-hero-watermark" aria-hidden="true" />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', position: 'relative', zIndex: 1 }}>
             <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '24px', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }} />
             <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '36px', height: '36px', filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.55))' }} />
           </div>
-          <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>OFFICIAL HOBBY EDITION</div>
-          <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>2025–26 TEAM SET HOBBY BOX</div>
+          <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>OFFICIAL TEAM SET · HOBBY</div>
+          <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>2025–26 FC BAYERN HOBBY BOX</div>
           <h2 className="box-hero-title" style={{ position: 'relative', zIndex: 1 }}>BOX #{String(save.currentBox.boxNumber).padStart(2, '0')} · 第 {save.currentBox.boxNumber} 盒</h2>
           <p className="box-hero-sub" style={{ position: 'relative', zIndex: 1 }}>
-            10 包 × 5 张 · 含认证签字卡、比赛物料卡、平行折射及 1/1 Foilfractor。
+            10 包 × 5 张 · Static Silver / Halo 冰钻折射 · 认证签字与 1/1 Foilfractor。
           </p>
 
           <div className="box-progress-bar" style={{ position: 'relative', zIndex: 1 }}>
@@ -721,9 +750,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               style={{ width: `${(openedSet.size / packsPerBox) * 100}%` }}
             />
           </div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'var(--text-secondary)', position: 'relative', zIndex: 1 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'rgba(244,245,248,0.82)', position: 'relative', zIndex: 1 }}>
             <span>已拆 {openedSet.size} / {packsPerBox} 包</span>
-            <strong style={{ color: 'var(--champ-gold)' }}>剩余 {remainingPacks} 包</strong>
+            <strong style={{ color: '#fde047' }}>剩余 {remainingPacks} 包</strong>
           </div>
         </div>
 
@@ -741,10 +770,46 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         )}
 
         <div className="detail-section" style={{ marginBottom: '14px' }}>
+          <h4>INSIDE THIS BOX · 本盒出货追踪</h4>
+          <div className="box-hit-tracker-grid">
+            <div className="box-hit-stat">
+              <span>STATIC / FOIL</span>
+              <strong style={{ color: '#38BDF8' }}>{boxStaticFoilCount}</strong>
+            </div>
+            <div className="box-hit-stat">
+              <span>NUMBERED</span>
+              <strong className="variant-accent" data-variant="num_50" style={{ ['--v-accent' as string]: '#D8B05B' }}>{boxNumberedCount}</strong>
+            </div>
+            <div className="box-hit-stat">
+              <span>AUTO / RELIC</span>
+              <strong style={{ color: '#60A5FA' }}>{boxAutoRelicCount}</strong>
+            </div>
+            <div className="box-hit-stat">
+              <span>1/1 CHASE</span>
+              <strong className="variant-accent" data-variant="num_1" style={{ ['--v-accent' as string]: boxOneOfOneCount > 0 ? '#FDE047' : 'var(--status-success)' }}>
+                {boxOneOfOneCount > 0 ? boxOneOfOneCount : 'LIVE'}
+              </strong>
+            </div>
+          </div>
+          <div className="rainbow-guide-strip" aria-label="平行版本彩虹阶梯">
+            {RAINBOW_LADDER.map((tier) => (
+              <span
+                key={tier.label}
+                className="rainbow-guide-pill"
+                style={{ ['--tier-dot' as string]: tier.color }}
+              >
+                <i className="rainbow-guide-dot" aria-hidden="true" />
+                {tier.label}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="detail-section" style={{ marginBottom: '14px' }}>
           <h4>盒内配置</h4>
           <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.65 }}>
-            <li>280 张独立基础卡号，6 大主题系列</li>
-            <li>每包保底 ≥ {config.minSpecialCardsPerPack} 张特卡</li>
+            <li>280 张独立基础卡号 · First Squad / Pitch Pursuits / Die Bayern</li>
+            <li>每包保底 ≥ {config.minSpecialCardsPerPack} 张特卡（Static / Halo 折射）</li>
             <li>限量编号：<code style={{ color: 'var(--champ-gold)' }}>/50 /25 /10 /5 1/1</code></li>
           </ul>
         </div>
@@ -779,7 +844,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       <div style={{ fontSize: '0.78rem', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                         {def.title}
                       </div>
-                      <div style={{ fontSize: '0.71rem', color: v.badgeColor, fontFamily: 'var(--font-mono)' }}>
+                      <div
+                        className="variant-accent"
+                        data-variant={v.id}
+                        style={{ fontSize: '0.71rem', ['--v-accent' as string]: v.badgeColor, fontFamily: 'var(--font-mono)' }}
+                      >
                         {hit.serialNumber ? `${v.shortLabel} (${formatSerial(hit.serialNumber, hit.printRun!)})` : v.name} · 第{hit.packNumber}包
                       </div>
                     </div>
@@ -846,7 +915,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       <div className="pack-opened-mark">
                         <div className="pack-title-center">OPENED</div>
                         <span className="pack-opened-sub">
-                          <CheckCircle2 size={12} color="#4ade80" /> 已拆开
+                          <CheckCircle2 size={12} color="var(--status-success)" /> 已拆开
                         </span>
                       </div>
                     )}
@@ -855,7 +924,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
                 <div className="pack-status-foot">
                   {isOpened && bestCard && bestVariant ? (
-                    <span style={{ color: bestVariant.badgeColor, fontFamily: 'var(--font-mono)' }}>
+                    <span
+                      className="variant-accent"
+                      data-variant={bestVariant.id}
+                      style={{ ['--v-accent' as string]: bestVariant.badgeColor, fontFamily: 'var(--font-mono)' }}
+                    >
                       <Award size={11} style={{ verticalAlign: 'middle', marginRight: 3 }} />
                       {bestCard.serialNumber && bestCard.printRun
                         ? formatSerial(bestCard.serialNumber, bestCard.printRun)

@@ -175,6 +175,7 @@ export function createInitialSave(nowIso = new Date().toISOString()): GameSaveSt
     totalCardsPulled: 0,
     preferences: {
       soundEnabled: true,
+      theme: 'dark',
     },
     poolOverrides: {},
   };

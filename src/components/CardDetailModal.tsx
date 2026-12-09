@@ -125,6 +125,17 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
     ...(card.supportsAuto ? (['auto'] as VariantId[]) : []),
   ];
 
+  const isVariantOwned = (vId: VariantId): boolean => {
+    if (!binderEntry) return false;
+    if (vId === 'base') return binderEntry.baseCount > 0;
+    const cfg = VARIANT_MAP[vId];
+    if (cfg?.isNumbered) {
+      return binderEntry.numberedCopies.some((nc) => nc.variantId === vId);
+    }
+    return (binderEntry.parallelCounts[vId] ?? 0) > 0;
+  };
+  const rainbowOwnedCount = allConfiguredVariants.filter(isVariantOwned).length;
+
   return (
     <div
       className="modal-backdrop"
@@ -326,18 +337,16 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   <button
                     key={vId}
                     type="button"
+                    className={`modal-variant-btn ${isActive ? 'is-active' : ''} variant-accent`}
+                    data-variant={v.id}
                     onClick={() => {
                       setShowCardBack(false);
                       setPreviewVariant(vId);
                     }}
                     style={{
-                      padding: '4px 8px',
-                      borderRadius: '6px',
-                      fontSize: '0.72rem',
-                      fontWeight: 700,
-                      border: `1px solid ${isActive ? v.badgeColor : 'var(--border-subtle)'}`,
-                      background: isActive ? `${v.badgeColor}22` : 'rgba(255,255,255,0.03)',
-                      color: isActive ? v.badgeColor : 'var(--text-secondary)',
+                      ['--v-accent' as string]: v.badgeColor,
+                      borderColor: isActive ? v.badgeColor : 'var(--border-subtle)',
+                      background: isActive ? `${v.badgeColor}20` : 'var(--glass-tint)',
                     }}
                   >
                     {v.shortLabel}
@@ -364,7 +373,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     padding: '2px 8px',
                   }}
                 >
-                  {series.name} · {series.englishName}
+                  {series.name} · {series.subsetTag}
                 </span>
                 {card.supportsAuto && (
                   <span className="tag-chip" style={{ color: '#60A5FA', borderColor: '#60A5FA44' }}>
@@ -423,9 +432,44 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
             </div>
           </div>
 
-          <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.65, color: '#d8dde9' }}>
+          <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: 1.65, color: 'var(--text-primary)' }}>
             {card.description}
           </p>
+
+          <div className="detail-section">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', gap: '8px', flexWrap: 'wrap' }}>
+              <h4 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
+                <Layers size={14} color="#DC052D" /> 彩虹平行收集 · Rainbow Chase
+              </h4>
+              <span className="tag-chip" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem' }}>
+                {rainbowOwnedCount} / {allConfiguredVariants.length} 版本点亮
+              </span>
+            </div>
+            <div className="rainbow-ladder-row">
+              {allConfiguredVariants.map((vId) => {
+                const cfg = VARIANT_MAP[vId];
+                const owned = isVariantOwned(vId);
+                return (
+                  <button
+                    key={vId}
+                    type="button"
+                    className={`rainbow-step-chip ${owned ? 'is-owned' : ''}`}
+                    onClick={() => {
+                      setShowCardBack(false);
+                      setPreviewVariant(vId);
+                    }}
+                    style={{ ['--v-accent' as string]: cfg.badgeColor }}
+                    title={`预览 ${cfg.name}`}
+                  >
+                    <span className="rainbow-step-dot" style={{ background: cfg.badgeColor }} />
+                    <span className="variant-accent" data-variant={cfg.id} style={{ ['--v-accent' as string]: cfg.badgeColor }}>
+                      {cfg.shortLabel}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
 
           {card.matchMeta && (
             <div className="detail-section">
@@ -536,7 +580,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                 style={{
                   padding: '9px 11px',
                   borderRadius: '9px',
-                  background: 'rgba(255,255,255,0.03)',
+                  background: 'var(--glass-tint)',
                   border: '1px solid var(--border-subtle)',
                 }}
               >
@@ -555,11 +599,15 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     style={{
                       padding: '9px 11px',
                       borderRadius: '9px',
-                      background: count > 0 ? `${cfg.badgeColor}14` : 'rgba(255,255,255,0.02)',
+                      background: count > 0 ? `${cfg.badgeColor}14` : 'var(--glass-tint)',
                       border: `1px solid ${count > 0 ? cfg.badgeColor : 'var(--border-subtle)'}`,
                     }}
                   >
-                    <div style={{ fontSize: '0.74rem', color: cfg.badgeColor, fontWeight: 600 }}>
+                    <div
+                      className="variant-accent"
+                      data-variant={cfg.id}
+                      style={{ fontSize: '0.74rem', ['--v-accent' as string]: cfg.badgeColor, fontWeight: 600 }}
+                    >
                       {cfg.name}
                     </div>
                     <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '1.05rem', marginTop: '2px' }}>
@@ -586,8 +634,9 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     return (
                       <span
                         key={vCfg.id}
-                        className="tag-chip"
-                        style={{ borderColor: `${vCfg.badgeColor}66`, color: vCfg.badgeColor }}
+                        className="tag-chip variant-accent"
+                        data-variant={vCfg.id}
+                        style={{ borderColor: `${vCfg.badgeColor}66`, ['--v-accent' as string]: vCfg.badgeColor }}
                       >
                         {vCfg.shortLabel} · 剩 {remaining}/{vCfg.printRun}
                       </span>
@@ -610,7 +659,11 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                             fontSize: '0.78rem',
                           }}
                         >
-                          <strong style={{ fontFamily: 'var(--font-mono)', color: cfg.badgeColor }}>
+                          <strong
+                            className="variant-accent"
+                            data-variant={cfg.id}
+                            style={{ fontFamily: 'var(--font-mono)', ['--v-accent' as string]: cfg.badgeColor }}
+                          >
                             {cfg.name} · {formatSerial(nc.serialNumber, nc.printRun)}
                           </strong>
                           <span style={{ color: 'var(--text-secondary)', marginLeft: '6px' }}>
@@ -647,7 +700,11 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     >
                       <span>
                         第 {log.boxNumber} 盒 · 第 {log.packNumber} 包 ·{' '}
-                        <strong style={{ color: v.badgeColor }}>
+                        <strong
+                          className="variant-accent"
+                          data-variant={v.id}
+                          style={{ ['--v-accent' as string]: v.badgeColor }}
+                        >
                           {log.serialNumber && log.printRun
                             ? `${v.name} (${formatSerial(log.serialNumber, log.printRun)})`
                             : v.name}

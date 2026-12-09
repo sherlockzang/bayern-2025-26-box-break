@@ -259,7 +259,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
                   style={{
                     height: '5px',
                     borderRadius: '999px',
-                    background: 'rgba(255,255,255,0.08)',
+                    background: 'var(--border-subtle)',
                     overflow: 'hidden',
                   }}
                 >
@@ -422,10 +422,10 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     >
                       {s.name}
                     </span>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#e2e8f0', lineHeight: 1.2 }}>
+                    <div className="binder-slot-title">
                       {card.title}
                     </div>
-                    <div style={{ fontSize: '0.71rem', color: '#94a3b8', marginTop: '3px', lineHeight: 1.3 }}>
+                    <div className="binder-slot-sub">
                       {showDistinctSubject ? `${card.subject} · ${card.subtitle}` : card.subtitle}
                     </div>
                     {card.numberedTiers.length > 0 && (
@@ -456,7 +456,11 @@ export const BinderView: React.FC<BinderViewProps> = ({
                   compact
                 />
                 <div className="binder-card-meta-bar">
-                  <span className="binder-meta-left" style={{ color: highestCfg.badgeColor }}>
+                  <span
+                    className="binder-meta-left variant-accent"
+                    data-variant={highestVariant}
+                    style={{ ['--v-accent' as string]: highestCfg.badgeColor }}
+                  >
                     <span className="binder-meta-code">{card.code}</span>
                     <span>
                       {bestSerial
@@ -467,7 +471,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     </span>
                   </span>
                   <span className="binder-meta-count" title="累计拥有张数">
-                    <CheckCircle2 size={11} color="#4ade80" />
+                    <CheckCircle2 size={11} color="var(--status-success)" />
                     <span>×{totalCount}</span>
                   </span>
                 </div>

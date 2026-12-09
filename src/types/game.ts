@@ -26,6 +26,8 @@ export type NumberedTier = 50 | 25 | 10 | 5 | 1;
 
 export type RelicStyle = 'home_red' | 'away_white' | 'gold_patch' | 'captain_band';
 
+export type ThemeMode = 'dark' | 'light';
+
 export interface PhotoSourceInfo {
   provider: string;
   credit: string;
@@ -182,6 +184,7 @@ export interface GameSaveState {
   totalCardsPulled: number;
   preferences: {
     soundEnabled: boolean;
+    theme: ThemeMode;
   };
   poolOverrides: PoolConfigOverrides;
 }
