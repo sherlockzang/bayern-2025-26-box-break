@@ -233,21 +233,15 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
       return (
         <div className="rip-stage">
           <div className="rip-header">
-            <div>
-              <div
-                style={{
-                  fontFamily: 'var(--font-mono)',
-                  fontSize: '0.78rem',
-                  color: 'var(--champ-gold)',
-                  letterSpacing: '0.08em',
-                }}
-              >
-                TOPPS TEAM SET · 第 {boxNumber} 盒 · 第 {packNumber} 包
+            <div className="rip-header-meta">
+              <div className="rip-header-kicker">
+                <span className="rip-header-brand-prefix">TOPPS TEAM SET · </span>
+                第 {boxNumber} 盒 · 第 {packNumber} 包
               </div>
-              <h2 style={{ margin: '4px 0 2px', fontSize: '1.4rem' }}>
-                第 {idx + 1} / {cards.length} 张 · 逐张揭晓
+              <h2 className="rip-header-title">
+                第 {idx + 1} / {cards.length} 张<span className="rip-header-substage"> · 逐张揭晓</span>
               </h2>
-              <p style={{ margin: 0, fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+              <p className={`rip-sub-hint ${!currentPulled.revealed ? 'is-unrevealed' : ''}`}>
                 {currentPulled.revealed
                   ? `${def?.title ?? ''} · ${vCfg.name}${
                       currentPulled.serialNumber && currentPulled.printRun
@@ -258,13 +252,13 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               </p>
             </div>
 
-            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', flexShrink: 0 }}>
               <button
                 type="button"
-                className="btn-secondary"
+                className="btn-secondary rip-reveal-all-btn"
                 onClick={handleRevealAllClick}
               >
-                <Eye size={16} />
+                <Eye size={15} />
                 <span>一键翻完整包</span>
               </button>
             </div>
@@ -274,9 +268,10 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div className="spotlight-stage">
             {hitCallout && (
               <div
-                className="spotlight-hit-banner"
+                className="spotlight-hit-banner variant-accent"
+                data-variant={currentPulled.variantId}
                 style={{
-                  color: vCfg.badgeColor,
+                  ['--v-accent' as string]: vCfg.badgeColor,
                   borderColor: `${vCfg.badgeColor}66`,
                   background: `${vCfg.badgeColor}18`,
                 }}

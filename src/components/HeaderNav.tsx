@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
   BookOpen,
   History,
@@ -13,6 +13,8 @@ import type { ThemeMode } from '../types/game';
 import { assetUrl } from '../utils/assetUrl';
 
 export type ActiveTab = 'break' | 'binder' | 'history' | 'config';
+
+const TAB_ORDER: ActiveTab[] = ['break', 'binder', 'history', 'config'];
 
 interface HeaderNavProps {
   activeTab: ActiveTab;
@@ -39,108 +41,326 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   theme,
   onToggleTheme,
 }) => {
+  const navRef = useRef<HTMLElement | null>(null);
+  const tabRefs = useRef<Record<ActiveTab, HTMLButtonElement | null>>({
+    break: null,
+    binder: null,
+    history: null,
+    config: null,
+  });
+
+  const [dropletRect, setDropletRect] = useState<{ left: number; width: number }>({
+    left: 0,
+    width: 0,
+  });
+  const [isMorphing, setIsMorphing] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [themeSpin, setThemeSpin] = useState(false);
+
+  const [scrubLeft, setScrubLeft] = useState<number | null>(null);
+  const [scrubTargetTab, setScrubTargetTab] = useState<ActiveTab | null>(null);
+  const suppressNextClickRef = useRef(false);
+  const dragRef = useRef<{
+    pointerId: number;
+    startX: number;
+    isScrubbing: boolean;
+    dropletWidth: number;
+  } | null>(null);
+
+  const measureActiveDroplet = useCallback(() => {
+    const activeBtn = tabRefs.current[activeTab];
+    if (!activeBtn) return;
+    setDropletRect({
+      left: activeBtn.offsetLeft,
+      width: activeBtn.offsetWidth,
+    });
+  }, [activeTab]);
+
+  useLayoutEffect(() => {
+    measureActiveDroplet();
+  }, [measureActiveDroplet, currentBoxNumber, remainingPacks, uniqueOwned]);
+
+  useEffect(() => {
+    const navEl = navRef.current;
+    if (!navEl) return;
+    const ro =
+      typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver(() => measureActiveDroplet())
+        : null;
+    ro?.observe(navEl);
+    window.addEventListener('resize', measureActiveDroplet);
+    return () => {
+      ro?.disconnect();
+      window.removeEventListener('resize', measureActiveDroplet);
+    };
+  }, [measureActiveDroplet]);
+
+  // Fluid mercury stretch-morph briefly whenever tab switches
+  const prevTabRef = useRef<ActiveTab>(activeTab);
+  useEffect(() => {
+    if (prevTabRef.current === activeTab) return;
+    prevTabRef.current = activeTab;
+    const reduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+    setIsMorphing(true);
+    const id = window.setTimeout(() => setIsMorphing(false), 400);
+    return () => window.clearTimeout(id);
+  }, [activeTab]);
+
+  // Scroll-reactive top Liquid Glass capsule condensation
+  useEffect(() => {
+    const onScroll = () => {
+      const nextScrolled = window.scrollY > 14;
+      setIsScrolled((prev) => (prev === nextScrolled ? prev : nextScrolled));
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const findNearestTab = (pointerLocalX: number): ActiveTab => {
+    let best: ActiveTab = activeTab;
+    let bestDist = Infinity;
+    for (const id of TAB_ORDER) {
+      const btn = tabRefs.current[id];
+      if (!btn) continue;
+      const center = btn.offsetLeft + btn.offsetWidth / 2;
+      const dist = Math.abs(pointerLocalX - center);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = id;
+      }
+    }
+    return best;
+  };
+
+  const handleNavPointerDown = (e: React.PointerEvent<HTMLElement>) => {
+    if (e.button !== 0 && e.pointerType === 'mouse') return;
+    const activeBtn = tabRefs.current[activeTab];
+    dragRef.current = {
+      pointerId: e.pointerId,
+      startX: e.clientX,
+      isScrubbing: false,
+      dropletWidth: activeBtn?.offsetWidth ?? dropletRect.width,
+    };
+  };
+
+  const handleNavPointerMove = (e: React.PointerEvent<HTMLElement>) => {
+    const d = dragRef.current;
+    const navEl = navRef.current;
+    if (!d || !navEl || d.pointerId !== e.pointerId) return;
+
+    const deltaX = Math.abs(e.clientX - d.startX);
+    if (!d.isScrubbing && deltaX > 6) {
+      d.isScrubbing = true;
+      suppressNextClickRef.current = true;
+      try {
+        navEl.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore if capture is unsupported
+      }
+    }
+
+    if (d.isScrubbing) {
+      const rect = navEl.getBoundingClientRect();
+      const localX = e.clientX - rect.left;
+      const targetTab = findNearestTab(localX);
+      const targetBtn = tabRefs.current[targetTab];
+      const w = targetBtn?.offsetWidth ?? d.dropletWidth;
+      const clampedLeft = Math.max(4, Math.min(rect.width - w - 4, localX - w / 2));
+      setScrubLeft(clampedLeft);
+      setScrubTargetTab(targetTab);
+    }
+  };
+
+  const endScrubGesture = (e: React.PointerEvent<HTMLElement>) => {
+    const d = dragRef.current;
+    const navEl = navRef.current;
+    if (!d || d.pointerId !== e.pointerId) return;
+
+    if (d.isScrubbing) {
+      const finalTab = scrubTargetTab;
+      setScrubLeft(null);
+      setScrubTargetTab(null);
+      try {
+        if (navEl?.hasPointerCapture(e.pointerId)) {
+          navEl.releasePointerCapture(e.pointerId);
+        }
+      } catch {
+        // Ignore
+      }
+      if (finalTab && finalTab !== activeTab) {
+        onTabChange(finalTab);
+      }
+      window.setTimeout(() => {
+        suppressNextClickRef.current = false;
+      }, 60);
+    }
+    dragRef.current = null;
+  };
+
+  const handleThemeBtnClick = () => {
+    setThemeSpin(true);
+    window.setTimeout(() => setThemeSpin(false), 360);
+    onToggleTheme();
+  };
+
+  const highlightedTab = scrubTargetTab ?? activeTab;
+  const dropletX = scrubLeft !== null ? scrubLeft : dropletRect.left;
+  const dropletW = scrubTargetTab
+    ? tabRefs.current[scrubTargetTab]?.offsetWidth ?? dropletRect.width
+    : dropletRect.width;
+
   return (
-    <>
-      <header className="top-header">
-        <div className="header-inner">
-          <div className="header-glass-surface" aria-hidden="true" />
+    <header className={`top-header ${isScrolled ? 'is-scrolled' : ''}`}>
+      <div className="header-inner">
+        <div className="header-glass-surface" aria-hidden="true" />
 
-          <div className="brand-block">
-            <img
-              src={assetUrl('/assets/fcb-crest.png')}
-              alt="FC Bayern München"
-              className="club-crest-img"
-            />
-            <div className="brand-titles">
-              <h1>
-                拜仁慕尼黑队盒拆卡
-                <span className="season-tag">2025–26</span>
-              </h1>
-              <div className="brand-sub">
-                <img
-                  src={assetUrl('/assets/topps-now-logo.svg')}
-                  alt="topps NOW"
-                  className="header-topps-pill"
-                />
-                <span className="brand-sub-divider" aria-hidden="true" />
-                <span>FC BAYERN 2025–26<span className="brand-sub-team"> TEAM SET</span></span>
-              </div>
-            </div>
-          </div>
-
-          <nav className="nav-tabs" aria-label="主导航">
-            <button
-              type="button"
-              className={`nav-tab ${activeTab === 'break' ? 'active' : ''}`}
-              onClick={() => onTabChange('break')}
-            >
-              <PackageOpen size={18} />
-              <span>拆盒台</span>
-              <span className="nav-pill">
-                第{currentBoxNumber}盒 · 剩{remainingPacks}包
+        <div className="brand-block">
+          <img
+            src={assetUrl('/assets/fcb-crest.png')}
+            alt="FC Bayern München"
+            className="club-crest-img"
+          />
+          <div className="brand-titles">
+            <h1>
+              拜仁慕尼黑队盒拆卡
+              <span className="season-tag">2025–26</span>
+            </h1>
+            <div className="brand-sub">
+              <img
+                src={assetUrl('/assets/topps-now-logo.svg')}
+                alt="topps NOW"
+                className="header-topps-pill"
+              />
+              <span className="brand-sub-divider" aria-hidden="true" />
+              <span>
+                <span className="brand-sub-club">FC BAYERN </span>2025–26
+                <span className="brand-sub-team"> TEAM SET</span>
               </span>
-            </button>
-
-            <button
-              type="button"
-              className={`nav-tab ${activeTab === 'binder' ? 'active' : ''}`}
-              onClick={() => onTabChange('binder')}
-            >
-              <BookOpen size={18} />
-              <span>卡册图鉴</span>
-              <span className="nav-pill">
-                {uniqueOwned}/{totalCatalog}
-              </span>
-            </button>
-
-            <button
-              type="button"
-              className={`nav-tab ${activeTab === 'history' ? 'active' : ''}`}
-              onClick={() => onTabChange('history')}
-            >
-              <History size={18} />
-              <span>拆包记录</span>
-            </button>
-
-            <button
-              type="button"
-              className={`nav-tab ${activeTab === 'config' ? 'active' : ''}`}
-              onClick={() => onTabChange('config')}
-            >
-              <SlidersHorizontal size={18} />
-              <span>卡池存档</span>
-            </button>
-          </nav>
-
-          <div className="header-actions">
-            <div className="stat-chip" title="独立卡号收集进度">
-              <span className="stat-chip-label">图鉴收集</span>
-              <strong>
-                {uniqueOwned} / {totalCatalog}
-              </strong>
             </div>
-            <button
-              type="button"
-              className="icon-btn theme-toggle-btn"
-              onClick={onToggleTheme}
-              title={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
-              aria-label={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
-            >
-              {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
-            </button>
-            <button
-              type="button"
-              className="icon-btn"
-              onClick={onToggleSound}
-              title={soundEnabled ? '关闭音效' : '开启音效'}
-              aria-label={soundEnabled ? '关闭音效' : '开启音效'}
-            >
-              {soundEnabled ? <Volume2 size={17} /> : <VolumeX size={17} />}
-            </button>
           </div>
         </div>
-      </header>
-      <div className="mobile-bottom-fade" aria-hidden="true" />
-    </>
+
+        <nav
+          ref={navRef}
+          className={`nav-tabs ${scrubLeft !== null ? 'is-scrubbing' : ''}`}
+          aria-label="主导航"
+          onPointerDown={handleNavPointerDown}
+          onPointerMove={handleNavPointerMove}
+          onPointerUp={endScrubGesture}
+          onPointerCancel={endScrubGesture}
+        >
+          <div
+            className={`lg-active-droplet ${isMorphing ? 'is-morphing' : ''} ${
+              scrubLeft !== null ? 'is-scrubbing' : ''
+            }`}
+            style={{
+              width: dropletW > 0 ? `${dropletW}px` : undefined,
+              transform: `translate3d(${dropletX}px, 0, 0)`,
+              opacity: dropletW > 0 ? 1 : 0,
+            }}
+            aria-hidden="true"
+          >
+            <span className="lg-droplet-glint" />
+          </div>
+
+          <button
+            ref={(el) => {
+              tabRefs.current.break = el;
+            }}
+            type="button"
+            className={`nav-tab ${highlightedTab === 'break' ? 'active' : ''}`}
+            onClick={() => {
+              if (suppressNextClickRef.current) return;
+              onTabChange('break');
+            }}
+          >
+            <PackageOpen size={18} />
+            <span>拆盒台</span>
+            <span className="nav-pill">
+              第{currentBoxNumber}盒 · 剩{remainingPacks}包
+            </span>
+          </button>
+
+          <button
+            ref={(el) => {
+              tabRefs.current.binder = el;
+            }}
+            type="button"
+            className={`nav-tab ${highlightedTab === 'binder' ? 'active' : ''}`}
+            onClick={() => {
+              if (suppressNextClickRef.current) return;
+              onTabChange('binder');
+            }}
+          >
+            <BookOpen size={18} />
+            <span>卡册图鉴</span>
+            <span className="nav-pill">
+              {uniqueOwned}/{totalCatalog}
+            </span>
+          </button>
+
+          <button
+            ref={(el) => {
+              tabRefs.current.history = el;
+            }}
+            type="button"
+            className={`nav-tab ${highlightedTab === 'history' ? 'active' : ''}`}
+            onClick={() => {
+              if (suppressNextClickRef.current) return;
+              onTabChange('history');
+            }}
+          >
+            <History size={18} />
+            <span>拆包记录</span>
+          </button>
+
+          <button
+            ref={(el) => {
+              tabRefs.current.config = el;
+            }}
+            type="button"
+            className={`nav-tab ${highlightedTab === 'config' ? 'active' : ''}`}
+            onClick={() => {
+              if (suppressNextClickRef.current) return;
+              onTabChange('config');
+            }}
+          >
+            <SlidersHorizontal size={18} />
+            <span>卡池存档</span>
+          </button>
+        </nav>
+
+        <div className="header-actions">
+          <div className="stat-chip" title="独立卡号收集进度">
+            <span className="stat-chip-label">图鉴收集</span>
+            <strong>
+              {uniqueOwned} / {totalCatalog}
+            </strong>
+          </div>
+          <button
+            type="button"
+            className={`icon-btn theme-toggle-btn ${themeSpin ? 'is-spinning' : ''}`}
+            onClick={handleThemeBtnClick}
+            title={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
+            aria-label={theme === 'dark' ? '切换浅色模式' : '切换深色模式'}
+          >
+            {theme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={onToggleSound}
+            title={soundEnabled ? '关闭音效' : '开启音效'}
+            aria-label={soundEnabled ? '关闭音效' : '开启音效'}
+          >
+            {soundEnabled ? <Volume2 size={17} /> : <VolumeX size={17} />}
+          </button>
+        </div>
+      </div>
+    </header>
   );
 };
