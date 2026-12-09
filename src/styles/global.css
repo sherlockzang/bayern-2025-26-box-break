@@ -14,19 +14,20 @@
   --border-strong: rgba(255, 255, 255, 0.17);
   --panel-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
 
-  /* iOS 27 Liquid Glass Tokens (Dark — Threads-Grade Optical Refraction) */
-  --lg-bar-bg: rgba(255, 255, 255, 0.065);
-  --lg-dock-bg: rgba(255, 255, 255, 0.08);
-  --lg-pill-bg: rgba(255, 255, 255, 0.07);
-  --lg-backdrop: blur(11px) saturate(230%) brightness(1.14) contrast(1.06);
-  --lg-border: rgba(255, 255, 255, 0.22);
-  --lg-rim-inset: inset 0 1px 1px rgba(255, 255, 255, 0.36), inset 0 -0.5px 1px rgba(255, 255, 255, 0.1);
-  --lg-bar-shadow: 0 8px 26px rgba(0, 0, 0, 0.32);
-  --lg-dock-shadow: 0 14px 34px rgba(0, 0, 0, 0.44);
-  --lg-droplet-bg: radial-gradient(120% 140% at 28% 12%, rgba(255, 255, 255, 0.34) 0%, rgba(220, 5, 45, 0.44) 55%, rgba(220, 5, 45, 0.24) 100%);
-  --lg-droplet-border: rgba(255, 255, 255, 0.38);
-  --lg-droplet-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.62), inset 0 -1px 2px rgba(220, 5, 45, 0.42), 0 6px 18px rgba(220, 5, 45, 0.24);
+  /* iOS 27 Liquid Glass Tokens (Dark — Smoked Obsidian Crystal, High-Contrast Over Bright Cards) */
+  --lg-bar-bg: rgba(14, 16, 22, 0.72);
+  --lg-dock-bg: rgba(18, 20, 26, 0.48);
+  --lg-pill-bg: rgba(255, 255, 255, 0.08);
+  --lg-backdrop: blur(12px) saturate(165%) brightness(0.84);
+  --lg-border: rgba(255, 255, 255, 0.16);
+  --lg-rim-inset: inset 0 1px 0.5px rgba(255, 255, 255, 0.24), inset 0 -0.5px 1px rgba(0, 0, 0, 0.3);
+  --lg-bar-shadow: 0 6px 20px rgba(0, 0, 0, 0.34);
+  --lg-dock-shadow: 0 10px 28px rgba(0, 0, 0, 0.46);
+  --lg-droplet-bg: rgba(255, 255, 255, 0.16);
+  --lg-droplet-border: rgba(255, 255, 255, 0.24);
+  --lg-droplet-shadow: inset 0 1px 0.5px rgba(255, 255, 255, 0.34), 0 2px 10px rgba(0, 0, 0, 0.24);
   --lg-active-ink: #ffffff;
+  --lg-inactive-ink: rgba(255, 255, 255, 0.58);
 
   /* Liquid Glass Controls Tokens (Dark) */
   --lg-ctrl-bg: rgba(255, 255, 255, 0.08);
@@ -48,7 +49,7 @@
   --danger-text: #fca5a5;
 
   --diamond-color: #ffffff;
-  --diamond-opacity: 0.035;
+  --diamond-opacity: 0.02;
 
   --text-primary: #f5f6fa;
   --text-secondary: #a4abc0;
@@ -77,19 +78,20 @@
   --border-strong: rgba(15, 23, 42, 0.16);
   --panel-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
 
-  /* iOS 27 Liquid Glass Tokens (Light — Optical Porcelain Crystal) */
-  --lg-bar-bg: rgba(255, 255, 255, 0.38);
-  --lg-dock-bg: rgba(255, 255, 255, 0.44);
-  --lg-pill-bg: rgba(255, 255, 255, 0.5);
-  --lg-backdrop: blur(11px) saturate(215%) brightness(1.05);
-  --lg-border: rgba(255, 255, 255, 0.78);
-  --lg-rim-inset: inset 0 1.5px 1px rgba(255, 255, 255, 0.95), inset 0 -0.5px 1px rgba(15, 23, 42, 0.08);
-  --lg-bar-shadow: 0 8px 26px rgba(15, 23, 42, 0.08);
-  --lg-dock-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
-  --lg-droplet-bg: radial-gradient(120% 140% at 28% 12%, rgba(255, 255, 255, 0.82) 0%, rgba(220, 5, 45, 0.22) 58%, rgba(220, 5, 45, 0.12) 100%);
-  --lg-droplet-border: rgba(255, 255, 255, 0.96);
-  --lg-droplet-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 1), inset 0 -1px 2px rgba(220, 5, 45, 0.16), 0 4px 14px rgba(15, 23, 42, 0.1);
+  /* iOS 27 Liquid Glass Tokens (Light — Frosted Porcelain Crystal) */
+  --lg-bar-bg: rgba(255, 255, 255, 0.78);
+  --lg-dock-bg: rgba(255, 255, 255, 0.54);
+  --lg-pill-bg: rgba(15, 23, 42, 0.055);
+  --lg-backdrop: blur(12px) saturate(180%) brightness(1.02);
+  --lg-border: rgba(15, 23, 42, 0.1);
+  --lg-rim-inset: inset 0 1px 1px rgba(255, 255, 255, 0.94), inset 0 -0.5px 1px rgba(15, 23, 42, 0.08);
+  --lg-bar-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --lg-dock-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+  --lg-droplet-bg: rgba(15, 23, 42, 0.09);
+  --lg-droplet-border: rgba(255, 255, 255, 0.92);
+  --lg-droplet-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.96), 0 2px 8px rgba(15, 23, 42, 0.08);
   --lg-active-ink: #dc052d;
+  --lg-inactive-ink: #475569;
 
   /* Liquid Glass Controls Tokens (Light) */
   --lg-ctrl-bg: rgba(255, 255, 255, 0.62);
@@ -106,7 +108,7 @@
   --danger-text: #b91c1c;
 
   --diamond-color: #0f172a;
-  --diamond-opacity: 0.025;
+  --diamond-opacity: 0.015;
 
   --text-primary: #0f172a;
   --text-secondary: #475569;
@@ -151,10 +153,7 @@ body::after {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background:
-    radial-gradient(ellipse 68% 36% at 50% -6%, rgba(220, 5, 45, 0.22), transparent 68%),
-    radial-gradient(ellipse 46% 32% at 50% 0%, rgba(255, 255, 255, 0.05), transparent 65%),
-    radial-gradient(ellipse 52% 40% at 92% 100%, rgba(216, 176, 91, 0.09), transparent 70%);
+  background: radial-gradient(ellipse 64% 30% at 50% -10%, rgba(220, 5, 45, 0.08), transparent 70%);
 }
 
 :root[data-theme='light'] body::after {
@@ -325,6 +324,10 @@ textarea {
   gap: 8px;
 }
 
+.brand-title-short {
+  display: none;
+}
+
 .season-tag {
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -406,9 +409,8 @@ textarea {
     opacity 0.15s ease;
   scale: 1.07 1.15;
   box-shadow:
-    inset 0 2px 2px rgba(255, 255, 255, 0.78),
-    inset 0 -1px 2px rgba(220, 5, 45, 0.35),
-    0 10px 26px rgba(220, 5, 45, 0.3);
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.48),
+    0 6px 20px rgba(0, 0, 0, 0.3);
 }
 
 .lg-active-droplet.is-morphing:not(.is-scrubbing) {
@@ -469,7 +471,7 @@ textarea {
   border-radius: 999px;
   font-size: 0.87rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--lg-inactive-ink);
   white-space: nowrap;
   flex-shrink: 0;
   transition:
@@ -576,78 +578,42 @@ textarea {
   transform: rotate(180deg) scale(1.1);
 }
 
-/* Mobile Responsive: True iOS 27 Crystal-Clear Liquid Glass Capsule & Floating Tab Dock */
+/* Mobile Responsive: Minimalist Clean Header + Threads-Style Icon-Only Liquid Glass Dock */
 @media (max-width: 960px) {
   .top-header {
-    position: sticky;
-    top: 4px;
-    z-index: 50;
+    position: relative;
+    top: auto;
+    z-index: 40;
     background: transparent;
     border: none;
     box-shadow: none;
-    padding: 4px 10px 0;
-    pointer-events: none;
+    padding: 6px 12px 2px;
+    pointer-events: auto;
   }
 
   .header-inner {
-    padding: 6px 10px;
+    padding: 2px 0;
     gap: 8px;
-    border-radius: 999px;
-    pointer-events: auto;
+    border-radius: 0;
     flex-wrap: nowrap;
   }
 
   .header-glass-surface {
-    display: block;
-    position: absolute;
-    inset: 0;
-    height: auto;
-    z-index: 0;
-    border-radius: 999px;
-    background: var(--lg-bar-bg);
-    -webkit-backdrop-filter: var(--lg-backdrop);
-    backdrop-filter: var(--lg-backdrop);
-    border: 1px solid var(--lg-border);
-    box-shadow: var(--lg-rim-inset), var(--lg-bar-shadow);
-    overflow: hidden;
-    transition:
-      transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
-      opacity 0.24s ease,
-      box-shadow 0.28s ease;
+    display: none !important;
   }
 
-  .top-header.is-scrolled .header-glass-surface {
-    transform: scale(0.99);
-    box-shadow: var(--lg-rim-inset), 0 12px 30px rgba(0, 0, 0, 0.28);
-  }
-
-  .brand-block,
-  .header-actions {
-    transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease;
-  }
-
-  /* Retract top capsule cleanly when user scrolls down (leaves .top-header & .header-inner untransformed!) */
-  .top-header.is-minimized .header-glass-surface,
-  .top-header.is-minimized .brand-block,
-  .top-header.is-minimized .header-actions {
-    transform: translateY(-76px);
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .header-glass-surface::after,
   .nav-tabs::after {
     content: '';
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    padding: 1.2px;
+    padding: 1px;
     background: linear-gradient(
       142deg,
-      rgba(255, 255, 255, 0.65) 0%,
-      rgba(255, 255, 255, 0.12) 38%,
-      rgba(255, 255, 255, 0.05) 64%,
-      rgba(255, 255, 255, 0.42) 100%
+      rgba(255, 255, 255, 0.3) 0%,
+      rgba(255, 255, 255, 0.06) 40%,
+      rgba(255, 255, 255, 0.03) 65%,
+      rgba(255, 255, 255, 0.18) 100%
     );
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
@@ -662,24 +628,65 @@ textarea {
     flex: 1;
   }
 
-  .header-actions {
-    gap: 5px;
+  .club-crest-img {
+    width: 26px;
+    height: 26px;
   }
 
-  /* Detached Threads-Style Collapsible Floating Liquid Glass Bottom Tab Bar */
+  .brand-title-full {
+    display: none;
+  }
+
+  .brand-title-short {
+    display: inline;
+  }
+
+  .brand-titles h1 {
+    font-size: 0.92rem;
+    white-space: nowrap;
+  }
+
+  .brand-sub,
+  .season-tag,
+  .stat-chip-label {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .stat-chip {
+    background: transparent;
+    border: none;
+    padding: 0 4px;
+    font-size: 0.78rem;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+    background: var(--lg-dock-bg);
+    -webkit-backdrop-filter: var(--lg-backdrop);
+    backdrop-filter: var(--lg-backdrop);
+    border: 1px solid var(--lg-border);
+    box-shadow: var(--lg-rim-inset);
+  }
+
+  /* Detached Threads-Style Icon-Only Collapsible Liquid Glass Bottom Pill */
   .nav-tabs {
     position: fixed;
-    right: max(14px, calc((100vw - 420px) / 2));
+    right: max(16px, calc((100vw - 244px) / 2));
     left: auto;
-    bottom: 10px;
-    width: min(calc(100vw - 28px), 420px);
-    height: 54px;
-    max-width: none;
+    bottom: 6px;
+    width: 244px;
+    height: 48px;
+    max-width: calc(100vw - 32px);
     margin: 0;
     z-index: 60;
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 2px;
     padding: 4px;
     border-radius: 999px;
     background: var(--lg-dock-bg);
@@ -701,41 +708,34 @@ textarea {
   .nav-tab {
     flex: 1 1 0%;
     min-width: 0;
-    flex-direction: column;
-    gap: 2px;
-    padding: 5px 4px;
-    font-size: 0.66rem;
-    font-weight: 700;
+    height: 100%;
+    padding: 0;
+    gap: 0;
     border-radius: 999px;
     overflow: hidden;
     transition:
       flex 0.36s cubic-bezier(0.22, 1, 0.36, 1),
       max-width 0.36s cubic-bezier(0.22, 1, 0.36, 1),
       opacity 0.22s ease,
-      padding 0.32s ease,
       transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
       color 0.16s ease;
   }
 
   .nav-tab span {
-    transition: opacity 0.18s ease, max-height 0.26s ease;
-    max-height: 16px;
+    display: none;
   }
 
   /* Collapsed Bottom-Right Circular Liquid Glass Orb */
   .nav-tabs.is-minimized {
-    width: 52px;
-    height: 52px;
-    right: 16px;
-    bottom: 12px;
+    width: 46px;
+    height: 46px;
+    right: 14px;
+    bottom: 8px;
     padding: 0;
     gap: 0;
     justify-content: center;
     cursor: pointer;
-    box-shadow:
-      var(--lg-rim-inset),
-      0 14px 34px rgba(0, 0, 0, 0.36),
-      0 0 22px rgba(220, 5, 45, 0.2);
+    box-shadow: var(--lg-rim-inset), 0 10px 26px rgba(0, 0, 0, 0.42);
   }
 
   .nav-tabs.is-minimized .lg-active-droplet {
@@ -752,21 +752,14 @@ textarea {
 
   .nav-tabs.is-minimized .nav-tab.active {
     flex: 1 1 100%;
-    width: 52px;
-    height: 52px;
+    width: 46px;
+    height: 46px;
     padding: 0;
     gap: 0;
   }
 
   .nav-tabs.is-minimized .nav-tab.active svg {
-    transform: scale(1.18);
-  }
-
-  .nav-tabs.is-minimized .nav-tab span {
-    max-height: 0;
-    opacity: 0;
-    margin: 0;
-    overflow: hidden;
+    transform: scale(1.14);
   }
 
   .nav-pill {
@@ -774,57 +767,13 @@ textarea {
   }
 
   .main-container {
-    padding: 8px 12px 78px;
+    padding: 4px 10px 72px;
   }
 }
 
 @media (max-width: 640px) {
-  .club-crest-img {
-    width: 30px;
-    height: 30px;
-  }
-
   .brand-titles {
     min-width: 0;
-  }
-
-  .brand-titles h1 {
-    font-size: 0.88rem;
-    gap: 6px;
-    white-space: nowrap;
-  }
-
-  .season-tag {
-    display: none;
-  }
-
-  .brand-sub {
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 0.56rem;
-    letter-spacing: 0.03em;
-    margin-top: 1px;
-    white-space: nowrap;
-  }
-
-  .brand-sub-club,
-  .brand-sub-team {
-    display: none;
-  }
-
-  .header-topps-pill {
-    height: 11px;
-  }
-
-  .stat-chip {
-    padding: 4px 8px;
-    gap: 4px;
-    font-size: 0.72rem;
-  }
-
-  .stat-chip-label {
-    display: none;
   }
 
   .icon-btn {
@@ -848,7 +797,9 @@ textarea {
   justify-content: center;
   gap: 8px;
   padding: 12px 22px;
-  border-radius: 999px;
+  border-radius: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
   font-weight: 700;
   font-size: 0.94rem;
   color: #ffffff;
@@ -882,7 +833,9 @@ textarea {
   justify-content: center;
   gap: 8px;
   padding: 12px 22px;
-  border-radius: 999px;
+  border-radius: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
   font-weight: 800;
   font-size: 0.94rem;
   color: #151208;
@@ -913,6 +866,8 @@ textarea {
   gap: 7px;
   padding: 10px 16px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
   font-weight: 600;
   font-size: 0.88rem;
   color: var(--text-primary);
@@ -1670,6 +1625,7 @@ textarea {
 @media (max-width: 640px) {
   .rip-cards-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 }
 
@@ -3713,20 +3669,25 @@ textarea {
 /* Mobile Layout Spacing & Grid Overrides */
 @media (max-width: 640px) {
   .main-container {
-    padding: 6px 10px 76px;
+    padding: 4px 10px 72px;
   }
 
   .box-panel,
-  .pack-tray-section,
-  .rip-stage,
   .binder-progress-panel,
   .panel-card {
     padding: 12px;
   }
 
-  /* Compact single-screen Pack Rip ergonomics on Mobile */
-  .rip-stage {
-    padding: 10px 12px 12px;
+  /* Frameless Mobile Card Stage & Pack Tray */
+  .rip-stage,
+  .pack-tray-section {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    border-radius: 0;
+    padding: 4px 0 8px;
   }
 
   .rip-header {
@@ -3734,6 +3695,33 @@ textarea {
     align-items: center;
     gap: 8px;
     margin-bottom: 8px;
+  }
+
+  .rip-header.rip-review-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .rip-review-kicker {
+    font-size: 0.68rem !important;
+  }
+
+  .rip-review-title {
+    margin: 2px 0 0 !important;
+    font-size: 1.12rem !important;
+  }
+
+  .rip-review-desc {
+    display: none;
+  }
+
+  .rip-review-cta {
+    width: 100%;
+    padding: 10px 16px;
+    font-size: 0.88rem;
+    border-radius: 14px;
   }
 
   .rip-header-meta {

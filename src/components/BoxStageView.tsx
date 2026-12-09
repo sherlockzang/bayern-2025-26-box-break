@@ -424,9 +424,10 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     // Full 5-card Pack Review after all 5 cards are revealed
     return (
       <div className="rip-stage">
-        <div className="rip-header">
+        <div className="rip-header rip-review-header">
           <div>
             <div
+              className="rip-review-kicker"
               style={{
                 fontFamily: 'var(--font-mono)',
                 fontSize: '0.78rem',
@@ -436,17 +437,23 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             >
               TOPPS TEAM SET · 第 {boxNumber} 盒 · 第 {packNumber} 包
             </div>
-            <h2 style={{ margin: '4px 0 2px', fontSize: '1.45rem' }}>
+            <h2
+              className="rip-review-title"
+              style={{ margin: '4px 0 2px', fontSize: '1.45rem' }}
+            >
               本包 5 张卡总览
             </h2>
-            <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
+            <p
+              className="rip-review-desc"
+              style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-secondary)' }}
+            >
               已全部收入卡册，点击任意卡面可翻转查看卡背介绍与工艺效果。
             </p>
           </div>
 
           <button
             type="button"
-            className="btn-primary"
+            className="btn-primary rip-review-cta"
             onClick={onDismissPack}
           >
             <span>

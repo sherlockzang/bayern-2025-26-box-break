@@ -300,7 +300,8 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
           />
           <div className="brand-titles">
             <h1>
-              拜仁慕尼黑队盒拆卡
+              <span className="brand-title-full">拜仁慕尼黑队盒拆卡</span>
+              <span className="brand-title-short">拜仁队盒</span>
               <span className="season-tag">2025–26</span>
             </h1>
             <div className="brand-sub">
@@ -359,10 +360,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'break' ? 'active' : ''}`}
-            aria-label={isMinimized && activeTab === 'break' ? '展开底部导航栏' : undefined}
+            title="拆盒台"
+            aria-label={isMinimized && activeTab === 'break' ? '展开底部导航栏' : '拆盒台'}
             onClick={(e) => handleTabClick('break', e)}
           >
-            <PackageOpen size={18} />
+            <PackageOpen size={20} />
             <span>拆盒台</span>
             <span className="nav-pill">
               第{currentBoxNumber}盒 · 剩{remainingPacks}包
@@ -375,10 +377,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'binder' ? 'active' : ''}`}
-            aria-label={isMinimized && activeTab === 'binder' ? '展开底部导航栏' : undefined}
+            title="卡册图鉴"
+            aria-label={isMinimized && activeTab === 'binder' ? '展开底部导航栏' : '卡册图鉴'}
             onClick={(e) => handleTabClick('binder', e)}
           >
-            <BookOpen size={18} />
+            <BookOpen size={20} />
             <span>卡册图鉴</span>
             <span className="nav-pill">
               {uniqueOwned}/{totalCatalog}
@@ -391,10 +394,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'history' ? 'active' : ''}`}
-            aria-label={isMinimized && activeTab === 'history' ? '展开底部导航栏' : undefined}
+            title="拆包记录"
+            aria-label={isMinimized && activeTab === 'history' ? '展开底部导航栏' : '拆包记录'}
             onClick={(e) => handleTabClick('history', e)}
           >
-            <History size={18} />
+            <History size={20} />
             <span>拆包记录</span>
           </button>
 
@@ -404,10 +408,11 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }}
             type="button"
             className={`nav-tab ${highlightedTab === 'config' ? 'active' : ''}`}
-            aria-label={isMinimized && activeTab === 'config' ? '展开底部导航栏' : undefined}
+            title="卡池存档"
+            aria-label={isMinimized && activeTab === 'config' ? '展开底部导航栏' : '卡池存档'}
             onClick={(e) => handleTabClick('config', e)}
           >
-            <SlidersHorizontal size={18} />
+            <SlidersHorizontal size={20} />
             <span>卡池存档</span>
           </button>
         </nav>
