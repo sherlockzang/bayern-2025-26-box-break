@@ -153,14 +153,11 @@ body::after {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background: radial-gradient(ellipse 64% 30% at 50% -10%, rgba(220, 5, 45, 0.08), transparent 70%);
+  background: radial-gradient(ellipse 68% 34% at 50% 22%, rgba(220, 5, 45, 0.06), transparent 72%);
 }
 
 :root[data-theme='light'] body::after {
-  background:
-    radial-gradient(ellipse 72% 40% at 50% -8%, rgba(220, 5, 45, 0.09), transparent 68%),
-    radial-gradient(ellipse 52% 36% at 10% 18%, rgba(0, 102, 178, 0.06), transparent 65%),
-    radial-gradient(ellipse 52% 40% at 92% 100%, rgba(216, 176, 91, 0.1), transparent 70%);
+  background: none;
 }
 
 .variant-accent {
@@ -678,7 +675,7 @@ textarea {
     position: fixed;
     right: max(16px, calc((100vw - 228px) / 2));
     left: auto;
-    bottom: 2px;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
     width: 228px;
     height: 44px;
     max-width: calc(100vw - 32px);
@@ -730,7 +727,7 @@ textarea {
     width: 44px;
     height: 44px;
     right: 14px;
-    bottom: 4px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
     padding: 0;
     gap: 0;
     justify-content: center;
@@ -767,7 +764,7 @@ textarea {
   }
 
   .main-container {
-    padding: 4px 10px calc(88px + env(safe-area-inset-bottom, 0px));
+    padding: 4px 10px calc(96px + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -3851,7 +3848,7 @@ textarea {
 /* Mobile Layout Spacing & Grid Overrides */
 @media (max-width: 640px) {
   .main-container {
-    padding: 4px 10px calc(88px + env(safe-area-inset-bottom, 0px));
+    padding: 4px 10px calc(96px + env(safe-area-inset-bottom, 0px));
   }
 
   .box-panel,
@@ -3950,7 +3947,7 @@ textarea {
   .card-flip-scene.is-spotlight,
   .stack-shadow-card,
   .hit-shockwave-ring {
-    width: min(244px, 64vw);
+    width: clamp(232px, min(74vw, 37dvh), 292px);
   }
 
   .spotlight-controls .btn-primary,
@@ -4058,6 +4055,24 @@ textarea {
     width: 34px;
     height: 28px;
     padding: 2px;
+  }
+}
+
+/* Balanced vertical centering on taller / fullscreen iOS viewports */
+@media (max-width: 640px) and (min-height: 740px) {
+  .spotlight-stage {
+    min-height: calc(100dvh - 190px);
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .spotlight-thumb-slot {
+    width: 58px;
+    height: 80px;
+  }
+
+  .spotlight-strip {
+    gap: 8px;
   }
 }
 
