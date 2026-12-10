@@ -676,11 +676,11 @@ textarea {
   /* Detached Threads-Style Icon-Only Collapsible Liquid Glass Bottom Pill */
   .nav-tabs {
     position: fixed;
-    right: max(16px, calc((100vw - 244px) / 2));
+    right: max(16px, calc((100vw - 228px) / 2));
     left: auto;
-    bottom: 6px;
-    width: 244px;
-    height: 48px;
+    bottom: 2px;
+    width: 228px;
+    height: 44px;
     max-width: calc(100vw - 32px);
     margin: 0;
     z-index: 60;
@@ -727,10 +727,10 @@ textarea {
 
   /* Collapsed Bottom-Right Circular Liquid Glass Orb */
   .nav-tabs.is-minimized {
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
     right: 14px;
-    bottom: 8px;
+    bottom: 4px;
     padding: 0;
     gap: 0;
     justify-content: center;
@@ -752,8 +752,8 @@ textarea {
 
   .nav-tabs.is-minimized .nav-tab.active {
     flex: 1 1 100%;
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
     padding: 0;
     gap: 0;
   }
@@ -767,7 +767,7 @@ textarea {
   }
 
   .main-container {
-    padding: 4px 10px 72px;
+    padding: 4px 10px calc(128px + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -3669,7 +3669,7 @@ textarea {
 /* Mobile Layout Spacing & Grid Overrides */
 @media (max-width: 640px) {
   .main-container {
-    padding: 4px 10px 72px;
+    padding: 4px 10px calc(128px + env(safe-area-inset-bottom, 0px));
   }
 
   .box-panel,

@@ -60,6 +60,9 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
 
   const lastScrollYRef = useRef(0);
   const scrollAccumRef = useRef(0);
+  const lastInnerHeightRef = useRef<number>(
+    typeof window !== 'undefined' ? window.innerHeight : 0
+  );
 
   const [scrubLeft, setScrubLeft] = useState<number | null>(null);
   const [scrubTargetTab, setScrubTargetTab] = useState<ActiveTab | null>(null);
@@ -136,32 +139,48 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
     return () => window.clearTimeout(id);
   }, [activeTab]);
 
-  // Scroll-direction Threads-style collapse / expand & top capsule condensation
+  // Scroll-direction Threads-style collapse / expand hardened against iOS Safari bounce & bar resize
   useEffect(() => {
-    lastScrollYRef.current = window.scrollY;
+    const getMaxScroll = () =>
+      Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+
+    lastInnerHeightRef.current = window.innerHeight;
+    lastScrollYRef.current = Math.max(0, Math.min(window.scrollY, getMaxScroll()));
+
     const onScroll = () => {
-      const y = window.scrollY;
-      const nextScrolled = y > 14;
+      const rawY = window.scrollY;
+      const maxScroll = getMaxScroll();
+      const clampedY = Math.max(0, Math.min(rawY, maxScroll));
+
+      const nextScrolled = clampedY > 14;
       setIsScrolled((prev) => (prev === nextScrolled ? prev : nextScrolled));
 
       if (window.innerWidth > 960) {
         setIsMinimized(false);
-        lastScrollYRef.current = y;
+        lastInnerHeightRef.current = window.innerHeight;
+        lastScrollYRef.current = clampedY;
         scrollAccumRef.current = 0;
         return;
       }
 
-      const delta = y - lastScrollYRef.current;
-      lastScrollYRef.current = y;
+      if (Math.abs(window.innerHeight - lastInnerHeightRef.current) > 2) {
+        lastInnerHeightRef.current = window.innerHeight;
+        lastScrollYRef.current = clampedY;
+        scrollAccumRef.current = 0;
+        return;
+      }
 
-      if (y <= 36) {
+      const delta = clampedY - lastScrollYRef.current;
+      lastScrollYRef.current = clampedY;
+
+      if (clampedY <= 36) {
         scrollAccumRef.current = 0;
         setIsMinimized(false);
         return;
       }
 
-      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
-      if (maxScroll > 0 && y >= maxScroll - 8 && delta > 0) {
+      if (rawY > maxScroll || (delta < 0 && clampedY >= maxScroll - 20)) {
+        scrollAccumRef.current = 0;
         return;
       }
 
@@ -170,10 +189,10 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
       }
       scrollAccumRef.current += delta;
 
-      if (scrollAccumRef.current > 24 && y > 56) {
+      if (scrollAccumRef.current > 22 && clampedY > 52) {
         scrollAccumRef.current = 0;
         setIsMinimized(true);
-      } else if (scrollAccumRef.current < -18) {
+      } else if (scrollAccumRef.current < -32 && clampedY < maxScroll - 20) {
         scrollAccumRef.current = 0;
         setIsMinimized(false);
       }
