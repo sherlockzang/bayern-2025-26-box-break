@@ -767,7 +767,7 @@ textarea {
   }
 
   .main-container {
-    padding: 4px 10px calc(128px + env(safe-area-inset-bottom, 0px));
+    padding: 4px 10px calc(88px + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -1627,6 +1627,188 @@ textarea {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
+}
+
+/* Slot #6 Topps Foil Next-Pack Action Card (shown on 2/3-col grids <=1120px to avoid Row-3 empty gap) */
+.rip-next-pack-slot {
+  display: none;
+}
+
+@media (max-width: 1120px) {
+  .rip-next-pack-slot {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.rip-next-pack-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2.5 / 3.5;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  color: #f5f6fa;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(216, 176, 91, 0.34), transparent 52%),
+    radial-gradient(circle at 18% 88%, rgba(220, 5, 45, 0.38), transparent 58%),
+    linear-gradient(155deg, #2c0711 0%, #141726 52%, #090b12 100%);
+  border: 1.5px solid rgba(216, 176, 91, 0.56);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 10px 24px rgba(0, 0, 0, 0.28);
+  transition:
+    transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 0.16s ease;
+}
+
+.rip-next-pack-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(253, 224, 71, 0.8);
+}
+
+.rip-next-pack-card:active {
+  transform: scale(0.97);
+}
+
+.rip-next-pack-watermark {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  background-image:
+    linear-gradient(135deg, #ffffff 25%, transparent 25%),
+    linear-gradient(225deg, #ffffff 25%, transparent 25%);
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+
+.rip-next-pack-top {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.rip-next-pack-logo {
+  height: 14px;
+  width: auto;
+  display: block;
+}
+
+.rip-next-pack-badge {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #fde047;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(216, 176, 91, 0.38);
+  white-space: nowrap;
+}
+
+.rip-next-pack-center {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.rip-next-pack-crest {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  margin-bottom: 2px;
+  filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.45));
+}
+
+.rip-next-pack-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #f3d485;
+}
+
+.rip-next-pack-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.rip-next-pack-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.rip-next-pack-stats span {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.36);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  white-space: nowrap;
+}
+
+.rip-next-pack-stats span.is-new {
+  color: #4ade80;
+}
+
+.rip-next-pack-stats span.is-hit {
+  color: #fde047;
+}
+
+.rip-next-pack-btn-bar {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  background: linear-gradient(135deg, #ef233c, #b90425);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 4px 12px rgba(220, 5, 45, 0.36);
+}
+
+.rip-next-pack-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.73rem;
+  color: var(--text-secondary);
+  padding: 0 4px;
+}
+
+.rip-next-pack-link {
+  color: var(--champ-gold);
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 /* ============================================================================
@@ -3669,7 +3851,7 @@ textarea {
 /* Mobile Layout Spacing & Grid Overrides */
 @media (max-width: 640px) {
   .main-container {
-    padding: 4px 10px calc(128px + env(safe-area-inset-bottom, 0px));
+    padding: 4px 10px calc(88px + env(safe-area-inset-bottom, 0px));
   }
 
   .box-panel,

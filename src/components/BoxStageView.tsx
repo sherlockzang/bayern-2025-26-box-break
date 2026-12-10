@@ -422,6 +422,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     }
 
     // Full 5-card Pack Review after all 5 cards are revealed
+    const newCardsInPack = cards.filter((c) => c.isNewCardNo).length;
+    const specialHitsInPack = cards.filter((c) => c.variantId !== 'base').length;
+
     return (
       <div className="rip-stage">
         <div className="rip-header rip-review-header">
@@ -517,6 +520,65 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               </div>
             );
           })}
+
+          <div
+            className="rip-review-item rip-next-pack-slot"
+            style={{ ['--stagger-i' as string]: cards.length }}
+          >
+            <button
+              type="button"
+              className="rip-next-pack-card"
+              onClick={onDismissPack}
+            >
+              <div className="rip-next-pack-watermark" aria-hidden="true" />
+              <div className="rip-next-pack-top">
+                <img
+                  src={assetUrl('/assets/topps-now-logo.svg')}
+                  alt="topps NOW"
+                  className="rip-next-pack-logo"
+                />
+                <span className="rip-next-pack-badge">
+                  PACK #{String(packNumber).padStart(2, '0')}
+                </span>
+              </div>
+
+              <div className="rip-next-pack-center">
+                <img
+                  src={assetUrl('/assets/fcb-crest.png')}
+                  alt="FC Bayern"
+                  className="rip-next-pack-crest"
+                />
+                <span className="rip-next-pack-kicker">PACK COMPLETE</span>
+                <strong className="rip-next-pack-title">本包战果</strong>
+                <div className="rip-next-pack-stats">
+                  <span className="is-new">新入册 {newCardsInPack}/5</span>
+                  <span className="is-hit">特卡 {specialHitsInPack} 张</span>
+                </div>
+              </div>
+
+              <div className="rip-next-pack-btn-bar">
+                <span>
+                  {isFinalPackInBox
+                    ? '查看本盒收获'
+                    : `拆第 ${nextPackNumber ?? packNumber + 1} 包`}
+                </span>
+                <ArrowRight size={15} />
+              </div>
+            </button>
+
+            <div className="rip-next-pack-footer">
+              <span>
+                第 {boxNumber} 盒 · {isFinalPackInBox ? '本盒已完' : `剩 ${remainingPacks} 包`}
+              </span>
+              <button
+                type="button"
+                className="rip-next-pack-link"
+                onClick={onDismissPack}
+              >
+                {isFinalPackInBox ? '本盒战报 →' : '继续拆包 →'}
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     );
