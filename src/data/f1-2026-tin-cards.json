@@ -1,0 +1,3561 @@
+[
+  {
+    "cardNo": 1,
+    "code": "F26-001",
+    "series": "squad",
+    "title": "KIMI ANTONELLI",
+    "subtitle": "#12 · MERCEDES-AMG",
+    "subject": "Kimi Antonelli",
+    "description": "2026 赛季现象级主角！年仅 20 岁的意大利天才单季豪取 10 胜 442 分，成为 F1 史上最年轻世界冠军与 1953 年以来首位意大利车手总冠军。",
+    "photoPath": "/cards-f1-2026/F26-001.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7923%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A7923)_cropped.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Kimi Antonelli at the Melbourne Walk during the 2026 Australian Grand Prix (028A7923) cropped.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.32,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Kimi Antonelli",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "2026 WDC · #12",
+    "jerseyNo": 12,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/kimi-antonelli.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 2,
+    "code": "F26-002",
+    "series": "squad",
+    "title": "GEORGE RUSSELL",
+    "subtitle": "#63 · MERCEDES-AMG",
+    "subject": "George Russell",
+    "description": "梅赛德斯绝对支柱，2026 墨尔本揭幕战先声夺人并以 3 场胜利助三叉星加冕第 9 座车队总冠军。",
+    "photoPath": "/cards-f1-2026/F26-002.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Jen Ross",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:George_Russell,_British_GP_2022_(52381430692)_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:George Russell, British GP 2022 (52381430692) (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.15,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "George Russell",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 63,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/george-russell.svg",
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 3,
+    "code": "F26-003",
+    "series": "squad",
+    "title": "MAX VERSTAPPEN",
+    "subtitle": "#3 · ORACLE RED BULL RACING",
+    "subject": "Max Verstappen",
+    "description": "2026 启用极具标志性的 3 号战车！驾驶红牛福特新规赛车斩获墨西哥城、拉斯维加斯与阿布扎比等 5 站胜利，收获年度亚军。",
+    "photoPath": "/cards-f1-2026/F26-003.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3757_by_Stepro_%28Max_Verstappen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3757_by_Stepro_(Max_Verstappen).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3757 by Stepro (Max Verstappen).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.34,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Max Verstappen",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "2026 GRID · #3",
+    "jerseyNo": 3,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/max-verstappen.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 4,
+    "code": "F26-004",
+    "series": "squad",
+    "title": "ISACK HADJAR",
+    "subtitle": "#6 · ORACLE RED BULL RACING",
+    "subject": "Isack Hadjar",
+    "description": "2026 晋升红牛一队主力，收官战阿布扎比排位赛一鸣惊人夺得杆位，全季积 130 分高居前八。",
+    "photoPath": "/cards-f1-2026/F26-004.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "ZACK",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Isack_Hadjar_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Isack_Hadjar_2025.png",
+      "licenseOrNote": "CC BY 4.0 · File:Isack Hadjar 2025.png"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Isack Hadjar",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 6,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/isack-hadjar.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 5,
+    "code": "F26-005",
+    "series": "squad",
+    "title": "LANDO NORRIS",
+    "subtitle": "#1 · MCLAREN-MERCEDES",
+    "subject": "Lando Norris",
+    "description": "身披冠军 1 号出战 2026 赛季，接连在匈牙利、荷兰与圣保罗雨战狂飙夺魁，拿下年度 3 胜。",
+    "photoPath": "/cards-f1-2026/F26-005.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28Lando_Norris%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(Lando_Norris).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3968 by Stepro (Lando Norris).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.24,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Lando Norris",
+      "McLaren"
+    ],
+    "subsetTag": "DEFENDING #1",
+    "jerseyNo": 1,
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1-2026/lando-norris.svg",
+    "photoPosition": "62% 20%"
+  },
+  {
+    "cardNo": 6,
+    "code": "F26-006",
+    "series": "squad",
+    "title": "OSCAR PIASTRI",
+    "subtitle": "#81 · MCLAREN-MERCEDES",
+    "subject": "Oscar Piastri",
+    "description": "迈凯伦锋线双璧之一，2026 赛季稳健拿下 200 积分并在多站排位赛展现毫秒级爆发力。",
+    "photoPath": "/cards-f1-2026/F26-006.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Oscar_Piastri_(cropped)_(cropped).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2026 Chinese GP - Oscar Piastri (cropped) (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.14,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Oscar Piastri",
+      "McLaren"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 81,
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1-2026/oscar-piastri.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 7,
+    "code": "F26-007",
+    "series": "squad",
+    "title": "LEWIS HAMILTON",
+    "subtitle": "#44 · SCUDERIA FERRARI HP",
+    "subject": "Lewis Hamilton",
+    "description": "2026 身披跃马红袍攻克巴塞罗那西班牙大奖赛夺冠，并刷新个人 105+ 胜历史传奇纪录，成为铁盒最热门核心单卡之一。",
+    "photoPath": "/cards-f1-2026/F26-007.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Ferrari - Lewis Hamilton - Fanzone Stage (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.28,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Lewis Hamilton",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "FERRARI #44",
+    "jerseyNo": 44,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/lewis-hamilton.svg",
+    "photoPosition": "50% 0%"
+  },
+  {
+    "cardNo": 8,
+    "code": "F26-008",
+    "series": "squad",
+    "title": "CHARLES LECLERC",
+    "subtitle": "#16 · SCUDERIA FERRARI HP",
+    "subject": "Charles Leclerc",
+    "description": "2026 英国银石大奖赛燃情捧杯，以 262 分稳固法拉利车队年度第二的核心阵地。",
+    "photoPath": "/cards-f1-2026/F26-008.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Charles_Leclerc_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8637).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Charles Leclerc at the Melbourne Walk during the 2026 Australian Grand Prix (028A8637).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.22,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Charles Leclerc",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 16,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/charles-leclerc.svg",
+    "photoPosition": "60% 20%"
+  },
+  {
+    "cardNo": 9,
+    "code": "F26-009",
+    "series": "squad",
+    "title": "LIAM LAWSON",
+    "subtitle": "#30 · RACING BULLS",
+    "subject": "Liam Lawson",
+    "description": "以红牛二队头号战将身份跑出 91 分的高效表现，率 Racing Bulls 位居车队积分榜第五位。",
+    "photoPath": "/cards-f1-2026/F26-009.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7793%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7793).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Liam Lawson at the Red Bull Fan Zone – Crown Riverwalk, Melbourne (028A7793).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.04,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Liam Lawson",
+      "Racing Bulls"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 30,
+    "signaturePath": "/signatures-f1-2026/liam-lawson.svg",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 10,
+    "code": "F26-010",
+    "series": "squad",
+    "title": "ARVID LINDBLAD",
+    "subtitle": "#41 · RACING BULLS",
+    "subject": "Arvid Lindblad",
+    "description": "2026 唯一头号超级新秀 RC！18 岁英国新生代驾驭 41 号 Racing Bulls 战车登陆 F1，成为本季 Topps NOW 首要 Rookie 追逐卡。",
+    "photoPath": "/cards-f1-2026/F26-010.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7798).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Arvid Lindblad at the Red Bull Fan Zone – Crown Riverwalk, Melbourne (028A7798).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.2,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Arvid Lindblad",
+      "Racing Bulls"
+    ],
+    "subsetTag": "ROOKIE RC",
+    "jerseyNo": 41,
+    "isRookie": true,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/arvid-lindblad.svg",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 11,
+    "code": "F26-011",
+    "series": "squad",
+    "title": "PIERRE GASLY",
+    "subtitle": "#10 · ALPINE F1 TEAM",
+    "subject": "Pierre Gasly",
+    "description": "驾驭换装梅赛德斯动力的 Alpine A526 斩获 54 分，以老道雨战嗅觉频频杀入 Q3。",
+    "photoPath": "/cards-f1-2026/F26-011.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Morio",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pierre_Gasly_2017_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Pierre_Gasly_2017_Malaysia.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Pierre Gasly 2017 Malaysia.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Pierre Gasly",
+      "Alpine"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 10,
+    "signaturePath": "/signatures-f1-2026/pierre-gasly.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 12,
+    "code": "F26-012",
+    "series": "squad",
+    "title": "FRANCO COLAPINTO",
+    "subtitle": "#43 · ALPINE F1 TEAM",
+    "subject": "Franco Colapinto",
+    "description": "阿根廷 43 号人气超新星迎来个人首个完整 F1 主力赛季，与 Gasly 携手驱动 Alpine 重回中游领跑集团。",
+    "photoPath": "/cards-f1-2026/F26-012.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8698)_cropped.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Franco Colapinto at the Melbourne Walk during the 2026 Australian Grand Prix (028A8698) cropped.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Franco Colapinto",
+      "Alpine"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 43,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/franco-colapinto.svg",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 13,
+    "code": "F26-013",
+    "series": "squad",
+    "title": "ESTEBAN OCON",
+    "subtitle": "#31 · HAAS F1 TEAM",
+    "subject": "Esteban Ocon",
+    "description": "领衔哈斯美国军团出战 2026 新规纪元，以长距离稳健节奏守住车队关键积分。",
+    "photoPath": "/cards-f1-2026/F26-013.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Rrtb505050",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg",
+      "licenseOrNote": "CC0 · File:Esteban Ocon 2024 Suzuka (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Esteban Ocon",
+      "Haas F1 Team"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 31,
+    "signaturePath": "/signatures-f1-2026/esteban-ocon.svg",
+    "photoPosition": "35% 20%"
+  },
+  {
+    "cardNo": 14,
+    "code": "F26-014",
+    "series": "squad",
+    "title": "OLIVER BEARMAN",
+    "subtitle": "#87 · HAAS F1 TEAM",
+    "subject": "Oliver Bearman",
+    "description": "87 号哈斯年轻主将越战越勇，在街道赛与湿滑弯道多次奉献极具观赏性的晚刹车超车。",
+    "photoPath": "/cards-f1-2026/F26-014.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Haas - Oliver Bearman - Thursday.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Oliver Bearman",
+      "Haas F1 Team"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 87,
+    "relicStyle": "carbon_weave",
+    "signaturePath": "/signatures-f1-2026/oliver-bearman.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 15,
+    "code": "F26-015",
+    "series": "squad",
+    "title": "NICO HÜLKENBERG",
+    "subtitle": "#27 · AUDI F1 TEAM",
+    "subject": "Nico Hülkenberg",
+    "description": "德国老将披挂四环奥迪厂队战袍出战 2026 元年，在上海、红牛环等多站稳定贡献宝贵厂队积分。",
+    "photoPath": "/cards-f1-2026/F26-015.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/2026_Chinese_GP_-_Nico_Hulkenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Nico_Hulkenberg.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2026 Chinese GP - Nico Hulkenberg.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E10600",
+    "position": "Audi F1 Team",
+    "players": [
+      "Nico Hülkenberg",
+      "Audi F1 Team"
+    ],
+    "subsetTag": "AUDI WORKS",
+    "jerseyNo": 27,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/nico-hulkenberg.svg",
+    "photoPosition": "50% 0%"
+  },
+  {
+    "cardNo": 16,
+    "code": "F26-016",
+    "series": "squad",
+    "title": "GABRIEL BORTOLETO",
+    "subtitle": "#5 · AUDI F1 TEAM",
+    "subject": "Gabriel Bortoleto",
+    "description": "巴西新生代核心随 Sauber 正式蜕变为 Audi F1 厂队二年级主力，单季携手助力奥迪跑出 29 分首年答卷。",
+    "photoPath": "/cards-f1-2026/F26-016.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8581)_cropped.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Gabriel Bortoleto at the Melbourne Walk during the 2026 Australian Grand Prix (028A8581) cropped.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.06,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E10600",
+    "position": "Audi F1 Team",
+    "players": [
+      "Gabriel Bortoleto",
+      "Audi F1 Team"
+    ],
+    "subsetTag": "AUDI WORKS",
+    "jerseyNo": 5,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/gabriel-bortoleto.svg",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 17,
+    "code": "F26-017",
+    "series": "squad",
+    "title": "CARLOS SAINZ",
+    "subtitle": "#55 · WILLIAMS RACING",
+    "subject": "Carlos Sainz",
+    "description": "继续担纲格罗夫蓝军研发大脑，以精准战术呼叫帮助威廉姆斯应对 2026 主动空气动力学变革。",
+    "photoPath": "/cards-f1-2026/F26-017.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Carlos_Sainz_Jr._at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Carlos_Sainz_Jr._at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A7953).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Carlos Sainz Jr. at the Melbourne Walk during the 2026 Australian Grand Prix (028A7953).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Carlos Sainz",
+      "Williams"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 55,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/carlos-sainz.svg",
+    "photoPosition": "71% 20%"
+  },
+  {
+    "cardNo": 18,
+    "code": "F26-018",
+    "series": "squad",
+    "title": "ALEXANDER ALBON",
+    "subtitle": "#23 · WILLIAMS RACING",
+    "subject": "Alexander Albon",
+    "description": "威廉姆斯 23 号核心战将，在直道尾流缠斗中展现极致的低阻极速控制能力。",
+    "photoPath": "/cards-f1-2026/F26-018.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JazzyJoeyD",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Williams_Racing_2024_%28Alexander_Albon%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Williams_Racing_2024_(Alexander_Albon).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Williams Racing 2024 (Alexander Albon).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Alexander Albon",
+      "Williams"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 23,
+    "signaturePath": "/signatures-f1-2026/alexander-albon.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 19,
+    "code": "F26-019",
+    "series": "squad",
+    "title": "FERNANDO ALONSO",
+    "subtitle": "#14 · ASTON MARTIN HONDA",
+    "subject": "Fernando Alonso",
+    "description": "2026 迎回本田动力与全新规则，45 岁「头哥」依旧在银石与墨尔本贡献大师级防守线路。",
+    "photoPath": "/cards-f1-2026/F26-019.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/2026_Chinese_GP_-_Fernando_Alonso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Fernando_Alonso.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2026 Chinese GP - Fernando Alonso.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Fernando Alonso",
+      "Aston Martin"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 14,
+    "relicStyle": "suit_teal",
+    "signaturePath": "/signatures-f1-2026/fernando-alonso.svg",
+    "photoPosition": "96% 20%"
+  },
+  {
+    "cardNo": 20,
+    "code": "F26-020",
+    "series": "squad",
+    "title": "LANCE STROLL",
+    "subtitle": "#18 · ASTON MARTIN HONDA",
+    "subject": "Lance Stroll",
+    "description": "阿斯顿马丁·本田 18 号车手，2026 艰难起步期不断为 AMR26 收集宝贵长距离动力单元数据。",
+    "photoPath": "/cards-f1-2026/F26-020.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Aston Martin - Lance Stroll - Fanzone Stage.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.92,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Lance Stroll",
+      "Aston Martin"
+    ],
+    "subsetTag": "2026 GRID",
+    "jerseyNo": 18,
+    "signaturePath": "/signatures-f1-2026/lance-stroll.svg",
+    "photoPosition": "4% 20%"
+  },
+  {
+    "cardNo": 21,
+    "code": "F26-021",
+    "series": "squad",
+    "title": "SERGIO PÉREZ",
+    "subtitle": "#11 · CADILLAC F1 TEAM",
+    "subject": "Sergio Pérez",
+    "description": "2026 重磅复出！携手凯迪拉克第 11 支全新 F1 车队亮相围场，美洲人气天王让 11 号再次点燃赛道看台。",
+    "photoPath": "/cards-f1-2026/F26-021.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Marc Alvarado",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2019_Formula_One_tests_Barcelona%2C_P%C3%A9rez_%2847200017422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_P%C3%A9rez_(47200017422).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:2019 Formula One tests Barcelona, Pérez (47200017422).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.06,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#C8A24A",
+    "position": "Cadillac F1 Team",
+    "players": [
+      "Sergio Pérez",
+      "Cadillac F1 Team"
+    ],
+    "subsetTag": "CADILLAC #11",
+    "jerseyNo": 11,
+    "relicStyle": "suit_gold",
+    "signaturePath": "/signatures-f1-2026/sergio-perez.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 22,
+    "code": "F26-022",
+    "series": "squad",
+    "title": "VALTTERI BOTTAS",
+    "subtitle": "#77 · CADILLAC F1 TEAM",
+    "subject": "Valtteri Bottas",
+    "description": "十冠分站得主出任凯迪拉克元老主力，以丰富的顶级豪门调校履历带领新车队完成 2026 处子赛季。",
+    "photoPath": "/cards-f1-2026/F26-022.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Valtteri_Bottas_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Valtteri_Bottas_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8008).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Valtteri Bottas at the Melbourne Walk during the 2026 Australian Grand Prix (028A8008).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.04,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#C8A24A",
+    "position": "Cadillac F1 Team",
+    "players": [
+      "Valtteri Bottas",
+      "Cadillac F1 Team"
+    ],
+    "subsetTag": "CADILLAC #77",
+    "jerseyNo": 77,
+    "relicStyle": "suit_gold",
+    "signaturePath": "/signatures-f1-2026/valtteri-bottas.svg",
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 23,
+    "code": "F26-023",
+    "series": "moments",
+    "title": "墨尔本新规揭幕战封王",
+    "subtitle": "R01 · AUSTRALIAN GP · RUSSELL",
+    "subject": "George Russell Australia",
+    "description": "Topps NOW 首站高光：阿尔伯特公园全新主动空力首秀，拉塞尔强势 Pole-to-Win 率先登顶。",
+    "photoPath": "/cards-f1-2026/F26-023.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Podium_celebration_at_the_2026_Australian_Grand_Prix_%28028A8796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Podium_celebration_at_the_2026_Australian_Grand_Prix_(028A8796).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Podium celebration at the 2026 Australian Grand Prix (028A8796).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "George Russell Australia",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R01",
+    "signaturePath": "/signatures-f1-2026/george-russell-australia.svg",
+    "matchMeta": {
+      "date": "2026-03-08",
+      "competition": "2026 F1 Australian Grand Prix",
+      "opponent": "Albert Park · Melbourne",
+      "score": "Pole + P1 · Mercedes",
+      "event": "新规揭幕战乔治·拉塞尔杆位发车一举夺魁，为梅赛德斯开启统治级一年。"
+    },
+    "photoPosition": "63% 20%"
+  },
+  {
+    "cardNo": 24,
+    "code": "F26-024",
+    "series": "moments",
+    "title": "上赛道安东内利首胜传奇",
+    "subtitle": "R02 · CHINESE GP · ANTONELLI",
+    "subject": "Kimi Antonelli China",
+    "description": "Topps NOW 首胜里程碑：安东内利在上海打破冠军窗户纸，正式接管 2026 年度积分榜头名。",
+    "photoPath": "/cards-f1-2026/F26-024.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Kuyper",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Kimi Antonelli at the 2025 US Grand Prix in Austin, TX (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Kimi Antonelli China",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R02",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/kimi-antonelli-china.svg",
+    "matchMeta": {
+      "date": "2026-03-15",
+      "competition": "2026 F1 Chinese Grand Prix",
+      "opponent": "Shanghai International Circuit",
+      "score": "Maiden F1 Victory · Mercedes",
+      "event": "上海国际赛车场螺旋弯极限超车，Kimi Antonelli 捧起职业生涯首座分站冠军奖杯。"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 25,
+    "code": "F26-025",
+    "series": "moments",
+    "title": "铃鹿 S 弯三叉星背靠背",
+    "subtitle": "R03 · JAPANESE GP · SUZUKA",
+    "subject": "Suzuka Back-to-Back",
+    "description": "Topps NOW 分站速递：樱花季铃鹿 8 字赛道，W17 高速弯道贴地飞行横扫亚太背靠背。",
+    "photoPath": "/cards-f1-2026/F26-025.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/2025_Japan_GP_-_Mercedes_-_George_Russell_-_FP3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Mercedes_-_George_Russell_-_FP3.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Mercedes - George Russell - FP3.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Suzuka Back-to-Back",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R03",
+    "matchMeta": {
+      "date": "2026-03-29",
+      "competition": "2026 F1 Japanese Grand Prix",
+      "opponent": "Suzuka International Racing Course",
+      "score": "Back-to-Back Win · W17",
+      "event": "安东内利在高速 S 弯连续刷新紫段，梅奔连下前三站。"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 26,
+    "code": "F26-026",
+    "series": "moments",
+    "title": "迈阿密硬石夜战杆位封神",
+    "subtitle": "R04 · MIAMI GP · HARD ROCK",
+    "subject": "Miami Grand Prix",
+    "description": "Topps NOW 热浪时刻：佛罗里达棕榈树影下上演杆位致胜帽子戏法。",
+    "photoPath": "/cards-f1-2026/F26-026.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Bassfish22",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/2022_Miami_Grand_Prix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2022_Miami_Grand_Prix.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2022 Miami Grand Prix.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.98,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Miami Grand Prix",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R04",
+    "signaturePath": "/signatures-f1-2026/miami-grand-prix.svg",
+    "matchMeta": {
+      "date": "2026-05-03",
+      "competition": "2026 F1 Miami Grand Prix",
+      "opponent": "Miami International Autodrome",
+      "score": "Pole + P1 · Three-Peat",
+      "event": "迈阿密高温柏油赛道拿下杆位并豪取三连胜，冠军势头无人能挡。"
+    },
+    "photoPosition": "53% 20%"
+  },
+  {
+    "cardNo": 27,
+    "code": "F26-027",
+    "series": "moments",
+    "title": "蒙特利尔冠军墙极速狂飙",
+    "subtitle": "R05 · CANADIAN GP · MONTREAL",
+    "subject": "Canadian Grand Prix 2026",
+    "description": "Topps NOW 枫叶之夜：贴着冠军墙全油门切出最后一弯，节奏紧凑到窒息。",
+    "photoPath": "/cards-f1-2026/F26-027.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JoRgE-1987",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Formula_1_Grand_Prix_du_Canada_2026_-_Franco_Colapinto_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Formula_1_Grand_Prix_du_Canada_2026_-_Franco_Colapinto_01.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:Formula 1 Grand Prix du Canada 2026 - Franco Colapinto 01.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Canadian Grand Prix 2026",
+      "Alpine"
+    ],
+    "subsetTag": "NOW · R05",
+    "matchMeta": {
+      "date": "2026-05-24",
+      "competition": "2026 F1 Canadian Grand Prix",
+      "opponent": "Circuit Gilles-Villeneuve",
+      "score": "4th Straight · Antonelli",
+      "event": "圣母岛赛道高频路肩博弈，安东内利四连胜追平前辈纪录。"
+    },
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 28,
+    "code": "F26-028",
+    "series": "moments",
+    "title": "摩纳哥王冠杆位登顶",
+    "subtitle": "R06 · MONACO GP · MONTE CARLO",
+    "subject": "Monaco Grand Prix 2026",
+    "description": "Topps NOW 王冠明珠：地中海公国街道极速穿梭，解锁每个车手梦寐以求的摩纳哥冠军。",
+    "photoPath": "/cards-f1-2026/F26-028.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Andrew Locking",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamilton_-_2016_Monaco_GP_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Hamilton_-_2016_Monaco_GP_02.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Hamilton - 2016 Monaco GP 02.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.1,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Monaco Grand Prix 2026",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R06",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/monaco-grand-prix-2026.svg",
+    "matchMeta": {
+      "date": "2026-06-07",
+      "competition": "2026 F1 Monaco Grand Prix",
+      "opponent": "Circuit de Monaco",
+      "score": "Pole + P1 · 5 In A Row",
+      "event": "在容错率不足一毫米的蒙特卡洛夺下杆位正赛双料桂冠，完成五连胜壮举。"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 29,
+    "code": "F26-029",
+    "series": "moments",
+    "title": "巴塞罗那汉密尔顿红衣夺魁",
+    "subtitle": "R07 · SPANISH GP · HAMILTON #44",
+    "subject": "Lewis Hamilton Ferrari Win",
+    "description": "Topps NOW 年度必收瞬间：七冠王身穿法拉利猩红战袍登顶巴塞罗那，跃马红潮沸腾全场！",
+    "photoPath": "/cards-f1-2026/F26-029.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/2026_Singapore_GP_-_Ferrari_-_Lewis_Hamilton_-_Sprint_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Ferrari_-_Lewis_Hamilton_-_Sprint_Race.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2026 Singapore GP - Ferrari - Lewis Hamilton - Sprint Race.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.22,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Lewis Hamilton Ferrari Win",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "NOW · R07",
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/lewis-hamilton-ferrari-win.svg",
+    "matchMeta": {
+      "date": "2026-06-14",
+      "competition": "2026 F1 Spanish Grand Prix",
+      "opponent": "Circuit de Barcelona-Catalunya",
+      "score": "P1 · Scuderia Ferrari Victory",
+      "event": "Lewis Hamilton 驾驶法拉利战车称雄加泰罗尼亚赛道，终结银箭连胜！"
+    },
+    "photoPosition": "44% 20%"
+  },
+  {
+    "cardNo": 30,
+    "code": "F26-030",
+    "series": "moments",
+    "title": "施皮尔贝格拉塞尔 Pole-to-Win",
+    "subtitle": "R08 · AUSTRIAN GP · RED BULL RING",
+    "subject": "George Russell Austria 2026",
+    "description": "Topps NOW 施蒂利亚高光：红牛环 10 弯短赛道全油门冲线，拉塞尔斩获赛季第二胜。",
+    "photoPath": "/cards-f1-2026/F26-030.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/FIA_F1_Austria_2026_Nr._63_Russell_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._63_Russell_(2).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2026 Nr. 63 Russell (2).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "George Russell Austria 2026",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R08",
+    "matchMeta": {
+      "date": "2026-06-28",
+      "competition": "2026 F1 Austrian Grand Prix",
+      "opponent": "Red Bull Ring · Spielberg",
+      "score": "Pole + Win · #63",
+      "event": "奥地利阿尔卑斯山谷狂飙，63 号梅奔精准防守 DRS 超车攻势笑傲红牛环。"
+    },
+    "photoPosition": "43% 20%"
+  },
+  {
+    "cardNo": 31,
+    "code": "F26-031",
+    "series": "moments",
+    "title": "银石雨晴变幻勒克莱尔问鼎",
+    "subtitle": "R09 · BRITISH GP · SILVERSTONE",
+    "subject": "Charles Leclerc Silverstone 2026",
+    "description": "Topps NOW 银石奇迹：在数十万车迷欢呼中，SF-26 驰骋历史发源地收获酣畅分站冠军。",
+    "photoPath": "/cards-f1-2026/F26-031.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "fuji.tim",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ferrari%27s_Charles_Leclerc_battles_for_the_podium_with_Mercedes%27_Lewis_Hamilton_at_the_2022_British_Grand_Prix_at_Silverstone._%2852196620083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Ferrari%27s_Charles_Leclerc_battles_for_the_podium_with_Mercedes%27_Lewis_Hamilton_at_the_2022_British_Grand_Prix_at_Silverstone._(52196620083).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Ferrari's Charles Leclerc battles for the podium with Mercedes' Lewis Hamilton at the 2022 British Grand Prix at Silverstone. (52196620083).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.14,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Charles Leclerc Silverstone 2026",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "NOW · R09",
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/charles-leclerc-silverstone-2026.svg",
+    "matchMeta": {
+      "date": "2026-07-05",
+      "competition": "2026 F1 British Grand Prix",
+      "opponent": "Silverstone Circuit",
+      "score": "P1 · Leclerc Ferrari",
+      "event": "夏尔·勒克莱尔在马格茨-贝克茨高速连弯果断晚刹车完成决胜超越，拿下银石冠军！"
+    },
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 32,
+    "code": "F26-032",
+    "series": "moments",
+    "title": "斯帕凯默尔直道强攻致胜",
+    "subtitle": "R10 · BELGIAN GP · SPA",
+    "subject": "Antonelli Spa 2026",
+    "description": "Topps NOW 斯帕狂飙：12 号银箭全速冲破红水弯水雾，收下夏休前重磅一胜。",
+    "photoPath": "/cards-f1-2026/F26-032.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/FIA_F1_Austria_2026_Nr._12_Antonelli_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_(4).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2026 Nr. 12 Antonelli (4).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.04,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Antonelli Spa 2026",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R10",
+    "signaturePath": "/signatures-f1-2026/antonelli-spa-2026.svg",
+    "matchMeta": {
+      "date": "2026-07-19",
+      "competition": "2026 F1 Belgian Grand Prix",
+      "opponent": "Circuit de Spa-Francorchamps",
+      "score": "P1 · Antonelli 6th Win",
+      "event": "安东内利利用主动开启尾翼一口气吸进尾流超车，阿登森林再取大捷。"
+    },
+    "photoPosition": "34% 20%"
+  },
+  {
+    "cardNo": 33,
+    "code": "F26-033",
+    "series": "moments",
+    "title": "亨格罗宁 1 号诺里斯完美反击",
+    "subtitle": "R11 · HUNGARIAN GP · BUDAPEST",
+    "subject": "Lando Norris Hungary 2026",
+    "description": "Topps NOW 卫冕反击：木瓜橙 MCL40 在多弯狭窄赛道展现恐怖下压力。",
+    "photoPath": "/cards-f1-2026/F26-033.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/2026_Singapore_GP_-_McLaren_-_Lando_Norris_-_Sprint_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_McLaren_-_Lando_Norris_-_Sprint_Race.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2026 Singapore GP - McLaren - Lando Norris - Sprint Race.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Lando Norris Hungary 2026",
+      "McLaren"
+    ],
+    "subsetTag": "NOW · R11",
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1-2026/lando-norris-hungary-2026.svg",
+    "matchMeta": {
+      "date": "2026-07-26",
+      "competition": "2026 F1 Hungarian Grand Prix",
+      "opponent": "Hungaroring",
+      "score": "P1 · Norris Season First",
+      "event": "布达佩斯高温消耗战，诺里斯凭借神级 Undercut 策略赢下个人 2026 首胜。"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 34,
+    "code": "F26-034",
+    "series": "moments",
+    "title": "赞德沃特荷兰海岸连庄夺冠",
+    "subtitle": "R12 · DUTCH GP · ZANDVOORT",
+    "subject": "Norris Dutch GP 2026",
+    "description": "Topps NOW 北海橙潮：沙丘与海风之间，迈凯伦夏季后段强势复苏。",
+    "photoPath": "/cards-f1-2026/F26-034.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2025_Japan_GP_-_McLaren_-_Lando_Norris_-_FP1_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_McLaren_-_Lando_Norris_-_FP1_(2).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - McLaren - Lando Norris - FP1 (2).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Norris Dutch GP 2026",
+      "McLaren"
+    ],
+    "subsetTag": "NOW · R12",
+    "matchMeta": {
+      "date": "2026-08-23",
+      "competition": "2026 F1 Dutch Grand Prix",
+      "opponent": "Circuit Zandvoort",
+      "score": "Back-to-Back · McLaren",
+      "event": "倾斜 18 度大倾角末弯呼啸而过，诺里斯背靠背再夺北海沿岸冠军。"
+    },
+    "photoPosition": "36% 20%"
+  },
+  {
+    "cardNo": 35,
+    "code": "F26-035",
+    "series": "moments",
+    "title": "蒙扎速度殿堂主胜圆梦",
+    "subtitle": "R13 · ITALIAN GP · MONZA",
+    "subject": "Antonelli Monza Victory",
+    "description": "Topps NOW 赛季名画：身背三色国旗期盼的安东内利飞驰过抛物线弯，蒙扎大看台山呼海啸！",
+    "photoPath": "/cards-f1-2026/F26-035.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Antonelli_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Antonelli_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Antonelli Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.24,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Antonelli Monza Victory",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R13",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/antonelli-monza-victory.svg",
+    "matchMeta": {
+      "date": "2026-09-06",
+      "competition": "2026 F1 Italian Grand Prix",
+      "opponent": "Autodromo Nazionale Monza",
+      "score": "Home P1 · Italian Hero",
+      "event": "整个意大利陷入沸腾！安东内利在家乡蒙扎赢下职业生涯最动人的主场桂冠。"
+    },
+    "photoPosition": "53% 20%"
+  },
+  {
+    "cardNo": 36,
+    "code": "F26-036",
+    "series": "moments",
+    "title": "巴库古城直道极速博弈",
+    "subtitle": "R15 · AZERBAIJAN GP · BAKU",
+    "subject": "Baku Street Race 2026",
+    "description": "Topps NOW 里海风城：古老城墙与 350 km/h 极速尾流的极致视觉碰撞。",
+    "photoPath": "/cards-f1-2026/F26-036.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Press Service of the President of the Republic of Azerbaijan",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Formula_1_2026_Azerbaijan_Grand_Prix_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Formula_1_2026_Azerbaijan_Grand_Prix_1.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:Formula 1 2026 Azerbaijan Grand Prix 1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Baku Street Race 2026",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R15",
+    "matchMeta": {
+      "date": "2026-09-26",
+      "competition": "2026 F1 Azerbaijan Grand Prix",
+      "opponent": "Baku City Circuit",
+      "score": "P1 · Russell 3rd Win",
+      "event": "穿越狭长城堡弯后 2.2 公里大直道绝杀，拉塞尔揽下年度第 3 胜。"
+    },
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 37,
+    "code": "F26-037",
+    "series": "moments",
+    "title": "红牛绝地反击三连胜追击",
+    "subtitle": "VERSTAPPEN RB22 COUNTERATTACK",
+    "subject": "Verstappen RB22 Charge",
+    "description": "Topps NOW 硬汉时刻：即便积分落后，四冠王依旧把每一寸路肩压榨至极限。",
+    "photoPath": "/cards-f1-2026/F26-037.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/F1_2026%2C_Red_Bull_Racing%2C_Red_Bull_RB22%2C_Max_Verstappen%2C_Spa_Francorchamps_%2855425736764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Red_Bull_Racing,_Red_Bull_RB22,_Max_Verstappen,_Spa_Francorchamps_(55425736764).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Red Bull Racing, Red Bull RB22, Max Verstappen, Spa Francorchamps (55425736764).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.16,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Verstappen RB22 Charge",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "NOW · R18",
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/verstappen-rb22-charge.svg",
+    "matchMeta": {
+      "date": "2026-10-25",
+      "competition": "2026 Late Season · Austin–Las Vegas",
+      "opponent": "Red Bull Ford Powertrains",
+      "score": "5 Season Wins · #3 RB22",
+      "event": "季末美洲站接连爆发，3 号红牛战车多次贴墙刷出紫段惊艳全场。"
+    },
+    "photoPosition": "33% 20%"
+  },
+  {
+    "cardNo": 38,
+    "code": "F26-038",
+    "series": "moments",
+    "title": "墨西哥城加冕最年轻总冠军",
+    "subtitle": "R19 · MEXICO CITY · TITLE CLINCHED",
+    "subject": "Antonelli Clinches 2026 Title",
+    "description": "Topps NOW 封神一战：罗德里格斯兄弟赛道体育场看台前，F1 新王朝正式宣告诞生。",
+    "photoPath": "/cards-f1-2026/F26-038.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/FIA_F1_Austria_2026_Nr._12_Antonelli_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_(3).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2026 Nr. 12 Antonelli (3).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.28,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Antonelli Clinches 2026 Title",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "NOW · R19",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/antonelli-clinches-2026-title.svg",
+    "matchMeta": {
+      "date": "2026-11-01",
+      "competition": "2026 F1 Mexico City Grand Prix",
+      "opponent": "Autódromo Hermanos Rodríguez",
+      "score": "WDC Clinched 4 Rounds Early!",
+      "event": "Verstappen 拿下单站胜利，但 Antonelli 提前四站正式锁定 2026 年世界车手总冠军！"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 39,
+    "code": "F26-039",
+    "series": "moments",
+    "title": "拉斯维加斯霓虹直道逆转胜",
+    "subtitle": "R21 · LAS VEGAS GP · VERSTAPPEN",
+    "subject": "Verstappen Las Vegas 2026",
+    "description": "Topps NOW 不夜城大战：霓虹光斑掠过碳纤维鼻锥，拉斯维加斯的纯粹视觉盛宴。",
+    "photoPath": "/cards-f1-2026/F26-039.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Nascar9919",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday%2C_November_23%2C_Orbi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday,_November_23,_Orbi.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2024 Las Vegas Grand Prix at the Sphere - Saturday, November 23, Orbi.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Verstappen Las Vegas 2026",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "NOW · R21",
+    "signaturePath": "/signatures-f1-2026/verstappen-las-vegas-2026.svg",
+    "matchMeta": {
+      "date": "2026-11-21",
+      "competition": "2026 F1 Las Vegas Grand Prix",
+      "opponent": "Las Vegas Strip Circuit",
+      "score": "Pole + P1 · Under Neon Lights",
+      "event": "赌城大道深夜低温极速厮杀，维斯塔潘在 Sphere 巨幕映照下夺下个人第 4 胜。"
+    },
+    "photoPosition": "28% 20%"
+  },
+  {
+    "cardNo": 40,
+    "code": "F26-040",
+    "series": "moments",
+    "title": "亚斯码头夜幕收官与哈贾尔首杆",
+    "subtitle": "R23 · ABU DHABI FINALE · HADJAR & MAX",
+    "subject": "Abu Dhabi Finale 2026",
+    "description": "Topps NOW 收官终章：红牛双星在阿布扎比华灯夜色中包揽杆位与胜利，相约明年再战。",
+    "photoPath": "/cards-f1-2026/F26-040.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JiteshJagadish",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Yas_Marina_circuit_by_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Yas_Marina_circuit_by_night.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Yas Marina circuit by night.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.1,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Abu Dhabi Finale 2026",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "NOW · R23",
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/abu-dhabi-finale-2026.svg",
+    "matchMeta": {
+      "date": "2026-12-06",
+      "competition": "2026 F1 Abu Dhabi Grand Prix",
+      "opponent": "Yas Marina Circuit",
+      "score": "Hadjar Pole · Max P1 Finale",
+      "event": "新星 Isack Hadjar 排位摘得 F1 生涯首个杆位，Max Verstappen 正赛捧杯画下 2026 句点。"
+    },
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 41,
+    "code": "F26-041",
+    "series": "duos_team",
+    "title": "MERCEDES-AMG W17",
+    "subtitle": "9× CONSTRUCTORS' CHAMPIONS · 736 PTS",
+    "subject": "Mercedes-AMG W17 Car",
+    "description": "Topps 铁盒 Shakedown 王牌战车！2026 新规绝对统治者 W17，搭载划时代新动力单元豪取 13 胜 736 分。",
+    "photoPath": "/cards-f1-2026/F26-041.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/2026_Chinese_GP_-_Mercedes_-_W17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_W17.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2026 Chinese GP - Mercedes - W17.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.2,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Mercedes-AMG W17 Car",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "SHAKEDOWN · W17",
+    "relicStyle": "suit_silver",
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 42,
+    "code": "F26-042",
+    "series": "duos_team",
+    "title": "SCUDERIA FERRARI SF-26",
+    "subtitle": "MARANELLO · P2 CONSTRUCTORS 545 PTS",
+    "subject": "Scuderia Ferrari SF-26",
+    "description": "Topps 铁盒 Shakedown 跃马红战车：由 Hamilton 与 Leclerc 联手砍下 545 分勇夺车队亚军。",
+    "photoPath": "/cards-f1-2026/F26-042.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/F1_2026%2C_Ferrari_F1_Team%2C_Ferrari_SF-26%2C_Charles_Leclerc%2C_Spa_Francorchamps_%2855425736109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Ferrari_F1_Team,_Ferrari_SF-26,_Charles_Leclerc,_Spa_Francorchamps_(55425736109).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Ferrari F1 Team, Ferrari SF-26, Charles Leclerc, Spa Francorchamps (55425736109).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.16,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Scuderia Ferrari SF-26",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "SHAKEDOWN · SF-26",
+    "relicStyle": "suit_red",
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 43,
+    "code": "F26-043",
+    "series": "duos_team",
+    "title": "ORACLE RED BULL RB22",
+    "subtitle": "RED BULL FORD · 485 PTS",
+    "subject": "Red Bull Racing RB22",
+    "description": "首款搭载红牛福特自研动力单元的 2026 战车 RB22，全季抢下 5 胜并实现最后时刻绝地追分。",
+    "photoPath": "/cards-f1-2026/F26-043.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2026_Singapore_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Red_Bull_-_Max_Verstappen_-_Sprint_Race.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2026 Singapore GP - Red Bull - Max Verstappen - Sprint Race.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.14,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Red Bull Racing RB22",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "SHAKEDOWN · RB22",
+    "relicStyle": "suit_blue",
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 44,
+    "code": "F26-044",
+    "series": "duos_team",
+    "title": "MCLAREN MCL40",
+    "subtitle": "WOKING · PAPAYA CHARGER 484 PTS",
+    "subject": "McLaren MCL40",
+    "description": "仅仅以 1 分微弱分差惜居车队第四，木瓜橙 MCL40 在中高速弯道的机械抓地力堪称教科书。",
+    "photoPath": "/cards-f1-2026/F26-044.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_Qualifying.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2026 Chinese GP - McLaren - Lando Norris - Qualifying.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "McLaren MCL40",
+      "McLaren"
+    ],
+    "subsetTag": "SHAKEDOWN · MCL40",
+    "relicStyle": "suit_papaya",
+    "photoPosition": "53% 20%"
+  },
+  {
+    "cardNo": 45,
+    "code": "F26-045",
+    "series": "duos_team",
+    "title": "RACING BULLS VCARB 03",
+    "subtitle": "FAENZA · P5 CONSTRUCTORS 116 PTS",
+    "subject": "Racing Bulls VCARB 03",
+    "description": "法恩扎黑马车队化身 2026 中游第一集团领袖！Lawson 与新秀 Lindblad 驾驶 VCARB 03 狂砍 116 分。",
+    "photoPath": "/cards-f1-2026/F26-045.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2026_Singapore_GP_-_Racing_Bulls_-_Arvid_Lindblad_-_Sprint_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Racing_Bulls_-_Arvid_Lindblad_-_Sprint_Race.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2026 Singapore GP - Racing Bulls - Arvid Lindblad - Sprint Race.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Racing Bulls VCARB 03",
+      "Racing Bulls"
+    ],
+    "subsetTag": "SHAKEDOWN · VCARB",
+    "relicStyle": "suit_blue",
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 46,
+    "code": "F26-046",
+    "series": "duos_team",
+    "title": "ALPINE A526",
+    "subtitle": "ENSTONE · MERCEDES POWERED 89 PTS",
+    "subject": "Alpine A526",
+    "description": "恩斯通开启全新梅赛德斯客户引擎时代的里程碑赛车 A526，高直道尾速让 Alpine 稳取 89 分。",
+    "photoPath": "/cards-f1-2026/F26-046.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/F1_2026%2C_Alpine_F1_Team%2C_Alpine_A526%2C_Pierre_Gasly%2C_Spa_Francorchamps_%2855425960465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Alpine_F1_Team,_Alpine_A526,_Pierre_Gasly,_Spa_Francorchamps_(55425960465).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Alpine F1 Team, Alpine A526, Pierre Gasly, Spa Francorchamps (55425960465).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Alpine A526",
+      "Alpine"
+    ],
+    "subsetTag": "SHAKEDOWN · A526",
+    "relicStyle": "suit_blue",
+    "photoPosition": "30% 20%"
+  },
+  {
+    "cardNo": 47,
+    "code": "F26-047",
+    "series": "duos_team",
+    "title": "TGR HAAS VF-26",
+    "subtitle": "KANNAPOLIS · FERRARI POWERED 32 PTS",
+    "subject": "Haas VF-26",
+    "description": "印有 Toyota Gazoo Racing 涂装的哈斯 VF-26，红黑白涂装在阳光赛道下格外犀利。",
+    "photoPath": "/cards-f1-2026/F26-047.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/F1_2026%2C_TGR_Haas_F1_Team%2C_Haas_VF-26%2C_Oliver_Bearman%2C_Spa_Francorchamps_%2855425959105%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_TGR_Haas_F1_Team,_Haas_VF-26,_Oliver_Bearman,_Spa_Francorchamps_(55425959105).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, TGR Haas F1 Team, Haas VF-26, Oliver Bearman, Spa Francorchamps (55425959105).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.94,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Haas VF-26",
+      "Haas F1 Team"
+    ],
+    "subsetTag": "SHAKEDOWN · VF-26",
+    "relicStyle": "carbon_weave",
+    "photoPosition": "45% 20%"
+  },
+  {
+    "cardNo": 48,
+    "code": "F26-048",
+    "series": "duos_team",
+    "title": "AUDI R26 WORKS",
+    "subtitle": "FOUR RINGS F1 DEBUT · 29 PTS",
+    "subject": "Audi R26 F1 Car",
+    "description": "银黑钛红涂装震撼 F1！德国四环奥迪完全厂商队首秀之作 R26，携 Hülkenberg 与 Bortoleto 砍下 29 分。",
+    "photoPath": "/cards-f1-2026/F26-048.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/F1_2026%2C_Audi_F1_Team%2C_Audi_R26%2C_Nico_H%C3%BClkenberg%2C_Spa_Francorchamps_%2855425960870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Audi_F1_Team,_Audi_R26,_Nico_H%C3%BClkenberg,_Spa_Francorchamps_(55425960870).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Audi F1 Team, Audi R26, Nico Hülkenberg, Spa Francorchamps (55425960870).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E10600",
+    "position": "Audi F1 Team",
+    "players": [
+      "Audi R26 F1 Car",
+      "Audi F1 Team"
+    ],
+    "subsetTag": "AUDI DEBUT · R26",
+    "relicStyle": "suit_silver",
+    "photoPosition": "54% 20%"
+  },
+  {
+    "cardNo": 49,
+    "code": "F26-049",
+    "series": "duos_team",
+    "title": "WILLIAMS FW48",
+    "subtitle": "GROVE HERITAGE · 16 PTS",
+    "subject": "Williams FW48",
+    "description": "深海宝蓝 FW48 传承英国老牌豪门空气动力学风骨，Sainz 与 Albon 联袂驱动。",
+    "photoPath": "/cards-f1-2026/F26-049.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/F1_2026%2C_Williams_F1_Team%2C_Willams_FW48%2C_Alexander_Albon%2C_Spa_Francorchamps_%2855425959465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Williams_F1_Team,_Willams_FW48,_Alexander_Albon,_Spa_Francorchamps_(55425959465).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Williams F1 Team, Willams FW48, Alexander Albon, Spa Francorchamps (55425959465).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.94,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Williams FW48",
+      "Williams"
+    ],
+    "subsetTag": "SHAKEDOWN · FW48",
+    "relicStyle": "suit_blue",
+    "photoPosition": "42% 20%"
+  },
+  {
+    "cardNo": 50,
+    "code": "F26-050",
+    "series": "duos_team",
+    "title": "ASTON MARTIN AMR26",
+    "subtitle": "SILVERSTONE HONDA ERA · 7 PTS",
+    "subject": "Aston Martin AMR26",
+    "description": "纽维架构理念注入与本田厂队重启之年，墨绿 AMR26 在艰难磨合期依旧展现雕塑般侧箱设计。",
+    "photoPath": "/cards-f1-2026/F26-050.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Der Alf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/F1_2026%2C_Aston_Martin_F1_Team%2C_Aston_Martin_AMR26%2C_Fernando_Alonso%2C_Spa_Francorchamps_%2855425688703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F1_2026,_Aston_Martin_F1_Team,_Aston_Martin_AMR26,_Fernando_Alonso,_Spa_Francorchamps_(55425688703).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:F1 2026, Aston Martin F1 Team, Aston Martin AMR26, Fernando Alonso, Spa Francorchamps (55425688703).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.92,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Aston Martin AMR26",
+      "Aston Martin"
+    ],
+    "subsetTag": "SHAKEDOWN · AMR26",
+    "relicStyle": "suit_teal",
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 51,
+    "code": "F26-051",
+    "series": "duos_team",
+    "title": "CADILLAC MAC-26",
+    "subtitle": "11TH F1 TEAM · HISTORIC DEBUT",
+    "subject": "Cadillac MAC-26",
+    "description": "自 2016 年以来 F1 发车格首次扩军至 11 队 22 车！凯迪拉克 MAC-26 搭载法拉利引擎正式开启美国豪华品牌 F1 征程。",
+    "photoPath": "/cards-f1-2026/F26-051.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/FIA_F1_Austria_2026_Nr._11_Perez_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._11_Perez_(4).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2026 Nr. 11 Perez (4).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.15,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#C8A24A",
+    "position": "Cadillac F1 Team",
+    "players": [
+      "Cadillac MAC-26",
+      "Cadillac F1 Team"
+    ],
+    "subsetTag": "CADILLAC DEBUT",
+    "relicStyle": "suit_gold",
+    "photoPosition": "31% 20%"
+  },
+  {
+    "cardNo": 52,
+    "code": "F26-052",
+    "series": "legends",
+    "title": "AYRTON SENNA",
+    "subtitle": "1984–1994 · 3× WORLD CHAMPION",
+    "subject": "Ayrton Senna",
+    "description": "Topps 铁盒永久图腾级 Legend！黄绿头盔雨神塞纳，2026 世锦赛最稀有的 1/1 Foilfractor 追逐档核心。",
+    "photoPath": "/cards-f1-2026/F26-052.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "madagascarica from Verneuil Grand, France",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ayrton_Senna_1989_Belgian_GP_podium_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_1989_Belgian_GP_podium_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Ayrton Senna 1989 Belgian GP podium (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Ayrton Senna",
+      "McLaren"
+    ],
+    "subsetTag": "ICONS · #12",
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1-2026/ayrton-senna.svg",
+    "legendMeta": {
+      "era": "1984–1994",
+      "appearances": "161 GP",
+      "goals": "41 Wins · 65 Poles",
+      "honors": "3× World Champion"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 53,
+    "code": "F26-053",
+    "series": "legends",
+    "title": "MICHAEL SCHUMACHER",
+    "subtitle": "1991–2012 · 7× WORLD CHAMPION",
+    "subject": "Michael Schumacher",
+    "description": "「车王」舒马赫建立法拉利五连冠王朝，汉密尔顿转战跃马并再度夺胜的 2026 让车王传奇更添回响。",
+    "photoPath": "/cards-f1-2026/F26-053.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Original:  Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work:  F1fans, FMSky",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Michael Schumacher, September 2005.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Michael Schumacher",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "ICONS · 7× WDC",
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/michael-schumacher.svg",
+    "legendMeta": {
+      "era": "1991–2012",
+      "appearances": "306 GP",
+      "goals": "91 Wins · 77 FL",
+      "honors": "7× World Champion"
+    },
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 54,
+    "code": "F26-054",
+    "series": "legends",
+    "title": "ALBERTO ASCARI",
+    "subtitle": "1950–1955 · ITALIAN 2× CHAMPION",
+    "subject": "Alberto Ascari",
+    "description": "1953 年最后一位夺得世界冠军的意大利传奇——直到 73 年后的 2026 年，小安东内利让意大利再度站上世界之巅！",
+    "photoPath": "/cards-f1-2026/F26-054.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "El Gráfico",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Alberto_Ascari_-_El_Gr%C3%A1fico_1544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Alberto_Ascari_-_El_Gr%C3%A1fico_1544.jpg",
+      "licenseOrNote": "Public domain · File:Alberto Ascari - El Gráfico 1544.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Alberto Ascari",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "ICONS · 1953",
+    "signaturePath": "/signatures-f1-2026/alberto-ascari.svg",
+    "legendMeta": {
+      "era": "1950–1955",
+      "appearances": "32 GP",
+      "goals": "13 Wins · 14 Poles",
+      "honors": "Last Italian Champion Pre-2026"
+    },
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 55,
+    "code": "F26-055",
+    "series": "legends",
+    "title": "JIM CLARK",
+    "subtitle": "1960–1968 · PURE SPEED GENIUS",
+    "subject": "Jim Clark",
+    "description": "60 年代被所有竞争对手公认为最纯粹的天才车手，至今保持大满贯（Pole+FL+全领跑夺冠）惊人胜率。",
+    "photoPath": "/cards-f1-2026/F26-055.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Unknown photographer; NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 918-4009",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Jim_Clark_1965.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Jim_Clark_1965.jpg",
+      "licenseOrNote": "CC0 · File:Jim Clark 1965.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Jim Clark",
+      "Aston Martin"
+    ],
+    "subsetTag": "ICONS · LOTUS",
+    "signaturePath": "/signatures-f1-2026/jim-clark.svg",
+    "legendMeta": {
+      "era": "1960–1968",
+      "appearances": "72 GP",
+      "goals": "25 Wins · 33 Poles",
+      "honors": "2× Champion · Indy 500"
+    },
+    "photoPosition": "81% 20%"
+  },
+  {
+    "cardNo": 56,
+    "code": "F26-056",
+    "series": "legends",
+    "title": "MARIO ANDRETTI",
+    "subtitle": "1978 CHAMPION · 2026 CADILLAC",
+    "subject": "Mario Andretti",
+    "description": "2026 亲临墨尔本见证凯迪拉克车队 F1 首秀！1978 世界冠军精神成为美国第 11 车队的灵魂灯塔。",
+    "photoPath": "/cards-f1-2026/F26-056.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mario_Andretti_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Mario_Andretti_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8045).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Mario Andretti at the Melbourne Walk during the 2026 Australian Grand Prix (028A8045).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#C8A24A",
+    "position": "Cadillac F1 Team",
+    "players": [
+      "Mario Andretti",
+      "Cadillac F1 Team"
+    ],
+    "subsetTag": "ICONS · CADILLAC",
+    "relicStyle": "suit_gold",
+    "signaturePath": "/signatures-f1-2026/mario-andretti.svg",
+    "legendMeta": {
+      "era": "1968–1982 & 2026",
+      "appearances": "128 GP",
+      "goals": "12 Wins · 18 Poles",
+      "honors": "1978 F1 Champion · Cadillac Ambassador"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 57,
+    "code": "F26-057",
+    "series": "legends",
+    "title": "NIKI LAUDA",
+    "subtitle": "1971–1985 · 3× WORLD CHAMPION",
+    "subject": "Niki Lauda",
+    "description": "法拉利与迈凯伦三冠传奇，亦是亲手将梅赛德斯银箭现代王朝带回围场的关键奠基人。",
+    "photoPath": "/cards-f1-2026/F26-057.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Unknown authorUnknown author",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/1975_Italian_GP_-_Niki_Lauda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:1975_Italian_GP_-_Niki_Lauda.jpg",
+      "licenseOrNote": "Public domain · File:1975 Italian GP - Niki Lauda.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Niki Lauda",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "ICONS · NIKI",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/niki-lauda.svg",
+    "legendMeta": {
+      "era": "1971–1985",
+      "appearances": "171 GP",
+      "goals": "25 Wins · 24 Poles",
+      "honors": "3× Champion · Mercedes Patriarch"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 58,
+    "code": "F26-058",
+    "series": "legends",
+    "title": "ALAIN PROST",
+    "subtitle": "1980–1993 · THE PROFESSOR",
+    "subject": "Alain Prost",
+    "description": "「教授」普罗斯特以精密无比的保胎与能量回收理解夺得 4 座冠军，在 2026 能量管理时代更具参考价值。",
+    "photoPath": "/cards-f1-2026/F26-058.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Mark McArdle from Canada",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alain_Prost_2008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Alain_Prost_2008_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Alain Prost 2008 (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.8,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Alain Prost",
+      "Williams"
+    ],
+    "subsetTag": "ICONS · PROST",
+    "signaturePath": "/signatures-f1-2026/alain-prost.svg",
+    "legendMeta": {
+      "era": "1980–1993",
+      "appearances": "199 GP",
+      "goals": "51 Wins · 41 FL",
+      "honors": "4× World Champion"
+    },
+    "photoPosition": "65% 20%"
+  },
+  {
+    "cardNo": 59,
+    "code": "F26-059",
+    "series": "legends",
+    "title": "SEBASTIAN VETTEL",
+    "subtitle": "2007–2022 · YOUNGEST ICON",
+    "subject": "Sebastian Vettel",
+    "description": "曾长期保持的最年轻世界冠军纪录保持者，直至 2026 年被 20 岁的安东内利刷新，两位少年天才跨越时空致敬。",
+    "photoPath": "/cards-f1-2026/F26-059.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Pranavian",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sebastian_Vettel_Red_Bull_Home_Run_2011_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_Red_Bull_Home_Run_2011_005.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Sebastian Vettel Red Bull Home Run 2011 005.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Sebastian Vettel",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "ICONS · #5",
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/sebastian-vettel.svg",
+    "legendMeta": {
+      "era": "2007–2022",
+      "appearances": "299 GP",
+      "goals": "53 Wins · 57 Poles",
+      "honors": "4× Consecutive Champion"
+    },
+    "photoPosition": "50% 90%"
+  },
+  {
+    "cardNo": 60,
+    "code": "F26-060",
+    "series": "legends",
+    "title": "KIMI RÄIKKÖNEN",
+    "subtitle": "2001–2021 · THE ICEMAN",
+    "subject": "Kimi Räikkönen",
+    "description": "冰人莱科宁以冷静淡定与极限单圈速度闻名，2026 又一位名叫 Kimi 的车手问鼎世界之巅！",
+    "photoPath": "/cards-f1-2026/F26-060.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yuki Shimazu",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kimi_Raikkonen_portrait_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_portrait_2008.jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Kimi Raikkonen portrait 2008.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.84,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Kimi Räikkönen",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "ICONS · ICEMAN",
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/kimi-raikkonen.svg",
+    "legendMeta": {
+      "era": "2001–2021",
+      "appearances": "349 GP",
+      "goals": "21 Wins · 46 FL",
+      "honors": "2007 World Champion"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 61,
+    "code": "F26-061",
+    "series": "legends",
+    "title": "MIKA HÄKKINEN",
+    "subtitle": "1991–2001 · FLYING FINN",
+    "subject": "Mika Häkkinen",
+    "description": "Topps 铁盒永久传奇殿堂必收芬兰飞人，98–99 迈凯伦银箭双冠灵魂。",
+    "photoPath": "/cards-f1-2026/F26-061.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Sven Mandel",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mika_H%C3%A4kkinen_Champions_for_Charity_2016-07-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_Champions_for_Charity_2016-07-27.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Mika Häkkinen Champions for Charity 2016-07-27.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.8,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Mika Häkkinen",
+      "McLaren"
+    ],
+    "subsetTag": "ICONS · HÄKKINEN",
+    "signaturePath": "/signatures-f1-2026/mika-hakkinen.svg",
+    "legendMeta": {
+      "era": "1991–2001",
+      "appearances": "161 GP",
+      "goals": "20 Wins · 26 Poles",
+      "honors": "2× World Champion"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 62,
+    "code": "F26-062",
+    "series": "culture",
+    "title": "LIGHTNING LIDS · VERSTAPPEN",
+    "subtitle": "HELMET EDITION · LION CREST #3",
+    "subject": "Verstappen Helmet Edition",
+    "description": "Topps 铁盒最经典子系列「Lightning Lids」！金狮图腾头盔涂装特卡，折射灯下锋芒毕露。",
+    "photoPath": "/cards-f1-2026/F26-062.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Auge=mit",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Max_Verstappen_Integralhelm_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_Integralhelm_2024.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Max Verstappen Integralhelm 2024.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.92,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Verstappen Helmet Edition",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "LIGHTNING LIDS",
+    "relicStyle": "suit_blue",
+    "photoPosition": "57% 20%"
+  },
+  {
+    "cardNo": 63,
+    "code": "F26-063",
+    "series": "culture",
+    "title": "LIGHTNING LIDS · NORRIS",
+    "subtitle": "HELMET EDITION · FLUO PAPAYA #1",
+    "subject": "Norris Helmet Edition",
+    "description": "Topps 铁盒专属「Lightning Lids」！霓虹木瓜绿几何线条头盔在夜晚分站赛下极具辨识度。",
+    "photoPath": "/cards-f1-2026/F26-063.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Auge=mit",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Lando_Norris_Integralhelm_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Lando_Norris_Integralhelm_2025.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Lando Norris Integralhelm 2025.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Norris Helmet Edition",
+      "McLaren"
+    ],
+    "subsetTag": "LIGHTNING LIDS",
+    "relicStyle": "suit_papaya",
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 64,
+    "code": "F26-064",
+    "series": "culture",
+    "title": "LIGHTNING LIDS · LECLERC",
+    "subtitle": "HELMET EDITION · MONACO #16",
+    "subject": "Leclerc Helmet Edition",
+    "description": "Topps 铁盒「Lightning Lids」红白公国头盔特卡，碳纤外壳与经典红白配相得益彰。",
+    "photoPath": "/cards-f1-2026/F26-064.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "5225C",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Charles_Leclerc_2018_helmet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_2018_helmet.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Charles Leclerc 2018 helmet.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Leclerc Helmet Edition",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "LIGHTNING LIDS",
+    "relicStyle": "suit_red",
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 65,
+    "code": "F26-065",
+    "series": "culture",
+    "title": "1.8 秒极速换胎交响曲",
+    "subtitle": "PIT LANE · LIGHTS OUT CREW",
+    "subject": "F1 Pit Stop Mastery",
+    "description": "Topps NOW 幕后英雄致敬卡：18 位机械师在两秒之内完成四轮更替，用零误差决定领奖台归属。",
+    "photoPath": "/cards-f1-2026/F26-065.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Bert van Dijk from Shanghai, China",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/McLaren_pitstop_China_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:McLaren_pitstop_China_2008.jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:McLaren pitstop China 2008.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "F1 Pit Stop Mastery",
+      "McLaren"
+    ],
+    "subsetTag": "PIT CREW GOLD",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 66,
+    "code": "F26-066",
+    "series": "culture",
+    "title": "五盏红灯熄灭瞬间",
+    "subtitle": "22 CARS ON GRID · 2026 ERA",
+    "subject": "F1 Starting Grid Tension",
+    "description": "引擎转速突破 11,000 转、MGU-K 满电待命——五盏红灯同时熄灭的瞬间，22 台新车涌向 1 号弯。",
+    "photoPath": "/cards-f1-2026/F26-066.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Starting_grid_of_2010_Malaysian_GP.jpg: Morio\nderivative work: SilkTork (talk)",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Starting_grid_of_2010_Malaysian_GP_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Starting_grid_of_2010_Malaysian_GP_crop.jpg",
+      "licenseOrNote": "CC BY-SA 3.0 · File:Starting grid of 2010 Malaysian GP crop.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "F1 Starting Grid Tension",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "LIGHTS OUT",
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 67,
+    "code": "F26-067",
+    "series": "culture",
+    "title": "艾尔罗格·拉迪永全景史诗",
+    "subtitle": "EAU ROUGE · RAIDILLON SPA",
+    "subject": "Eau Rouge Spa Panorama",
+    "description": "2026 主动空气动力学开启状态下直冲高坡——现代赛车运动最雄浑壮丽的高速仰冲弯道。",
+    "photoPath": "/cards-f1-2026/F26-067.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JCD44",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Virage_du_Raidillon_Spa_Francorchamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Virage_du_Raidillon_Spa_Francorchamps.jpg",
+      "licenseOrNote": "CC BY-SA 3.0 · File:Virage du Raidillon Spa Francorchamps.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Eau Rouge Spa Panorama",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "TRACK PROFILE",
+    "photoPosition": "71% 20%"
+  },
+  {
+    "cardNo": 68,
+    "code": "F26-068",
+    "series": "culture",
+    "title": "摩纳哥游艇港围场全景",
+    "subtitle": "MONACO HARBOUR · GRAND PRIX RACEDAY",
+    "subject": "Monaco Harbour Raceday",
+    "description": "地中海游艇港与高耸防波堤围合出 F1 最奢华的比赛周末围场，阳光洒满蒙特卡洛赛道上空。",
+    "photoPath": "/cards-f1-2026/F26-068.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "35mmMan",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Monaco_Harbour_and_sky_-_on_F1_GP_raceday_%2827844736792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Monaco_Harbour_and_sky_-_on_F1_GP_raceday_(27844736792).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Monaco Harbour and sky - on F1 GP raceday (27844736792).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Monaco Harbour Raceday",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "MONACO SKYLINE",
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 69,
+    "code": "F26-069",
+    "series": "culture",
+    "title": "TOTO WOLFF · 九冠王朝掌舵人",
+    "subtitle": "TEAM PRINCIPAL · MERCEDES-AMG",
+    "subject": "Toto Wolff",
+    "description": "大胆提拔 18 岁安东内利、全力押注 2026 新规动力，Toto Wolff 在布拉克利重新缔造九冠王帝国。",
+    "photoPath": "/cards-f1-2026/F26-069.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Web Summit",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Toto_Wolff_2022_%2852474843183%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_2022_(52474843183)_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Toto Wolff 2022 (52474843183) (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Toto Wolff",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "ARCHITECT · 9× WCC",
+    "signaturePath": "/signatures-f1-2026/toto-wolff.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 70,
+    "code": "F26-070",
+    "series": "culture",
+    "title": "FRÉDÉRIC VASSEUR · 跃马红军统帅",
+    "subtitle": "TEAM PRINCIPAL · SCUDERIA FERRARI",
+    "subject": "Frédéric Vasseur",
+    "description": "运筹汉密尔顿与勒克莱尔双巨头阵线，率法拉利在 2026 赛季砍下 545 分勇夺年度车队亚军。",
+    "photoPath": "/cards-f1-2026/F26-070.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Original:  Race Service for Ferrari Spa / Derivative work:  Danyele",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_%28close-up%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_(close-up).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:MJXKPW 240117 SF F1 FVasseur Red PR AN 076161-1920x0 YRHUGH (close-up).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Frédéric Vasseur",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "SCUDERIA · LEAD",
+    "signaturePath": "/signatures-f1-2026/frederic-vasseur.svg",
+    "photoPosition": "38% 20%"
+  },
+  {
+    "cardNo": 71,
+    "code": "F26-071",
+    "series": "trophies",
+    "title": "2026 WDC · KIMI ANTONELLI",
+    "subtitle": "YOUNGEST EVER CHAMPION · 10 WINS · 442 PTS",
+    "subject": "Kimi Antonelli 2026 Champion",
+    "description": "铁盒最核心 2026 冠军金卡！以 10 场大胜、提前四轮封王写进史册，成为 1953 年来首位意大利世界冠军！",
+    "photoPath": "/cards-f1-2026/F26-071.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FIA_F1_Austria_2026_Nr._12_Antonelli_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2026_Nr._12_Antonelli_(1).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2026 Nr. 12 Antonelli (1).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.94,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Kimi Antonelli 2026 Champion",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "2026 CHAMPION",
+    "jerseyNo": 12,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/kimi-antonelli-2026-champion.svg",
+    "trophyMeta": {
+      "competition": "2026 FIA Formula One World Drivers' Championship",
+      "season": "10 Grand Prix Wins · 442 Pts",
+      "liftDate": "2026-11-01 (Mexico City)",
+      "venue": "Clinched 4 Rounds Early"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 72,
+    "code": "F26-072",
+    "series": "trophies",
+    "title": "MERCEDES · 九冠车队皇朝",
+    "subtitle": "2026 CONSTRUCTORS' CHAMPIONS · 736 PTS",
+    "subject": "Mercedes 9x Constructors Champion",
+    "description": "实拍于 2026 澳大利亚站梅赛德斯领奖台祝捷时刻！银箭以 191 分巨大优势荣膺队史第九座车队总冠军。",
+    "photoPath": "/cards-f1-2026/F26-072.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Podium_celebration_at_the_2026_Australian_Grand_Prix_%28028A8792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Podium_celebration_at_the_2026_Australian_Grand_Prix_(028A8792).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Podium celebration at the 2026 Australian Grand Prix (028A8792).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.92,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Mercedes 9x Constructors Champion",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "2026 WCC · 9×",
+    "relicStyle": "suit_silver",
+    "trophyMeta": {
+      "competition": "2026 FIA Formula One Constructors' Championship",
+      "season": "736 Points · 13 Combined Wins",
+      "liftDate": "2026 Season",
+      "venue": "Brackley · Brixworth"
+    },
+    "photoPosition": "58% 20%"
+  },
+  {
+    "cardNo": 73,
+    "code": "F26-073",
+    "series": "trophies",
+    "title": "DIAMOND 100 · VERSTAPPEN",
+    "subtitle": "#3 RED BULL · 5 WINS · 341 PTS",
+    "subject": "Diamond 100 Max Verstappen",
+    "description": "复刻真实 Topps 铁盒「Diamond 100 Club」皇冠档！四冠王 3 号 RB22 在 2026 蒙扎全速冲刺。",
+    "photoPath": "/cards-f1-2026/F26-073.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Verstappen_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Verstappen_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Verstappen Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Diamond 100 Max Verstappen",
+      "Red Bull Racing"
+    ],
+    "subsetTag": "DIAMOND 100 CLUB",
+    "jerseyNo": 3,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1-2026/diamond-100-max-verstappen.svg",
+    "trophyMeta": {
+      "competition": "Topps Tin Diamond 100 Club",
+      "season": "2026 Drivers' P2 · 5 Wins",
+      "liftDate": "341 Championship Points",
+      "venue": "Oracle Red Bull Racing"
+    },
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 74,
+    "code": "F26-074",
+    "series": "trophies",
+    "title": "DIAMOND 100 · LANDO NORRIS",
+    "subtitle": "#1 MCLAREN · 3 WINS · 284 PTS",
+    "subject": "Diamond 100 Lando Norris",
+    "description": "Topps 铁盒独占 Diamond 100 成员——1 号诺里斯于蒙扎赛道展现极致排位单圈速度。",
+    "photoPath": "/cards-f1-2026/F26-074.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Norris_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Norris_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Norris Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Diamond 100 Lando Norris",
+      "McLaren"
+    ],
+    "subsetTag": "DIAMOND 100 CLUB",
+    "jerseyNo": 1,
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1-2026/diamond-100-lando-norris.svg",
+    "trophyMeta": {
+      "competition": "Topps Tin Diamond 100 Club",
+      "season": "2026 #1 Car · 3 Wins",
+      "liftDate": "284 Championship Points",
+      "venue": "McLaren F1 Team"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 75,
+    "code": "F26-075",
+    "series": "trophies",
+    "title": "DIAMOND 100 · HAMILTON",
+    "subtitle": "#44 FERRARI · SPANISH GP WINNER",
+    "subject": "Diamond 100 Lewis Hamilton",
+    "description": "Topps 铁盒「Diamond 100 Club」红衣殿堂！2026 蒙扎赛道 Tifosi 狂潮中的 44 号 SF-26。",
+    "photoPath": "/cards-f1-2026/F26-075.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hamilton_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Hamilton_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Hamilton Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Diamond 100 Lewis Hamilton",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "DIAMOND 100 CLUB",
+    "jerseyNo": 44,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/diamond-100-lewis-hamilton.svg",
+    "trophyMeta": {
+      "competition": "Topps Tin Diamond 100 Club",
+      "season": "2026 Ferrari Red · 283 Pts",
+      "liftDate": "Spanish GP Victory",
+      "venue": "Autodromo Nazionale Monza"
+    },
+    "photoPosition": "53% 20%"
+  },
+  {
+    "cardNo": 76,
+    "code": "F26-076",
+    "series": "trophies",
+    "title": "DIAMOND 100 · LECLERC",
+    "subtitle": "#16 FERRARI · BRITISH GP WINNER",
+    "subject": "Diamond 100 Charles Leclerc",
+    "description": "Topps 铁盒「Diamond 100 Club」16 号战车：勒克莱尔在蒙扎高速弯道的完美车身姿态。",
+    "photoPath": "/cards-f1-2026/F26-076.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Leclerc_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Leclerc_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Leclerc Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Diamond 100 Charles Leclerc",
+      "Scuderia Ferrari"
+    ],
+    "subsetTag": "DIAMOND 100 CLUB",
+    "jerseyNo": 16,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1-2026/diamond-100-charles-leclerc.svg",
+    "trophyMeta": {
+      "competition": "Topps Tin Diamond 100 Club",
+      "season": "2026 Silverstone Win · 262 Pts",
+      "liftDate": "P2 Constructors Anchor",
+      "venue": "Scuderia Ferrari HP"
+    },
+    "photoPosition": "64% 20%"
+  },
+  {
+    "cardNo": 77,
+    "code": "F26-077",
+    "series": "trophies",
+    "title": "DIAMOND 100 · RUSSELL",
+    "subtitle": "#63 MERCEDES · P3 WDC · 292 PTS",
+    "subject": "Diamond 100 George Russell",
+    "description": "Topps 铁盒「Diamond 100 Club」年度车手季军拉塞尔，全季 3 胜领跑稳健先生榜单。",
+    "photoPath": "/cards-f1-2026/F26-077.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Russell_Italian_Grand_Prix_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Russell_Italian_Grand_Prix_2026.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Russell Italian Grand Prix 2026.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Diamond 100 George Russell",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "DIAMOND 100 CLUB",
+    "jerseyNo": 63,
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/diamond-100-george-russell.svg",
+    "trophyMeta": {
+      "competition": "Topps Tin Diamond 100 Club",
+      "season": "2026 Drivers' P3 · 3 Wins",
+      "liftDate": "292 Championship Points",
+      "venue": "Mercedes-AMG Petronas"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 78,
+    "code": "F26-078",
+    "series": "trophies",
+    "title": "11 队新规元年盛世",
+    "subtitle": "CADILLAC & AUDI WORKS DEBUT · 2026",
+    "subject": "2026 New Era 11 Teams",
+    "description": "纪念 2026 规则巨变与第 11 支车队凯迪拉克、奥迪厂队同台竞技的历史时刻。",
+    "photoPath": "/cards-f1-2026/F26-078.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Jason Puddephatt",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cadillac_F1_Cars_%2855383878033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Cadillac_F1_Cars_(55383878033).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Cadillac F1 Cars (55383878033).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#C8A24A",
+    "position": "Cadillac F1 Team",
+    "players": [
+      "2026 New Era 11 Teams",
+      "Cadillac F1 Team"
+    ],
+    "subsetTag": "NEW ERA 11 TEAMS",
+    "relicStyle": "suit_gold",
+    "trophyMeta": {
+      "competition": "2026 Technical Revolution",
+      "season": "Active Aero & New Power Units",
+      "liftDate": "22 Cars · 11 Constructors",
+      "venue": "Audi & Cadillac Arrival"
+    },
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 79,
+    "code": "F26-079",
+    "series": "trophies",
+    "title": "2026 领奖台香槟圣礼",
+    "subtitle": "PODIUM CHAMPAGNE · GRAND PRIX GLORY",
+    "subject": "2026 Podium Celebration",
+    "description": "格纹旗挥舞后的最狂欢一幕——三位站台英雄喷洒夺冠香槟庆祝赛季高光时刻。",
+    "photoPath": "/cards-f1-2026/F26-079.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_4002_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_4002_by_Stepro.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 4002 by Stepro.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "2026 Podium Celebration",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "TIN · PODIUM",
+    "relicStyle": "suit_silver",
+    "trophyMeta": {
+      "competition": "2026 Grand Prix Podium Stage",
+      "season": "Championship Celebration",
+      "liftDate": "Grand Prix Sunday",
+      "venue": "FIA Podium Stage"
+    },
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 80,
+    "code": "F26-080",
+    "series": "trophies",
+    "title": "THE GRAIL · 2026 世界冠军奖杯",
+    "subtitle": "DIAMOND TIN 1/1 FOILFRACTOR CHASE",
+    "subject": "2026 Championship Trophy Grail",
+    "description": "F1 2026 Topps NOW 铁盒终极圣杯「The Grail」！铭刻着历届 F1 世界冠军大名的银质圣杯即将添上 2026 新王姓名。",
+    "photoPath": "/cards-f1-2026/F26-080.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Hullian111",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/World_Drivers%27_Championship_Trophy_at_Formula_1_Exhibition%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:World_Drivers%27_Championship_Trophy_at_Formula_1_Exhibition,_London.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:World Drivers' Championship Trophy at Formula 1 Exhibition, London.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.8,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "2026 Championship Trophy Grail",
+      "Mercedes-AMG"
+    ],
+    "subsetTag": "TIN GRAIL · 1/1",
+    "relicStyle": "suit_silver",
+    "signaturePath": "/signatures-f1-2026/2026-championship-trophy-grail.svg",
+    "trophyMeta": {
+      "competition": "FIA Formula One World Championship Trophy",
+      "season": "1950–2026 Hall of Champions",
+      "liftDate": "New Name: Kimi Antonelli",
+      "venue": "The Diamond Tin Ultimate Grail"
+    },
+    "photoPosition": "50% 100%"
+  }
+]

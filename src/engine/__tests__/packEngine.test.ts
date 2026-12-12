@@ -1,5 +1,10 @@
 import { describe, expect, it, beforeEach } from 'vitest';
-import { COLLECTIONS, F1_COLLECTION, FCB_COLLECTION } from '../../config/collections';
+import {
+  COLLECTIONS,
+  F1_2026_TIN_COLLECTION,
+  F1_COLLECTION,
+  FCB_COLLECTION,
+} from '../../config/collections';
 import { getEffectivePoolConfig } from '../../config/poolConfig';
 import { CARD_CATALOG } from '../../data/catalog';
 import type { CardDefinition, NumberedTier, SeriesId, VariantId } from '../../types/game';
@@ -357,7 +362,7 @@ describe('Multi-collection F1 2025 & strict save isolation', () => {
 
   it('loads the 60-card F1 2025 Topps Chrome catalog with drivers, teams, and rookies', () => {
     expect(F1_COLLECTION.catalog).toHaveLength(60);
-    expect(COLLECTIONS.map((c) => c.id)).toEqual(['fcb-2025-26', 'f1-2025']);
+    expect(COLLECTIONS.map((c) => c.id)).toEqual(['fcb-2025-26', 'f1-2026-tin', 'f1-2025']);
     const nos = new Set(F1_COLLECTION.catalog.map((c) => c.cardNo));
     expect(nos.size).toBe(60);
     expect(F1_COLLECTION.catalog[0].code).toBe('F1-001');
@@ -448,5 +453,158 @@ describe('Multi-collection F1 2025 & strict save isolation', () => {
     const legacyFcbJson = JSON.stringify({ ...fcbSave, collectionId: undefined });
     expect(parseImportedSaveStrict(legacyFcbJson, 'fcb-2025-26').save).not.toBeNull();
     expect(parseImportedSaveStrict(legacyFcbJson, 'f1-2025').save).toBeNull();
+  });
+});
+
+describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
+  beforeEach(() => {
+    const store = new Map<string, string>();
+    const memoryStorage = {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => {
+        store.set(k, String(v));
+      },
+      removeItem: (k: string) => {
+        store.delete(k);
+      },
+      clear: () => {
+        store.clear();
+      },
+    };
+    Object.defineProperty(globalThis, 'window', {
+      value: { localStorage: memoryStorage },
+      configurable: true,
+      writable: true,
+    });
+  });
+
+  it('loads the 80-card F1 2026 Tin catalog covering all 11 constructors & 22 2026 drivers', () => {
+    const catalog = F1_2026_TIN_COLLECTION.catalog;
+    expect(catalog).toHaveLength(80);
+    expect(new Set(catalog.map((c) => c.cardNo)).size).toBe(80);
+    expect(catalog[0].code).toBe('F26-001');
+    expect(catalog[79].code).toBe('F26-080');
+
+    const seriesSet = new Set(catalog.map((c) => c.series));
+    expect(seriesSet.size).toBe(6);
+
+    const squad = catalog.filter((c) => c.series === 'squad');
+    expect(squad).toHaveLength(22);
+
+    const squadNames = new Set(squad.map((c) => c.subject));
+    for (const driver of [
+      'Kimi Antonelli',
+      'George Russell',
+      'Max Verstappen',
+      'Isack Hadjar',
+      'Lando Norris',
+      'Oscar Piastri',
+      'Lewis Hamilton',
+      'Charles Leclerc',
+      'Arvid Lindblad',
+      'Franco Colapinto',
+      'Nico Hülkenberg',
+      'Gabriel Bortoleto',
+      'Sergio Pérez',
+      'Valtteri Bottas',
+    ]) {
+      expect(squadNames.has(driver)).toBe(true);
+    }
+
+    const constructors = new Set(squad.map((c) => c.position));
+    expect(constructors.size).toBe(11);
+    expect(constructors.has('Audi F1 Team')).toBe(true);
+    expect(constructors.has('Cadillac F1 Team')).toBe(true);
+
+    const lindblad = squad.find((c) => c.subject === 'Arvid Lindblad');
+    expect(lindblad?.isRookie).toBe(true);
+    expect(lindblad?.jerseyNo).toBe(41);
+
+    const maxCard = squad.find((c) => c.subject === 'Max Verstappen');
+    expect(maxCard?.jerseyNo).toBe(3);
+
+    const norrisCard = squad.find((c) => c.subject === 'Lando Norris');
+    expect(norrisCard?.jerseyNo).toBe(1);
+
+    expect(catalog.every((c) => Boolean(c.teamColor && c.photoPosition))).toBe(true);
+  });
+
+  it('pulls valid F1 2026 Tin packs and enforces global serial uniqueness over 120 packs', () => {
+    const rng = makeSeededRng(202601);
+    const tinConfig = F1_2026_TIN_COLLECTION.defaultPoolConfig;
+    let save = createInitialSave(undefined, 'f1-2026-tin');
+    const seenSerials = new Set<string>();
+
+    for (let box = 0; box < 12; box += 1) {
+      for (let packNo = 1; packNo <= 10; packNo += 1) {
+        save = openPack(save, packNo, F1_2026_TIN_COLLECTION.catalog, rng, undefined, tinConfig);
+        const cards = save.activePack!.cards;
+        expect(cards).toHaveLength(5);
+        expect(new Set(cards.map((c) => c.cardNo)).size).toBe(5);
+
+        const specialCount = cards.filter((c) => {
+          const def = F1_2026_TIN_COLLECTION.catalogMap.get(c.cardNo)!;
+          return isCardSpecialHit(def, c.variantId, tinConfig.variants);
+        }).length;
+        expect(specialCount).toBeGreaterThanOrEqual(1);
+
+        for (const c of cards) {
+          if (c.printRun && c.serialNumber !== undefined) {
+            const key = `${c.cardNo}:${c.variantId}:${c.serialNumber}`;
+            expect(seenSerials.has(key)).toBe(false);
+            seenSerials.add(key);
+          }
+        }
+
+        save = revealAllInActivePack(save, tinConfig.variants);
+        save = dismissActivePack(save, undefined, tinConfig);
+      }
+      save = startNextBox(save, undefined, tinConfig);
+    }
+
+    expect(save.totalPacksOpened).toBe(120);
+    expect(save.totalCardsPulled).toBe(600);
+  });
+
+  it('enforces strict 3-way isolation across fcb-2025-26, f1-2025, and f1-2026-tin', () => {
+    const rng = makeSeededRng(777);
+    expect(COLLECTION_STORAGE_KEYS['f1-2026-tin']).toBe('f1_2026_now_tin_box_break_v1');
+
+    let fcbSave = loadSaveState('fcb-2025-26');
+    fcbSave = openPack(fcbSave, 1, FCB_COLLECTION.catalog, rng, undefined, FCB_COLLECTION.defaultPoolConfig);
+    fcbSave = revealAllInActivePack(fcbSave, FCB_COLLECTION.variantMap);
+    fcbSave = dismissActivePack(fcbSave, undefined, FCB_COLLECTION.defaultPoolConfig);
+    persistSaveState(fcbSave, 'fcb-2025-26');
+
+    let f1Save = loadSaveState('f1-2025');
+    f1Save = openPack(f1Save, 1, F1_COLLECTION.catalog, rng, undefined, F1_COLLECTION.defaultPoolConfig);
+    f1Save = revealAllInActivePack(f1Save, F1_COLLECTION.variantMap);
+    f1Save = dismissActivePack(f1Save, undefined, F1_COLLECTION.defaultPoolConfig);
+    persistSaveState(f1Save, 'f1-2025');
+
+    // New 2026 Tin starts fresh despite active progress in Bayern & F1 2025
+    let tinSave = loadSaveState('f1-2026-tin');
+    expect(tinSave.totalPacksOpened).toBe(0);
+    expect(Object.keys(tinSave.binder)).toHaveLength(0);
+
+    tinSave = openPack(tinSave, 1, F1_2026_TIN_COLLECTION.catalog, rng, undefined, F1_2026_TIN_COLLECTION.defaultPoolConfig);
+    tinSave = revealAllInActivePack(tinSave, F1_2026_TIN_COLLECTION.variantMap);
+    tinSave = dismissActivePack(tinSave, undefined, F1_2026_TIN_COLLECTION.defaultPoolConfig);
+    persistSaveState(tinSave, 'f1-2026-tin');
+
+    // Clearing 2026 Tin must leave Bayern & F1 2025 untouched
+    const clearedTin = clearSaveState('f1-2026-tin');
+    expect(clearedTin.totalPacksOpened).toBe(0);
+    expect(loadSaveState('fcb-2025-26').totalPacksOpened).toBe(1);
+    expect(loadSaveState('f1-2025').totalPacksOpened).toBe(1);
+
+    // Reject cross-collection JSON imports in every direction
+    expect(parseImportedSaveStrict(JSON.stringify(tinSave), 'fcb-2025-26').save).toBeNull();
+    expect(parseImportedSaveStrict(JSON.stringify(tinSave), 'f1-2025').save).toBeNull();
+    expect(parseImportedSaveStrict(JSON.stringify(fcbSave), 'f1-2026-tin').save).toBeNull();
+    expect(parseImportedSaveStrict(JSON.stringify(f1Save), 'f1-2026-tin').save).toBeNull();
+    const legacyFcbJson = JSON.stringify({ ...fcbSave, collectionId: undefined });
+    expect(parseImportedSaveStrict(legacyFcbJson, 'f1-2026-tin').save).toBeNull();
+    expect(parseImportedSaveStrict(JSON.stringify(tinSave), 'f1-2026-tin').save).not.toBeNull();
   });
 });

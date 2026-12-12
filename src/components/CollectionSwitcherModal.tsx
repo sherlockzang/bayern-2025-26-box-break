@@ -107,10 +107,14 @@ export const CollectionSwitcherModal: React.FC<CollectionSwitcherModalProps> = (
                       />
                     </div>
                   </div>
-                  {isActive && (
+                  {isActive ? (
                     <span className="switcher-active-pill">
                       <CheckCircle2 size={13} /> 当前卡盒
                     </span>
+                  ) : (
+                    col.labels.switcherPillTag && (
+                      <span className="switcher-feature-pill">{col.labels.switcherPillTag}</span>
+                    )
                   )}
                 </div>
 
@@ -125,7 +129,7 @@ export const CollectionSwitcherModal: React.FC<CollectionSwitcherModalProps> = (
                       图鉴 <strong>{summary.uniqueOwned}</strong> / {total} ({pct}%)
                     </span>
                     <span className="switcher-box-num">
-                      第 {summary.boxNumber} 盒 · {summary.totalPacksOpened} 包
+                      第 {summary.boxNumber} {col.labels.containerUnit ?? '盒'} · {summary.totalPacksOpened} 包
                     </span>
                   </div>
                   <div className="switcher-progress-track">

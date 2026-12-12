@@ -9,6 +9,7 @@ export const GLOBAL_PREFS_KEY = 'topps_hub_prefs_v1';
 export const COLLECTION_STORAGE_KEYS: Record<CollectionId, string> = {
   'fcb-2025-26': SAVE_STORAGE_KEY,
   'f1-2025': 'f1_2025_box_break_v1',
+  'f1-2026-tin': 'f1_2026_now_tin_box_break_v1',
 };
 
 export interface GlobalPreferences {
@@ -23,7 +24,7 @@ export interface CollectionProgressSummary {
 }
 
 export function isValidCollectionId(value: string | null | undefined): value is CollectionId {
-  return value === 'fcb-2025-26' || value === 'f1-2025';
+  return value === 'fcb-2025-26' || value === 'f1-2025' || value === 'f1-2026-tin';
 }
 
 export function getCollectionStorageKey(collectionId: CollectionId): string {
@@ -70,6 +71,9 @@ export function loadActiveCollectionId(): CollectionId {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const urlBox = params.get('box');
+      if (urlBox === 'f1-2026-tin' || urlBox === 'f1-2026' || urlBox === 'tin') {
+        return 'f1-2026-tin';
+      }
       if (urlBox === 'f1' || urlBox === 'f1-2025') return 'f1-2025';
       if (urlBox === 'bayern' || urlBox === 'fcb' || urlBox === 'fcb-2025-26') {
         return 'fcb-2025-26';

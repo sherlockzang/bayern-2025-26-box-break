@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <defs>
+    <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0.6" dy="1" stdDeviation="0.6" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)" fill="none" stroke="#12306b" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 35.5 77.2 C 27.5 31.4, 73.5 25.4, 63.5 69.2 C 57.5 83.2, 85.5 39.2, 99.5 63.2 C 104.8 41.5, 111.0 75.5, 115.1 63.9 C 120.7 87.4, 127.3 58.1, 131.6 67.2 C 139.6 20.2, 149.1 93.1, 155.3 72.0 C 160.7 81.7, 167.1 55.1, 171.2 61.6 C 176.2 47.5, 182.1 82.1, 185.9 73.3 C 190.8 100.3, 196.6 53.7, 200.4 68.6 C 207.6 29.5, 216.1 78.2, 221.6 61.2" stroke-width="4.2" opacity="0.95"/>
+    <path d="M 35.5 77.2 C 27.5 31.4, 73.5 25.4, 63.5 69.2 C 57.5 83.2, 85.5 39.2, 99.5 63.2 C 104.8 41.5, 111.0 75.5, 115.1 63.9 C 120.7 87.4, 127.3 58.1, 131.6 67.2 C 139.6 20.2, 149.1 93.1, 155.3 72.0 C 160.7 81.7, 167.1 55.1, 171.2 61.6 C 176.2 47.5, 182.1 82.1, 185.9 73.3 C 190.8 100.3, 196.6 53.7, 200.4 68.6 C 207.6 29.5, 216.1 78.2, 221.6 61.2" stroke-width="2.1" stroke="#1d4ed8" opacity="0.45"/>
+    <path d="M 129.6 94.2 Q 158.8 80.2, 247.6 88.2" stroke-width="2.8" opacity="0.88"/>
+  </g>
+  <text x="229.6" y="92.2" font-family="'Brush Script MT', 'Segoe Script', cursive" font-size="22" font-style="italic" font-weight="700" fill="#12306b" opacity="0.92">#10</text>
+</svg>

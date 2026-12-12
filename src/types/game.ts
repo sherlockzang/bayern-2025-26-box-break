@@ -1,4 +1,4 @@
-export type CollectionId = 'fcb-2025-26' | 'f1-2025';
+export type CollectionId = 'fcb-2025-26' | 'f1-2025' | 'f1-2026-tin';
 
 export type SeriesId =
   | 'squad'
@@ -35,6 +35,8 @@ export type RelicStyle =
   | 'suit_papaya'
   | 'suit_teal'
   | 'suit_blue'
+  | 'suit_gold'
+  | 'suit_silver'
   | 'carbon_weave';
 
 export type ThemeMode = 'dark' | 'light';
@@ -95,6 +97,7 @@ export interface CardDefinition {
   relicStyle?: RelicStyle;
   teamColor?: string;
   isRookie?: boolean;
+  subsetTag?: string;
   matchMeta?: MatchMeta;
   legendMeta?: LegendMeta;
   trophyMeta?: TrophyMeta;

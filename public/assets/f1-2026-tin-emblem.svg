@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tin-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#cbd5e1"/>
+      <stop offset="56%" stop-color="#f8fafc"/>
+      <stop offset="82%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <radialGradient id="tin-obsidian" cx="35%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#272c3a"/>
+      <stop offset="58%" stop-color="#11141c"/>
+      <stop offset="100%" stop-color="#05060a"/>
+    </radialGradient>
+    <linearGradient id="tin-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b30"/>
+      <stop offset="52%" stop-color="#e10600"/>
+      <stop offset="100%" stop-color="#9b0400"/>
+    </linearGradient>
+    <linearGradient id="tin-platinum" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Beveled platinum tin outer ring -->
+  <circle cx="64" cy="64" r="62" fill="url(#tin-rim)"/>
+  <circle cx="64" cy="64" r="56.5" fill="url(#tin-obsidian)"/>
+  <circle cx="64" cy="64" r="53" fill="none" stroke="rgba(226,232,240,0.45)" stroke-width="1.2"/>
+  <circle cx="64" cy="64" r="49.5" fill="none" stroke="#e10600" stroke-width="1.8" stroke-opacity="0.88"/>
+
+  <!-- Subtle geometric diamond facets on obsidian center disc -->
+  <g stroke="#e2e8f0" stroke-opacity="0.14" stroke-width="0.9" fill="none">
+    <polygon points="64,18 98,64 64,110 30,64"/>
+    <polygon points="64,28 88,64 64,100 40,64"/>
+    <line x1="20" y1="64" x2="108" y2="64"/>
+  </g>
+
+  <!-- Bold racing-crimson & silver F1 speed mark -->
+  <path d="M22 76 L53 42 L84 42 L70 55 L49 55 L35 76 Z" fill="url(#tin-crimson)"/>
+  <path d="M40 76 L53 58 L72 58 L65 66 L55 66 L48 76 Z" fill="#ffffff" fill-opacity="0.94"/>
+  <path d="M78 76 L96 42 L107 42 L89 76 Z" fill="url(#tin-crimson)"/>
+
+  <!-- Platinum bar + 2026 TIN micro-arc -->
+  <rect x="33" y="84" width="62" height="3" rx="1.5" fill="url(#tin-platinum)"/>
+  <text x="64" y="102" text-anchor="middle" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-weight="800" font-size="11.5" letter-spacing="2.4" fill="#f1f5f9">2026 · TIN</text>
+</svg>

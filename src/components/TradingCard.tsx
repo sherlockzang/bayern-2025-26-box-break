@@ -106,11 +106,16 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
 
         {/* Top Photo Header: Topps Lockup (Left) + Foil Stamp Serial (Right) */}
         <div className="topps-front-header">
-          <img
-            src={assetUrl(collection.logoAsset)}
-            alt={collection.logoAlt}
-            className="topps-front-logo"
-          />
+          <div className="topps-front-left">
+            <img
+              src={assetUrl(collection.logoAsset)}
+              alt={collection.logoAlt}
+              className="topps-front-logo"
+            />
+            {card.subsetTag && (
+              <span className="topps-subset-tag">{card.subsetTag}</span>
+            )}
+          </div>
 
           <div className="topps-front-right">
             {card.isRookie && <span className="topps-rookie-badge">RC</span>}

@@ -57,6 +57,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
   onInspectCard,
 }) => {
   const { seriesMap, variantMap, labels } = collection;
+  const containerCode = labels.containerCode ?? 'BOX';
+  const containerUnit = labels.containerUnit ?? '盒';
   const config = getEffectivePoolConfig(save.poolOverrides, collection.defaultPoolConfig);
   const packsPerBox = config.packsPerBox;
   const openedSet = new Set(save.currentBox.openedPackNumbers);
@@ -563,7 +565,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               <div className="rip-next-pack-btn-bar">
                 <span>
                   {isFinalPackInBox
-                    ? '查看本盒收获'
+                    ? `查看本${containerUnit}收获`
                     : `拆第 ${nextPackNumber ?? packNumber + 1} 包`}
                 </span>
                 <ArrowRight size={15} />
@@ -572,14 +574,14 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
             <div className="rip-next-pack-footer">
               <span>
-                第 {boxNumber} 盒 · {isFinalPackInBox ? '本盒已完' : `剩 ${remainingPacks} 包`}
+                第 {boxNumber} {containerUnit} · {isFinalPackInBox ? `本${containerUnit}已完` : `剩 ${remainingPacks} 包`}
               </span>
               <button
                 type="button"
                 className="rip-next-pack-link"
                 onClick={onDismissPack}
               >
-                {isFinalPackInBox ? '本盒战报 →' : '继续拆包 →'}
+                {isFinalPackInBox ? `本${containerUnit}战报 →` : '继续拆包 →'}
               </button>
             </div>
           </div>
@@ -630,7 +632,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             <div className="box-hero-kicker">{labels.boxHeroKicker}</div>
             <h2 style={{ margin: '6px 0 4px', fontSize: '1.65rem', display: 'flex', alignItems: 'center', gap: '10px' }}>
               <Trophy size={24} color="var(--champ-gold)" />
-              第 {save.currentBox.boxNumber} 盒已全部拆完！
+              第 {save.currentBox.boxNumber} {containerUnit}已全部拆完！
             </h2>
             <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
               {packsPerBox} 包共 {allBoxCards.length} 张卡已收入卡册：{uniqueInBox} 个独立卡号 · {autoOrRelicHits.length} 张签字/物料特卡 · {numberedHits.length} 张带编卡 · {parallelHits.length} 张折射平行卡。
@@ -638,7 +640,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           </div>
           <button type="button" className="btn-gold" onClick={onStartNextBox}>
             <PackageOpen size={18} />
-            <span>开启第 {save.currentBox.boxNumber + 1} 盒</span>
+            <span>开启第 {save.currentBox.boxNumber + 1} {containerUnit}</span>
           </button>
         </div>
 
@@ -667,7 +669,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       return `${def?.subject ?? h.cardNo} (${formatSerial(h.serialNumber!, h.printRun!)})`;
                     })
                     .join(' · ')
-                : '本盒未出带编，下一盒继续追逐'}
+                : `本${containerUnit}未出带编，下一${containerUnit}继续追逐`}
             </div>
           </div>
 
@@ -684,7 +686,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
         {majorHits.length > 0 && (
           <div style={{ marginBottom: '18px' }}>
-            <h3 style={{ margin: '0 0 12px', fontSize: '1rem' }}>本盒重磅 Hit 明细</h3>
+            <h3 style={{ margin: '0 0 12px', fontSize: '1rem' }}>本{containerUnit}重磅 Hit 明细</h3>
             <div className="history-pack-grid">
               {majorHits.map((h) => {
                 const def = catalogMap.get(h.cardNo);
@@ -797,7 +799,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           </div>
           <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroSeal}</div>
           <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroKicker}</div>
-          <h2 className="box-hero-title" style={{ position: 'relative', zIndex: 1 }}>BOX #{String(save.currentBox.boxNumber).padStart(2, '0')} · 第 {save.currentBox.boxNumber} 盒</h2>
+          <h2 className="box-hero-title" style={{ position: 'relative', zIndex: 1 }}>{containerCode} #{String(save.currentBox.boxNumber).padStart(2, '0')} · 第 {save.currentBox.boxNumber} {containerUnit}</h2>
           <p className="box-hero-sub" style={{ position: 'relative', zIndex: 1 }}>
             {labels.boxHeroDesc}
           </p>
@@ -864,7 +866,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         </div>
 
         <div className="detail-section" style={{ marginBottom: '14px' }}>
-          <h4>盒内配置</h4>
+          <h4>{containerUnit === '盒' ? '盒内配置' : `${containerUnit}配置`}</h4>
           <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.65 }}>
             {boxConfigLines.map((line, lineIdx) => (
               <li key={lineIdx}>{line}</li>
@@ -873,7 +875,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         </div>
 
         <div className="detail-section">
-          <h4>本盒已出特卡</h4>
+          <h4>本{containerUnit}已出特卡</h4>
           {currentBoxHits.length === 0 ? (
             <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
               点击卡包托盘中的任意未拆卡包即可开包
@@ -923,7 +925,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div>
             <h3 style={{ margin: 0, fontSize: '1.2rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
               <Box size={20} color="var(--fcb-red)" />
-              盒内卡包托盘（{packsPerBox} 包）
+              {containerUnit}内卡包托盘（{packsPerBox} 包）
             </h3>
             <p style={{ margin: '4px 0 0', fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
               点击任意未拆铝箔包，逐张揭晓本包 5 张卡片。
@@ -931,7 +933,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           </div>
           <div className="tag-chip">
             <Sparkles size={14} color="#D8B05B" />
-            <span>累计已完成 {save.boxesCompleted} 盒</span>
+            <span>累计已完成 {save.boxesCompleted} {containerUnit}</span>
           </div>
         </div>
 
