@@ -106,17 +106,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                       className="history-mini-card"
                       style={{ opacity: 0.6, cursor: 'default' }}
                     >
-                      <div
-                        className="history-mini-thumb"
-                        style={{
-                          background: 'linear-gradient(145deg, #21070d, #11131d)',
-                          border: '1px solid rgba(216,176,91,0.4)',
-                          display: 'grid',
-                          placeItems: 'center',
-                          fontSize: '0.68rem',
-                          color: 'var(--champ-gold)',
-                        }}
-                      >
+                      <div className="history-mini-thumb history-mini-unflipped">
                         未翻
                       </div>
                       <div>
@@ -137,7 +127,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                     <img
                       src={assetUrl(def.photoPath)}
                       alt={def.title}
-                      className="history-mini-thumb"
+                      className={`history-mini-thumb ${def.orientation === 'landscape' ? 'is-landscape' : ''}`}
                       style={{ objectPosition: def.photoPosition || '50% 20%' }}
                     />
                     <div style={{ minWidth: 0, flex: 1 }}>
@@ -154,7 +144,11 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
                       <div style={{ fontSize: '0.8rem', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
                         {def.title}
                       </div>
-                      <div style={{ fontSize: '0.7rem', color: series.accentColor }}>
+                      <div
+                        className="series-accent"
+                        data-series={series.id}
+                        style={{ fontSize: '0.7rem', ['--s-accent' as string]: series.accentColor }}
+                      >
                         {series.name}
                       </div>
                     </div>

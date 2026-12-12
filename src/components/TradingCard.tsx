@@ -43,6 +43,8 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
   const useGoldInk = variantId === 'num_1' || variantId === 'auto_relic_5';
   const isHeritageGold = card.series === 'legends' || card.series === 'trophies';
   const isTrophyOrOne = card.series === 'trophies' || variantId === 'num_1';
+  const isLandscape = card.orientation === 'landscape';
+  const isContain = card.photoFit === 'contain';
   const enableTilt = interactive && !compact;
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
@@ -72,7 +74,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
 
   return (
     <div
-      className={`card-face card-front variant-${variantId} ${isHeritageGold ? 'is-heritage' : ''} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''} ${enableTilt ? 'has-tilt' : ''}`}
+      className={`card-face card-front variant-${variantId} ${isHeritageGold ? 'is-heritage' : ''} ${isLandscape ? 'is-landscape' : ''} ${isContain ? 'is-photo-contain' : ''} ${compact ? 'is-compact' : ''} ${!interactive ? 'is-static' : ''} ${enableTilt ? 'has-tilt' : ''}`}
       data-series={card.series}
       onClick={() => onClick && onClick()}
       onPointerMove={handlePointerMove}
@@ -89,14 +91,16 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
       aria-label={`${card.code} ${card.title} (${variant.name})`}
     >
       <div className="card-inner-frame">
-        <img
-          src={assetUrl(card.photoPath)}
-          alt={`${card.title} - ${card.subject}`}
-          loading="lazy"
-          className="card-fullbleed-photo"
-          style={{ objectPosition: card.photoPosition || '50% 20%' }}
-        />
-        <div className="card-bottom-vignette" aria-hidden="true" />
+        <div className="card-photo-viewport">
+          <img
+            src={assetUrl(card.photoPath)}
+            alt={`${card.title} - ${card.subject}`}
+            loading="lazy"
+            className="card-fullbleed-photo"
+            style={{ objectPosition: card.photoPosition || '50% 20%' }}
+          />
+          <div className="card-bottom-vignette" aria-hidden="true" />
+        </div>
         <div className="card-stock-microframe" aria-hidden="true" />
         {variantId !== 'base' && (
           <div className={`foil-overlay foil-${variantId}`} aria-hidden="true" />
@@ -217,9 +221,11 @@ export const TradingCard: React.FC<TradingCardProps> = ({
 }) => {
   const series = collection.seriesMap[card.series];
 
+  const isLandscape = card.orientation === 'landscape';
+
   return (
     <div
-      className={`card-flip-scene ${spotlight ? 'is-spotlight' : ''}`}
+      className={`card-flip-scene ${spotlight ? 'is-spotlight' : ''} ${isLandscape ? 'is-landscape' : ''}`}
       data-series={series.id}
     >
       <div className={`card-flip-inner ${revealed ? 'is-flipped' : ''}`}>

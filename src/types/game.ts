@@ -86,6 +86,8 @@ export interface CardDefinition {
   players?: string[];
   photoPath: string;
   photoPosition?: string;
+  orientation?: 'portrait' | 'landscape';
+  photoFit?: 'cover' | 'contain';
   photoSource: PhotoSourceInfo;
   isSpecialTheme: boolean;
   availableParallels: VariantId[];

@@ -41,7 +41,8 @@
     "jerseyNo": 12,
     "relicStyle": "suit_silver",
     "signaturePath": "/signatures-f1-2026/kimi-antonelli.svg",
-    "photoPosition": "0% 20%"
+    "photoPosition": "38% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 2,
@@ -84,7 +85,8 @@
     "jerseyNo": 63,
     "relicStyle": "suit_silver",
     "signaturePath": "/signatures-f1-2026/george-russell.svg",
-    "photoPosition": "50% 20%"
+    "photoPosition": "50% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 3,
@@ -128,7 +130,8 @@
     "jerseyNo": 3,
     "relicStyle": "suit_blue",
     "signaturePath": "/signatures-f1-2026/max-verstappen.svg",
-    "photoPosition": "0% 20%"
+    "photoPosition": "48% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 4,
@@ -171,7 +174,8 @@
     "jerseyNo": 6,
     "relicStyle": "suit_blue",
     "signaturePath": "/signatures-f1-2026/isack-hadjar.svg",
-    "photoPosition": "100% 20%"
+    "photoPosition": "52% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 5,
@@ -215,7 +219,8 @@
     "jerseyNo": 1,
     "relicStyle": "suit_papaya",
     "signaturePath": "/signatures-f1-2026/lando-norris.svg",
-    "photoPosition": "62% 20%"
+    "photoPosition": "52% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 6,
@@ -258,7 +263,8 @@
     "jerseyNo": 81,
     "relicStyle": "suit_papaya",
     "signaturePath": "/signatures-f1-2026/oscar-piastri.svg",
-    "photoPosition": "0% 20%"
+    "photoPosition": "48% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 7,
@@ -302,7 +308,8 @@
     "jerseyNo": 44,
     "relicStyle": "suit_red",
     "signaturePath": "/signatures-f1-2026/lewis-hamilton.svg",
-    "photoPosition": "50% 0%"
+    "photoPosition": "50% 12%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 8,
@@ -346,7 +353,8 @@
     "jerseyNo": 16,
     "relicStyle": "suit_red",
     "signaturePath": "/signatures-f1-2026/charles-leclerc.svg",
-    "photoPosition": "60% 20%"
+    "photoPosition": "50% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 9,
@@ -387,7 +395,8 @@
     "subsetTag": "2026 GRID",
     "jerseyNo": 30,
     "signaturePath": "/signatures-f1-2026/liam-lawson.svg",
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 14%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 10,
@@ -432,7 +441,8 @@
     "isRookie": true,
     "relicStyle": "suit_blue",
     "signaturePath": "/signatures-f1-2026/arvid-lindblad.svg",
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 11,
@@ -473,7 +483,8 @@
     "subsetTag": "2026 GRID",
     "jerseyNo": 10,
     "signaturePath": "/signatures-f1-2026/pierre-gasly.svg",
-    "photoPosition": "100% 20%"
+    "photoPosition": "62% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 12,
@@ -516,7 +527,8 @@
     "jerseyNo": 43,
     "relicStyle": "suit_blue",
     "signaturePath": "/signatures-f1-2026/franco-colapinto.svg",
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 13,
@@ -557,7 +569,8 @@
     "subsetTag": "2026 GRID",
     "jerseyNo": 31,
     "signaturePath": "/signatures-f1-2026/esteban-ocon.svg",
-    "photoPosition": "35% 20%"
+    "photoPosition": "46% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 14,
@@ -599,7 +612,8 @@
     "jerseyNo": 87,
     "relicStyle": "carbon_weave",
     "signaturePath": "/signatures-f1-2026/oliver-bearman.svg",
-    "photoPosition": "100% 20%"
+    "photoPosition": "58% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 15,
@@ -641,7 +655,8 @@
     "jerseyNo": 27,
     "relicStyle": "suit_silver",
     "signaturePath": "/signatures-f1-2026/nico-hulkenberg.svg",
-    "photoPosition": "50% 0%"
+    "photoPosition": "50% 12%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 16,
@@ -684,7 +699,8 @@
     "jerseyNo": 5,
     "relicStyle": "suit_silver",
     "signaturePath": "/signatures-f1-2026/gabriel-bortoleto.svg",
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 17,
@@ -726,7 +742,8 @@
     "jerseyNo": 55,
     "relicStyle": "suit_blue",
     "signaturePath": "/signatures-f1-2026/carlos-sainz.svg",
-    "photoPosition": "71% 20%"
+    "photoPosition": "62% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 18,
@@ -767,7 +784,8 @@
     "subsetTag": "2026 GRID",
     "jerseyNo": 23,
     "signaturePath": "/signatures-f1-2026/alexander-albon.svg",
-    "photoPosition": "0% 20%"
+    "photoPosition": "48% 14%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 19,
@@ -810,7 +828,8 @@
     "jerseyNo": 14,
     "relicStyle": "suit_teal",
     "signaturePath": "/signatures-f1-2026/fernando-alonso.svg",
-    "photoPosition": "96% 20%"
+    "photoPosition": "54% 14%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 20,
@@ -850,7 +869,8 @@
     "subsetTag": "2026 GRID",
     "jerseyNo": 18,
     "signaturePath": "/signatures-f1-2026/lance-stroll.svg",
-    "photoPosition": "4% 20%"
+    "photoPosition": "44% 14%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 21,
@@ -893,7 +913,8 @@
     "jerseyNo": 11,
     "relicStyle": "suit_gold",
     "signaturePath": "/signatures-f1-2026/sergio-perez.svg",
-    "photoPosition": "0% 20%"
+    "photoPosition": "48% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 22,
@@ -935,7 +956,8 @@
     "jerseyNo": 77,
     "relicStyle": "suit_gold",
     "signaturePath": "/signatures-f1-2026/valtteri-bottas.svg",
-    "photoPosition": "51% 20%"
+    "photoPosition": "52% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 23,
@@ -983,7 +1005,8 @@
       "score": "Pole + P1 · Mercedes",
       "event": "新规揭幕战乔治·拉塞尔杆位发车一举夺魁，为梅赛德斯开启统治级一年。"
     },
-    "photoPosition": "63% 20%"
+    "photoPosition": "50% 26%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 24,
@@ -1033,7 +1056,8 @@
       "score": "Maiden F1 Victory · Mercedes",
       "event": "上海国际赛车场螺旋弯极限超车，Kimi Antonelli 捧起职业生涯首座分站冠军奖杯。"
     },
-    "photoPosition": "50% 20%"
+    "photoPosition": "50% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 25,
@@ -1079,7 +1103,8 @@
       "score": "Back-to-Back Win · W17",
       "event": "安东内利在高速 S 弯连续刷新紫段，梅奔连下前三站。"
     },
-    "photoPosition": "52% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 26,
@@ -1126,7 +1151,8 @@
       "score": "Pole + P1 · Three-Peat",
       "event": "迈阿密高温柏油赛道拿下杆位并豪取三连胜，冠军势头无人能挡。"
     },
-    "photoPosition": "53% 20%"
+    "photoPosition": "53% 50%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 27,
@@ -1172,7 +1198,8 @@
       "score": "4th Straight · Antonelli",
       "event": "圣母岛赛道高频路肩博弈，安东内利四连胜追平前辈纪录。"
     },
-    "photoPosition": "51% 20%"
+    "photoPosition": "50% 56%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 28,
@@ -1221,7 +1248,8 @@
       "score": "Pole + P1 · 5 In A Row",
       "event": "在容错率不足一毫米的蒙特卡洛夺下杆位正赛双料桂冠，完成五连胜壮举。"
     },
-    "photoPosition": "52% 20%"
+    "photoPosition": "50% 46%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 29,
@@ -1271,7 +1299,8 @@
       "score": "P1 · Scuderia Ferrari Victory",
       "event": "Lewis Hamilton 驾驶法拉利战车称雄加泰罗尼亚赛道，终结银箭连胜！"
     },
-    "photoPosition": "44% 20%"
+    "photoPosition": "50% 52%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 30,
@@ -1317,7 +1346,8 @@
       "score": "Pole + Win · #63",
       "event": "奥地利阿尔卑斯山谷狂飙，63 号梅奔精准防守 DRS 超车攻势笑傲红牛环。"
     },
-    "photoPosition": "43% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 31,
@@ -1366,7 +1396,8 @@
       "score": "P1 · Leclerc Ferrari",
       "event": "夏尔·勒克莱尔在马格茨-贝克茨高速连弯果断晚刹车完成决胜超越，拿下银石冠军！"
     },
-    "photoPosition": "47% 20%"
+    "photoPosition": "50% 55%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 32,
@@ -1413,7 +1444,8 @@
       "score": "P1 · Antonelli 6th Win",
       "event": "安东内利利用主动开启尾翼一口气吸进尾流超车，阿登森林再取大捷。"
     },
-    "photoPosition": "34% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 33,
@@ -1462,7 +1494,8 @@
       "score": "P1 · Norris Season First",
       "event": "布达佩斯高温消耗战，诺里斯凭借神级 Undercut 策略赢下个人 2026 首胜。"
     },
-    "photoPosition": "50% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 34,
@@ -1508,7 +1541,8 @@
       "score": "Back-to-Back · McLaren",
       "event": "倾斜 18 度大倾角末弯呼啸而过，诺里斯背靠背再夺北海沿岸冠军。"
     },
-    "photoPosition": "36% 20%"
+    "photoPosition": "48% 56%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 35,
@@ -1558,7 +1592,8 @@
       "score": "Home P1 · Italian Hero",
       "event": "整个意大利陷入沸腾！安东内利在家乡蒙扎赢下职业生涯最动人的主场桂冠。"
     },
-    "photoPosition": "53% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 36,
@@ -1604,7 +1639,8 @@
       "score": "P1 · Russell 3rd Win",
       "event": "穿越狭长城堡弯后 2.2 公里大直道绝杀，拉塞尔揽下年度第 3 胜。"
     },
-    "photoPosition": "49% 20%"
+    "photoPosition": "50% 56%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 37,
@@ -1653,7 +1689,8 @@
       "score": "5 Season Wins · #3 RB22",
       "event": "季末美洲站接连爆发，3 号红牛战车多次贴墙刷出紫段惊艳全场。"
     },
-    "photoPosition": "33% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 38,
@@ -1703,7 +1740,8 @@
       "score": "WDC Clinched 4 Rounds Early!",
       "event": "Verstappen 拿下单站胜利，但 Antonelli 提前四站正式锁定 2026 年世界车手总冠军！"
     },
-    "photoPosition": "52% 20%"
+    "photoPosition": "50% 52%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 39,
@@ -1751,7 +1789,8 @@
       "score": "Pole + P1 · Under Neon Lights",
       "event": "赌城大道深夜低温极速厮杀，维斯塔潘在 Sphere 巨幕映照下夺下个人第 4 胜。"
     },
-    "photoPosition": "28% 20%"
+    "photoPosition": "50% 38%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 40,
@@ -1801,7 +1840,8 @@
       "score": "Hadjar Pole · Max P1 Finale",
       "event": "新星 Isack Hadjar 排位摘得 F1 生涯首个杆位，Max Verstappen 正赛捧杯画下 2026 句点。"
     },
-    "photoPosition": "49% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 41,
@@ -1843,7 +1883,8 @@
     ],
     "subsetTag": "SHAKEDOWN · W17",
     "relicStyle": "suit_silver",
-    "photoPosition": "51% 20%"
+    "photoPosition": "50% 52%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 42,
@@ -1884,7 +1925,8 @@
     ],
     "subsetTag": "SHAKEDOWN · SF-26",
     "relicStyle": "suit_red",
-    "photoPosition": "48% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 43,
@@ -1925,7 +1967,8 @@
     ],
     "subsetTag": "SHAKEDOWN · RB22",
     "relicStyle": "suit_blue",
-    "photoPosition": "49% 20%"
+    "photoPosition": "50% 56%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 44,
@@ -1966,7 +2009,8 @@
     ],
     "subsetTag": "SHAKEDOWN · MCL40",
     "relicStyle": "suit_papaya",
-    "photoPosition": "53% 20%"
+    "photoPosition": "50% 54%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 45,
@@ -2006,7 +2050,8 @@
     ],
     "subsetTag": "SHAKEDOWN · VCARB",
     "relicStyle": "suit_blue",
-    "photoPosition": "48% 20%"
+    "photoPosition": "50% 54%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 46,
@@ -2046,7 +2091,8 @@
     ],
     "subsetTag": "SHAKEDOWN · A526",
     "relicStyle": "suit_blue",
-    "photoPosition": "30% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 47,
@@ -2085,7 +2131,8 @@
     ],
     "subsetTag": "SHAKEDOWN · VF-26",
     "relicStyle": "carbon_weave",
-    "photoPosition": "45% 20%"
+    "photoPosition": "46% 58%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 48,
@@ -2126,7 +2173,8 @@
     ],
     "subsetTag": "AUDI DEBUT · R26",
     "relicStyle": "suit_silver",
-    "photoPosition": "54% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 49,
@@ -2166,7 +2214,8 @@
     ],
     "subsetTag": "SHAKEDOWN · FW48",
     "relicStyle": "suit_blue",
-    "photoPosition": "42% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 50,
@@ -2205,7 +2254,8 @@
     ],
     "subsetTag": "SHAKEDOWN · AMR26",
     "relicStyle": "suit_teal",
-    "photoPosition": "47% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 51,
@@ -2247,7 +2297,8 @@
     ],
     "subsetTag": "CADILLAC DEBUT",
     "relicStyle": "suit_gold",
-    "photoPosition": "31% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 52,
@@ -2295,7 +2346,8 @@
       "goals": "41 Wins · 65 Poles",
       "honors": "3× World Champion"
     },
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 53,
@@ -2343,7 +2395,8 @@
       "goals": "91 Wins · 77 FL",
       "honors": "7× World Champion"
     },
-    "photoPosition": "100% 20%"
+    "photoPosition": "52% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 54,
@@ -2390,7 +2443,8 @@
       "goals": "13 Wins · 14 Poles",
       "honors": "Last Italian Champion Pre-2026"
     },
-    "photoPosition": "100% 20%"
+    "photoPosition": "50% 28%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 55,
@@ -2436,7 +2490,8 @@
       "goals": "25 Wins · 33 Poles",
       "honors": "2× Champion · Indy 500"
     },
-    "photoPosition": "81% 20%"
+    "photoPosition": "58% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 56,
@@ -2484,7 +2539,8 @@
       "goals": "12 Wins · 18 Poles",
       "honors": "1978 F1 Champion · Cadillac Ambassador"
     },
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 57,
@@ -2531,7 +2587,8 @@
       "goals": "25 Wins · 24 Poles",
       "honors": "3× Champion · Mercedes Patriarch"
     },
-    "photoPosition": "50% 20%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 58,
@@ -2577,7 +2634,8 @@
       "goals": "51 Wins · 41 FL",
       "honors": "4× World Champion"
     },
-    "photoPosition": "65% 20%"
+    "photoPosition": "60% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 59,
@@ -2624,7 +2682,8 @@
       "goals": "53 Wins · 57 Poles",
       "honors": "4× Consecutive Champion"
     },
-    "photoPosition": "50% 90%"
+    "photoPosition": "50% 18%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 60,
@@ -2671,7 +2730,8 @@
       "goals": "21 Wins · 46 FL",
       "honors": "2007 World Champion"
     },
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 61,
@@ -2717,7 +2777,8 @@
       "goals": "20 Wins · 26 Poles",
       "honors": "2× World Champion"
     },
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 16%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 62,
@@ -2757,7 +2818,9 @@
     ],
     "subsetTag": "LIGHTNING LIDS",
     "relicStyle": "suit_blue",
-    "photoPosition": "57% 20%"
+    "photoPosition": "50% 46%",
+    "orientation": "portrait",
+    "photoFit": "contain"
   },
   {
     "cardNo": 63,
@@ -2797,7 +2860,9 @@
     ],
     "subsetTag": "LIGHTNING LIDS",
     "relicStyle": "suit_papaya",
-    "photoPosition": "48% 20%"
+    "photoPosition": "50% 46%",
+    "orientation": "portrait",
+    "photoFit": "contain"
   },
   {
     "cardNo": 64,
@@ -2837,7 +2902,9 @@
     ],
     "subsetTag": "LIGHTNING LIDS",
     "relicStyle": "suit_red",
-    "photoPosition": "51% 20%"
+    "photoPosition": "50% 46%",
+    "orientation": "portrait",
+    "photoFit": "contain"
   },
   {
     "cardNo": 65,
@@ -2876,7 +2943,8 @@
       "McLaren"
     ],
     "subsetTag": "PIT CREW GOLD",
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 45%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 66,
@@ -2915,7 +2983,8 @@
       "Red Bull Racing"
     ],
     "subsetTag": "LIGHTS OUT",
-    "photoPosition": "48% 20%"
+    "photoPosition": "50% 58%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 67,
@@ -2954,7 +3023,8 @@
       "Scuderia Ferrari"
     ],
     "subsetTag": "TRACK PROFILE",
-    "photoPosition": "71% 20%"
+    "photoPosition": "50% 55%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 68,
@@ -2993,7 +3063,8 @@
       "Mercedes-AMG"
     ],
     "subsetTag": "MONACO SKYLINE",
-    "photoPosition": "47% 20%"
+    "photoPosition": "50% 70%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 69,
@@ -3033,7 +3104,8 @@
     ],
     "subsetTag": "ARCHITECT · 9× WCC",
     "signaturePath": "/signatures-f1-2026/toto-wolff.svg",
-    "photoPosition": "100% 20%"
+    "photoPosition": "54% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 70,
@@ -3073,7 +3145,8 @@
     ],
     "subsetTag": "SCUDERIA · LEAD",
     "signaturePath": "/signatures-f1-2026/frederic-vasseur.svg",
-    "photoPosition": "38% 20%"
+    "photoPosition": "48% 15%",
+    "orientation": "portrait"
   },
   {
     "cardNo": 71,
@@ -3122,7 +3195,8 @@
       "liftDate": "2026-11-01 (Mexico City)",
       "venue": "Clinched 4 Rounds Early"
     },
-    "photoPosition": "52% 20%"
+    "photoPosition": "50% 52%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 72,
@@ -3169,7 +3243,8 @@
       "liftDate": "2026 Season",
       "venue": "Brackley · Brixworth"
     },
-    "photoPosition": "58% 20%"
+    "photoPosition": "50% 16%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 73,
@@ -3218,7 +3293,8 @@
       "liftDate": "341 Championship Points",
       "venue": "Oracle Red Bull Racing"
     },
-    "photoPosition": "48% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 74,
@@ -3267,7 +3343,8 @@
       "liftDate": "284 Championship Points",
       "venue": "McLaren F1 Team"
     },
-    "photoPosition": "50% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 75,
@@ -3316,7 +3393,8 @@
       "liftDate": "Spanish GP Victory",
       "venue": "Autodromo Nazionale Monza"
     },
-    "photoPosition": "53% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 76,
@@ -3365,7 +3443,8 @@
       "liftDate": "P2 Constructors Anchor",
       "venue": "Scuderia Ferrari HP"
     },
-    "photoPosition": "64% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 77,
@@ -3414,7 +3493,8 @@
       "liftDate": "292 Championship Points",
       "venue": "Mercedes-AMG Petronas"
     },
-    "photoPosition": "52% 20%"
+    "photoPosition": "50% 56%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 78,
@@ -3461,7 +3541,8 @@
       "liftDate": "22 Cars · 11 Constructors",
       "venue": "Audi & Cadillac Arrival"
     },
-    "photoPosition": "47% 20%"
+    "photoPosition": "50% 50%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 79,
@@ -3508,7 +3589,8 @@
       "liftDate": "Grand Prix Sunday",
       "venue": "FIA Podium Stage"
     },
-    "photoPosition": "0% 20%"
+    "photoPosition": "50% 22%",
+    "orientation": "landscape"
   },
   {
     "cardNo": 80,
@@ -3556,6 +3638,7 @@
       "liftDate": "New Name: Kimi Antonelli",
       "venue": "The Diamond Tin Ultimate Grail"
     },
-    "photoPosition": "50% 100%"
+    "photoPosition": "50% 46%",
+    "orientation": "portrait"
   }
 ]

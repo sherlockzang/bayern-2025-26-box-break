@@ -219,6 +219,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         currentPulled.revealed &&
         (vCfg.isAuto || vCfg.isRelic || currentPulled.printRun === 1 || vCfg.rarityRank >= 8);
 
+      const isCurrentLandscape = def?.orientation === 'landscape';
+
       const handleNextCard = () => {
         if (nextUnrevealedAfterCurrent !== -1) {
           setSpotlightIndex(nextUnrevealedAfterCurrent);
@@ -274,22 +276,18 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               <div
                 className="spotlight-hit-banner variant-accent"
                 data-variant={currentPulled.variantId}
-                style={{
-                  ['--v-accent' as string]: vCfg.badgeColor,
-                  borderColor: `${vCfg.badgeColor}66`,
-                  background: `${vCfg.badgeColor}18`,
-                }}
+                style={{ ['--v-accent' as string]: vCfg.badgeColor }}
               >
                 <Sparkles size={14} />
                 <span>{hitCallout}</span>
               </div>
             )}
 
-            <div className={`spotlight-stack-wrap ${hitAuraClass}`}>
+            <div className={`spotlight-stack-wrap ${hitAuraClass} ${isCurrentLandscape ? 'is-landscape' : ''}`}>
               {showHitShockwave && (
                 <div
                   key={`wave-${currentPulled.instanceId}`}
-                  className="hit-shockwave-ring"
+                  className={`hit-shockwave-ring ${isCurrentLandscape ? 'is-landscape' : ''}`}
                   style={{ ['--hit-color' as string]: vCfg.badgeColor }}
                   aria-hidden="true"
                 />
@@ -317,8 +315,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               )}
               {idx < cards.length - 1 && (
                 <>
-                  <div className="stack-shadow-card stack-back-2" />
-                  <div className="stack-shadow-card stack-back-1" />
+                  <div className={`stack-shadow-card stack-back-2 ${isCurrentLandscape ? 'is-landscape' : ''}`} />
+                  <div className={`stack-shadow-card stack-back-1 ${isCurrentLandscape ? 'is-landscape' : ''}`} />
                 </>
               )}
               {def && (
@@ -391,7 +389,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                     type="button"
                     className={`spotlight-thumb-slot ${isCurrent ? 'is-current' : ''} ${
                       slotCard.revealed ? 'is-revealed' : ''
-                    }`}
+                    } ${slotCard.revealed && sDef?.orientation === 'landscape' ? 'is-landscape-thumb' : ''}`}
                     onClick={() => setSpotlightIndex(sIdx)}
                     title={slotCard.revealed && sDef ? sDef.title : `第 ${sIdx + 1} 张`}
                   >
@@ -433,6 +431,12 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     // Full 5-card Pack Review after all 5 cards are revealed
     const newCardsInPack = cards.filter((c) => c.isNewCardNo).length;
     const specialHitsInPack = cards.filter((c) => c.variantId !== 'base').length;
+    const hasLandscapeInPack = cards.some(
+      (c) => catalogMap.get(c.cardNo)?.orientation === 'landscape'
+    );
+    const portraitCountInPack = cards.filter(
+      (c) => catalogMap.get(c.cardNo)?.orientation !== 'landscape'
+    ).length;
 
     return (
       <div className="rip-stage">
@@ -477,14 +481,14 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           </button>
         </div>
 
-        <div className="rip-cards-row">
+        <div className={`rip-cards-row ${hasLandscapeInPack ? 'has-landscape' : ''}`}>
           {cards.map((pulled, rIdx) => {
             const def = catalogMap.get(pulled.cardNo);
             if (!def) return null;
             return (
               <div
                 key={pulled.instanceId}
-                className="rip-review-item"
+                className={`rip-review-item ${def.orientation === 'landscape' ? 'is-landscape' : ''}`}
                 style={{
                   display: 'flex',
                   flexDirection: 'column',
@@ -532,7 +536,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           })}
 
           <div
-            className="rip-review-item rip-next-pack-slot"
+            className={`rip-review-item rip-next-pack-slot ${
+              hasLandscapeInPack && portraitCountInPack % 2 === 0 ? 'is-full-bar' : ''
+            }`}
             style={{ ['--stagger-i' as string]: cards.length }}
           >
             <button
@@ -653,7 +659,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '12px', marginBottom: '22px' }}>
           <div className="detail-section">
             <h4>{labels.stat3Label} 特卡</h4>
-            <div style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: '#60A5FA' }}>
+            <div className="stat-num-blue" style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)' }}>
               {autoOrRelicHits.length} 张
             </div>
             <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
@@ -708,11 +714,15 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                     <img
                       src={assetUrl(def.photoPath)}
                       alt={def.title}
-                      className="history-mini-thumb"
+                      className={`history-mini-thumb ${def.orientation === 'landscape' ? 'is-landscape' : ''}`}
                       style={{ objectPosition: def.photoPosition || '50% 20%' }}
                     />
                     <div style={{ minWidth: 0 }}>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: variant.badgeColor, fontWeight: 700 }}>
+                      <div
+                        className="variant-accent"
+                        data-variant={variant.id}
+                        style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', ['--v-accent' as string]: variant.badgeColor, fontWeight: 700 }}
+                      >
                         {h.serialNumber ? formatSerial(h.serialNumber, h.printRun!) : variant.shortLabel} · 第{h.packNumber}包
                       </div>
                       <div style={{ fontSize: '0.82rem', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -828,9 +838,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               style={{ width: `${(openedSet.size / packsPerBox) * 100}%` }}
             />
           </div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: 'rgba(244,245,248,0.82)', position: 'relative', zIndex: 1 }}>
+          <div className="box-hero-progress-meta">
             <span>已拆 {openedSet.size} / {packsPerBox} 包</span>
-            <strong style={{ color: '#fde047' }}>剩余 {remainingPacks} 包</strong>
+            <strong className="box-hero-remaining">剩余 {remainingPacks} 包</strong>
           </div>
         </div>
 
@@ -852,7 +862,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div className="box-hit-tracker-grid">
             <div className="box-hit-stat">
               <span>{labels.stat1Label}</span>
-              <strong style={{ color: '#38BDF8' }}>{boxStaticFoilCount}</strong>
+              <strong className="stat-num-cyan">{boxStaticFoilCount}</strong>
             </div>
             <div className="box-hit-stat">
               <span>{labels.stat2Label}</span>
@@ -860,13 +870,17 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             </div>
             <div className="box-hit-stat">
               <span>{labels.stat3Label}</span>
-              <strong style={{ color: '#60A5FA' }}>{boxAutoRelicCount}</strong>
+              <strong className="stat-num-blue">{boxAutoRelicCount}</strong>
             </div>
             <div className="box-hit-stat">
               <span>{labels.stat4Label}</span>
-              <strong className="variant-accent" data-variant="num_1" style={{ ['--v-accent' as string]: boxOneOfOneCount > 0 ? '#FDE047' : 'var(--status-success)' }}>
-                {boxOneOfOneCount > 0 ? boxOneOfOneCount : 'LIVE'}
-              </strong>
+              {boxOneOfOneCount > 0 ? (
+                <strong className="variant-accent" data-variant="num_1" style={{ ['--v-accent' as string]: '#FDE047' }}>
+                  {boxOneOfOneCount}
+                </strong>
+              ) : (
+                <strong style={{ color: 'var(--status-success)' }}>LIVE</strong>
+              )}
             </div>
           </div>
           <div className="rainbow-guide-strip" aria-label="平行版本彩虹阶梯">
@@ -915,7 +929,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                     <img
                       src={assetUrl(def.photoPath)}
                       alt={def.title}
-                      className="history-mini-thumb"
+                      className={`history-mini-thumb ${def.orientation === 'landscape' ? 'is-landscape' : ''}`}
                       style={{ objectPosition: def.photoPosition || '50% 20%' }}
                     />
                     <div style={{ minWidth: 0, flex: 1 }}>

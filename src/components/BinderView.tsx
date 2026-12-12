@@ -180,6 +180,10 @@ export const BinderView: React.FC<BinderViewProps> = ({
   const progressPct = catalog.length
     ? Math.round((uniqueOwnedCount / catalog.length) * 1000) / 10
     : 0;
+  const hasLandscapeCards = useMemo(
+    () => filteredCards.some((c) => c.orientation === 'landscape'),
+    [filteredCards]
+  );
 
   return (
     <div>
@@ -264,7 +268,11 @@ export const BinderView: React.FC<BinderViewProps> = ({
                     marginBottom: '6px',
                   }}
                 >
-                  <span style={{ fontSize: '0.82rem', fontWeight: 700, color: sp.accentColor }}>
+                  <span
+                    className="series-accent"
+                    data-series={sp.id}
+                    style={{ fontSize: '0.82rem', fontWeight: 700, ['--s-accent' as string]: sp.accentColor }}
+                  >
                     {sp.name}
                   </span>
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
@@ -280,10 +288,12 @@ export const BinderView: React.FC<BinderViewProps> = ({
                   }}
                 >
                   <div
+                    className="series-bar-fill"
+                    data-series={sp.id}
                     style={{
                       width: `${pct}%`,
                       height: '100%',
-                      background: sp.accentColor,
+                      ['--s-accent' as string]: sp.accentColor,
                     }}
                   />
                 </div>
@@ -402,9 +412,10 @@ export const BinderView: React.FC<BinderViewProps> = ({
           </button>
         </div>
       ) : (
-        <div className="binder-grid">
+        <div className={`binder-grid ${hasLandscapeCards ? 'has-landscape' : ''}`}>
           {filteredCards.map((card) => {
             const entry = binder[card.cardNo];
+            const isLandscape = card.orientation === 'landscape';
             if (!entry) {
               const s = seriesMap[card.series];
               const showDistinctSubject = card.subject.toLowerCase() !== card.title.toLowerCase();
@@ -412,7 +423,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
                 <button
                   key={card.cardNo}
                   type="button"
-                  className="binder-slot-unowned"
+                  className={`binder-slot-unowned ${isLandscape ? 'is-landscape' : ''}`}
                   onClick={() => onInspectCard(card.cardNo)}
                 >
                   <img
@@ -430,9 +441,10 @@ export const BinderView: React.FC<BinderViewProps> = ({
                   </div>
                   <div style={{ position: 'relative', zIndex: 2 }}>
                     <span
-                      className="series-pill"
+                      className="series-pill series-accent"
+                      data-series={s.id}
                       style={{
-                        color: s.accentColor,
+                        ['--s-accent' as string]: s.accentColor,
                         border: `1px solid ${s.accentColor}44`,
                         display: 'inline-block',
                         marginBottom: '6px',
@@ -463,7 +475,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
             const highestCfg = variantMap[highestVariant];
 
             return (
-              <div key={card.cardNo} className="binder-owned-wrap">
+              <div key={card.cardNo} className={`binder-owned-wrap ${isLandscape ? 'is-landscape' : ''}`}>
                 <TradingCard
                   collection={collection}
                   card={card}

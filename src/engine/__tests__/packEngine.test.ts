@@ -607,4 +607,17 @@ describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
     expect(parseImportedSaveStrict(legacyFcbJson, 'f1-2026-tin').save).toBeNull();
     expect(parseImportedSaveStrict(JSON.stringify(tinSave), 'f1-2026-tin').save).not.toBeNull();
   });
+
+  it('validates orientation and photoFit metadata across all 140 F1 cards', () => {
+    const f1All = [...F1_COLLECTION.catalog, ...F1_2026_TIN_COLLECTION.catalog];
+    expect(f1All).toHaveLength(140);
+    for (const c of f1All) {
+      expect(['portrait', 'landscape']).toContain(c.orientation);
+      if (c.photoFit !== undefined) {
+        expect(['cover', 'contain']).toContain(c.photoFit);
+      }
+    }
+    const landscapeCars = f1All.filter((c) => c.series === 'duos_team');
+    expect(landscapeCars.every((c) => c.orientation === 'landscape')).toBe(true);
+  });
 });

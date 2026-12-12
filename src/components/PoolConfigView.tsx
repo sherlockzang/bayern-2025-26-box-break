@@ -244,7 +244,11 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
                 return (
                   <div key={s.id} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px' }}>
                     <div>
-                      <span style={{ color: s.accentColor, fontWeight: 700, fontSize: '0.86rem' }}>
+                      <span
+                        className="series-accent"
+                        data-series={s.id}
+                        style={{ ['--s-accent' as string]: s.accentColor, fontWeight: 700, fontSize: '0.86rem' }}
+                      >
                         {s.name}
                       </span>
                       <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)', marginLeft: '6px' }}>

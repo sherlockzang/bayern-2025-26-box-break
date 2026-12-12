@@ -92,30 +92,32 @@ export const CollectionSwitcherModal: React.FC<CollectionSwitcherModalProps> = (
                 }}
               >
                 <div className="switcher-box-top">
-                  <div className="switcher-brand-row">
+                  <div className="switcher-top-strip">
+                    <span className="switcher-sport-badge">{col.labels.switcherBadge}</span>
+                    {isActive ? (
+                      <span className="switcher-active-pill">
+                        <CheckCircle2 size={13} /> 当前卡盒
+                      </span>
+                    ) : (
+                      col.labels.switcherPillTag && (
+                        <span className="switcher-feature-pill">{col.labels.switcherPillTag}</span>
+                      )
+                    )}
+                  </div>
+                  <div className="switcher-logo-lockup">
                     <img
                       src={assetUrl(col.crestAsset)}
                       alt={col.crestAlt}
+                      data-logo-id={col.id}
                       className={`switcher-crest${col.crestShape === 'wide' ? ' is-wide-logo' : ''}`}
                     />
-                    <div className="switcher-brand-meta">
-                      <span className="switcher-sport-badge">{col.labels.switcherBadge}</span>
-                      <img
-                        src={assetUrl(col.logoAsset)}
-                        alt={col.logoAlt}
-                        className="switcher-topps-logo"
-                      />
-                    </div>
+                    <span className="switcher-logo-sep" aria-hidden="true" />
+                    <img
+                      src={assetUrl(col.logoAsset)}
+                      alt={col.logoAlt}
+                      className="switcher-topps-logo"
+                    />
                   </div>
-                  {isActive ? (
-                    <span className="switcher-active-pill">
-                      <CheckCircle2 size={13} /> 当前卡盒
-                    </span>
-                  ) : (
-                    col.labels.switcherPillTag && (
-                      <span className="switcher-feature-pill">{col.labels.switcherPillTag}</span>
-                    )
-                  )}
                 </div>
 
                 <div className="switcher-box-body">

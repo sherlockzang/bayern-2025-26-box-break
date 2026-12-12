@@ -117,6 +117,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
   const previewPrintRun = pvCfg.isNumbered ? pvCfg.printRun : undefined;
   const showAuto = Boolean(pvCfg.isAuto && card.supportsAuto && card.signaturePath);
   const showRelic = Boolean(pvCfg.isRelic && card.supportsRelic);
+  const isLandscape = card.orientation === 'landscape';
   const displayPlayers = card.players?.some((p) => /[A-Za-z]/.test(p))
     ? card.players.filter((p) => /[A-Za-z]/.test(p))
     : card.players ?? [];
@@ -148,9 +149,9 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
       aria-modal="true"
       aria-label={`${card.code} ${card.title} 详情`}
     >
-      <div className="modal-panel">
+      <div className={`modal-panel ${isLandscape ? 'is-landscape' : ''}`}>
         <div className="modal-left">
-          <div className="modal-flip-scene modal-card-preview-box">
+          <div className={`modal-flip-scene modal-card-preview-box ${isLandscape ? 'is-landscape' : ''}`}>
             <div className={`modal-flip-inner ${showCardBack ? 'is-flipped' : ''}`}>
               <div className="modal-flip-face modal-flip-face-front">
                 <ToppsCardFront
@@ -165,7 +166,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                 />
               </div>
               <div
-                className="modal-flip-face modal-flip-face-back topps-editorial-back"
+                className={`modal-flip-face modal-flip-face-back topps-editorial-back ${isLandscape ? 'is-landscape' : ''}`}
                 onClick={() => setShowCardBack(false)}
                 role="button"
                 tabIndex={showCardBack ? 0 : -1}
@@ -372,9 +373,10 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   {card.code} / {totalCards}
                 </span>
                 <span
-                  className="series-pill"
+                  className="series-pill series-accent"
+                  data-series={series.id}
                   style={{
-                    color: series.accentColor,
+                    ['--s-accent' as string]: series.accentColor,
                     border: `1px solid ${series.accentColor}44`,
                     fontSize: '0.76rem',
                     padding: '2px 8px',
@@ -383,12 +385,12 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   {series.name} · {series.subsetTag}
                 </span>
                 {card.supportsAuto && (
-                  <span className="tag-chip" style={{ color: '#60A5FA', borderColor: '#60A5FA44' }}>
+                  <span className="tag-chip tag-chip-auto">
                     <PenTool size={12} /> 含签字版
                   </span>
                 )}
                 {card.supportsRelic && (
-                  <span className="tag-chip" style={{ color: '#FB923C', borderColor: '#FB923C44' }}>
+                  <span className="tag-chip tag-chip-relic">
                     <Shirt size={12} /> 含物料版
                   </span>
                 )}
@@ -738,7 +740,8 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   href={card.photoSource.originPage}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ color: '#38bdf8', display: 'inline-flex', alignItems: 'center', gap: 4, textDecoration: 'none' }}
+                  className="source-link-primary"
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: 4, textDecoration: 'none' }}
                 >
                   原页面 <ExternalLink size={12} />
                 </a>
