@@ -413,7 +413,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       </>
                     ) : (
                       <div className="slot-unflipped-mini">
-                        <img src={assetUrl(collection.crestAsset)} alt="" />
+                        <img
+                          src={assetUrl(collection.compactCrestAsset ?? collection.crestAsset)}
+                          alt=""
+                          className={collection.crestShape === 'wide' ? 'is-wide-logo' : undefined}
+                        />
                         <span>#{sIdx + 1}</span>
                       </div>
                     )}
@@ -552,7 +556,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 <img
                   src={assetUrl(collection.crestAsset)}
                   alt={collection.crestAlt}
-                  className="rip-next-pack-crest"
+                  className={`rip-next-pack-crest${
+                    collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                  }`}
                 />
                 <span className="rip-next-pack-kicker">PACK COMPLETE</span>
                 <strong className="rip-next-pack-title">本包战果</strong>
@@ -776,7 +782,13 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             <div className="rip-foil-body">
               <div className="pack-foil-seam" aria-hidden="true" />
               <div className="rip-foil-center">
-                <img src={assetUrl(collection.crestAsset)} alt="" className="rip-foil-crest" />
+                <img
+                  src={assetUrl(collection.crestAsset)}
+                  alt=""
+                  className={`rip-foil-crest${
+                    collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                  }`}
+                />
                 <img src={assetUrl(collection.logoAsset)} alt={collection.logoAlt} className="rip-foil-logo" />
                 <div className="rip-foil-sub">{labels.ripFoilSub}</div>
               </div>
@@ -793,9 +805,15 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         <div className="box-visual-hero">
           <div className="box-hero-glint" aria-hidden="true" />
           <div className="box-hero-watermark" aria-hidden="true" />
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', position: 'relative', zIndex: 1 }}>
-            <img src={assetUrl(collection.logoAsset)} alt={collection.logoAlt} style={{ height: '24px', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }} />
-            <img src={assetUrl(collection.crestAsset)} alt={collection.crestAlt} style={{ width: '36px', height: '36px', filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.55))' }} />
+          <div className="box-hero-brand-row">
+            <img src={assetUrl(collection.logoAsset)} alt={collection.logoAlt} className="box-hero-brand-logo" />
+            <img
+              src={assetUrl(collection.crestAsset)}
+              alt={collection.crestAlt}
+              className={`box-hero-crest${
+                collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+              }`}
+            />
           </div>
           <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroSeal}</div>
           <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroKicker}</div>
@@ -958,7 +976,13 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                   <div className="pack-top-row">
                     <div className="pack-num-label">PACK {String(packNo).padStart(2, '0')}</div>
                     {!isOpened && (
-                      <img src={assetUrl(collection.crestAsset)} alt="" className="pack-mini-crest" />
+                      <img
+                        src={assetUrl(collection.compactCrestAsset ?? collection.crestAsset)}
+                        alt=""
+                        className={`pack-mini-crest${
+                          collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                        }`}
+                      />
                     )}
                   </div>
                   <div className="pack-center-brand">

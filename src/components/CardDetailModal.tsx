@@ -188,7 +188,9 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   <img
                     src={assetUrl(collection.crestAsset)}
                     alt={collection.crestAlt}
-                    className="ed-back-crest"
+                    className={`ed-back-crest${
+                      collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                    }`}
                   />
                 </div>
 
@@ -263,7 +265,9 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     src={assetUrl(collection.crestAsset)}
                     alt=""
                     aria-hidden="true"
-                    className="ed-back-watermark"
+                    className={`ed-back-watermark${
+                      collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                    }`}
                   />
                   <div className="ed-back-kicker">
                     {card.matchMeta

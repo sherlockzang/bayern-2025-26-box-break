@@ -96,7 +96,7 @@ export const CollectionSwitcherModal: React.FC<CollectionSwitcherModalProps> = (
                     <img
                       src={assetUrl(col.crestAsset)}
                       alt={col.crestAlt}
-                      className="switcher-crest"
+                      className={`switcher-crest${col.crestShape === 'wide' ? ' is-wide-logo' : ''}`}
                     />
                     <div className="switcher-brand-meta">
                       <span className="switcher-sport-badge">{col.labels.switcherBadge}</span>

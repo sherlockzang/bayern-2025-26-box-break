@@ -85,6 +85,8 @@ export interface CollectionDefinition {
   id: CollectionId;
   storageKey: string;
   crestAsset: string;
+  compactCrestAsset?: string;
+  crestShape: 'circle' | 'wide';
   crestAlt: string;
   logoAsset: string;
   logoAlt: string;
@@ -107,9 +109,10 @@ export const FCB_COLLECTION: CollectionDefinition = {
   id: 'fcb-2025-26',
   storageKey: 'fcb_2526_box_break_v1',
   crestAsset: '/assets/fcb-crest.png',
+  crestShape: 'circle',
   crestAlt: 'FC Bayern München',
-  logoAsset: '/assets/topps-now-logo.svg',
-  logoAlt: 'topps NOW',
+  logoAsset: '/assets/topps-official.svg',
+  logoAlt: 'Topps',
   accentColor: '#DC052D',
   catalog: CARD_CATALOG,
   catalogMap: CATALOG_MAP,
@@ -482,10 +485,12 @@ const F1_POOL_CONFIG: PoolConfig = {
 export const F1_COLLECTION: CollectionDefinition = {
   id: 'f1-2025',
   storageKey: 'f1_2025_box_break_v1',
-  crestAsset: '/assets/f1-emblem.svg',
-  crestAlt: 'Formula 1 75th',
-  logoAsset: '/assets/topps-chrome-f1-logo.svg',
-  logoAlt: 'topps CHROME',
+  crestAsset: '/assets/f1-75-official.svg',
+  compactCrestAsset: '/assets/f1-official.svg',
+  crestShape: 'wide',
+  crestAlt: 'Formula 1 75th Anniversary',
+  logoAsset: '/assets/topps-official.svg',
+  logoAlt: 'Topps',
   accentColor: '#E10600',
   catalog: F1_CARDS,
   catalogMap: new Map(F1_CARDS.map((card) => [card.cardNo, card])),
@@ -860,10 +865,12 @@ const F1_2026_TIN_POOL_CONFIG: PoolConfig = {
 export const F1_2026_TIN_COLLECTION: CollectionDefinition = {
   id: 'f1-2026-tin',
   storageKey: 'f1_2026_now_tin_box_break_v1',
-  crestAsset: '/assets/f1-2026-tin-emblem.svg',
-  crestAlt: 'F1 2026 Topps NOW Tin Crest',
-  logoAsset: '/assets/topps-now-logo.svg',
-  logoAlt: 'Topps NOW',
+  crestAsset: '/assets/f1-official.svg',
+  compactCrestAsset: '/assets/f1-official.svg',
+  crestShape: 'wide',
+  crestAlt: 'Formula 1',
+  logoAsset: '/assets/topps-official.svg',
+  logoAlt: 'Topps',
   accentColor: '#E10600',
   catalog: F1_2026_TIN_CARDS,
   catalogMap: new Map<number, CardDefinition>(

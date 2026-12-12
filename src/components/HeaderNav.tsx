@@ -327,7 +327,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
           <img
             src={assetUrl(collection.crestAsset)}
             alt={collection.crestAlt}
-            className="club-crest-img"
+            className={`club-crest-img${collection.crestShape === 'wide' ? ' is-wide-logo' : ''}`}
           />
           <div className="brand-titles">
             <h1>

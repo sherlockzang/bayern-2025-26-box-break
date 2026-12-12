@@ -66,7 +66,7 @@ export const App: React.FC = () => {
     }
     const favicon = document.querySelector('link[rel="icon"]');
     if (favicon) {
-      favicon.setAttribute('href', assetUrl(collection.crestAsset));
+      favicon.setAttribute('href', assetUrl(collection.compactCrestAsset ?? collection.crestAsset));
     }
   }, [save.preferences.theme, collection]);
 

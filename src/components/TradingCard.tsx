@@ -161,9 +161,13 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
                 : undefined
             }
           >
-            <div className="topps-bar-crest-wrap">
+            <div
+              className={`topps-bar-crest-wrap${
+                collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+              }`}
+            >
               <img
-                src={assetUrl(collection.crestAsset)}
+                src={assetUrl(collection.compactCrestAsset ?? collection.crestAsset)}
                 alt={collection.crestAlt}
                 className="topps-bar-crest"
               />
@@ -237,7 +241,11 @@ export const TradingCard: React.FC<TradingCardProps> = ({
             </div>
 
             <div className="topps-back-center">
-              <div className="topps-back-ring">
+              <div
+                className={`topps-back-ring${
+                  collection.crestShape === 'wide' ? ' is-wide-logo' : ''
+                }`}
+              >
                 <img
                   src={assetUrl(collection.crestAsset)}
                   alt={collection.crestAlt}
