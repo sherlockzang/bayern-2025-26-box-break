@@ -1,0 +1,153 @@
+import React, { useEffect } from 'react';
+import { CheckCircle2, Layers, Sparkles, X } from 'lucide-react';
+import { COLLECTIONS } from '../config/collections';
+import { getCollectionProgressSummary } from '../engine/storage';
+import type { CollectionId } from '../types/game';
+import { assetUrl } from '../utils/assetUrl';
+
+interface CollectionSwitcherModalProps {
+  isOpen: boolean;
+  activeCollectionId: CollectionId;
+  activeUniqueOwned: number;
+  activeBoxNumber: number;
+  activeTotalPacksOpened: number;
+  onSelectCollection: (id: CollectionId) => void;
+  onClose: () => void;
+}
+
+export const CollectionSwitcherModal: React.FC<CollectionSwitcherModalProps> = ({
+  isOpen,
+  activeCollectionId,
+  activeUniqueOwned,
+  activeBoxNumber,
+  activeTotalPacksOpened,
+  onSelectCollection,
+  onClose,
+}) => {
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
+  if (!isOpen) return null;
+
+  return (
+    <div
+      className="modal-backdrop switcher-backdrop"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+      role="dialog"
+      aria-modal="true"
+      aria-label="切换收藏卡盒系列"
+    >
+      <div className="switcher-panel">
+        <div className="switcher-header">
+          <div>
+            <div className="switcher-kicker">TOPPS HOBBY VAULT · MULTI-COLLECTION</div>
+            <h2 className="switcher-heading">选择要拆的卡盒系列</h2>
+            <p className="switcher-sub">
+              每个球队 / 赛季卡盒拥有完全独立的图鉴、编号池与拆包存档，切换互不干扰。
+            </p>
+          </div>
+          <button
+            type="button"
+            className="icon-btn"
+            onClick={onClose}
+            aria-label="关闭切换窗口"
+          >
+            <X size={18} />
+          </button>
+        </div>
+
+        <div className="switcher-grid">
+          {COLLECTIONS.map((col) => {
+            const isActive = col.id === activeCollectionId;
+            const summary = isActive
+              ? {
+                  uniqueOwned: activeUniqueOwned,
+                  boxNumber: activeBoxNumber,
+                  totalPacksOpened: activeTotalPacksOpened,
+                }
+              : getCollectionProgressSummary(col.id);
+            const total = col.catalog.length;
+            const pct = total > 0 ? Math.round((summary.uniqueOwned / total) * 1000) / 10 : 0;
+
+            return (
+              <button
+                key={col.id}
+                type="button"
+                className={`switcher-box-card ${isActive ? 'is-active' : ''}`}
+                data-collection-preview={col.id}
+                style={{ ['--col-accent' as string]: col.accentColor }}
+                onClick={() => {
+                  onSelectCollection(col.id);
+                  onClose();
+                }}
+              >
+                <div className="switcher-box-top">
+                  <div className="switcher-brand-row">
+                    <img
+                      src={assetUrl(col.crestAsset)}
+                      alt={col.crestAlt}
+                      className="switcher-crest"
+                    />
+                    <div className="switcher-brand-meta">
+                      <span className="switcher-sport-badge">{col.labels.switcherBadge}</span>
+                      <img
+                        src={assetUrl(col.logoAsset)}
+                        alt={col.logoAlt}
+                        className="switcher-topps-logo"
+                      />
+                    </div>
+                  </div>
+                  {isActive && (
+                    <span className="switcher-active-pill">
+                      <CheckCircle2 size={13} /> 当前卡盒
+                    </span>
+                  )}
+                </div>
+
+                <div className="switcher-box-body">
+                  <h3 className="switcher-box-title">{col.labels.brandTitleFull}</h3>
+                  <p className="switcher-box-desc">{col.labels.heroSummaryDesc}</p>
+                </div>
+
+                <div className="switcher-box-stats">
+                  <div className="switcher-progress-row">
+                    <span>
+                      图鉴 <strong>{summary.uniqueOwned}</strong> / {total} ({pct}%)
+                    </span>
+                    <span className="switcher-box-num">
+                      第 {summary.boxNumber} 盒 · {summary.totalPacksOpened} 包
+                    </span>
+                  </div>
+                  <div className="switcher-progress-track">
+                    <div
+                      className="switcher-progress-fill"
+                      style={{ width: `${pct}%`, background: col.accentColor }}
+                    />
+                  </div>
+                </div>
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="switcher-footer-note">
+          <Layers size={14} />
+          <span>支持持续扩展更多球队与赛季卡盒</span>
+          <span className="switcher-sep">·</span>
+          <Sparkles size={13} />
+          <span>深/浅色与音效偏好跨盒同步</span>
+        </div>
+      </div>
+    </div>
+  );
+};

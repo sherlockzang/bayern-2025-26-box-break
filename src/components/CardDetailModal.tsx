@@ -15,11 +15,10 @@ import {
   Users,
   X,
 } from 'lucide-react';
+import type { CollectionDefinition } from '../config/collections';
 import {
   formatSerial,
   getCardNumberedVariants,
-  SERIES_MAP,
-  VARIANT_MAP,
 } from '../config/poolConfig';
 import { getBinderCardTotalCount, getRemainingSerials } from '../engine/packEngine';
 import { ToppsCardFront } from './TradingCard';
@@ -31,6 +30,7 @@ import type {
 } from '../types/game';
 
 interface CardDetailModalProps {
+  collection: CollectionDefinition;
   card: CardDefinition | null;
   binderEntry?: BinderCardEntry;
   issuedSerials: Record<string, number[]>;
@@ -40,13 +40,15 @@ interface CardDetailModalProps {
 }
 
 export const CardDetailModal: React.FC<CardDetailModalProps> = ({
+  collection,
   card,
   binderEntry,
   issuedSerials,
-  totalCards = 280,
+  totalCards = collection.catalog.length,
   onNavigateCard,
   onClose,
 }) => {
+  const { seriesMap, variantMap, labels } = collection;
   const [previewVariant, setPreviewVariant] = useState<VariantId>('base');
   const [showCardBack, setShowCardBack] = useState(false);
 
@@ -55,7 +57,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
     setShowCardBack(false);
     if (binderEntry?.numberedCopies.length) {
       const sorted = [...binderEntry.numberedCopies].sort(
-        (a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank
+        (a, b) => variantMap[b.variantId].rarityRank - variantMap[a.variantId].rarityRank
       );
       setPreviewVariant(sorted[0].variantId);
     } else if (binderEntry) {
@@ -63,15 +65,15 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
         .filter(([, count]) => count > 0)
         .sort(
           (a, b) =>
-            VARIANT_MAP[b[0] as VariantId].rarityRank -
-            VARIANT_MAP[a[0] as VariantId].rarityRank
+            variantMap[b[0] as VariantId].rarityRank -
+            variantMap[a[0] as VariantId].rarityRank
         )
         .map(([v]) => v as VariantId);
       setPreviewVariant(ownedP[0] ?? 'base');
     } else {
       setPreviewVariant('base');
     }
-  }, [card, binderEntry]);
+  }, [card, binderEntry, variantMap]);
 
   useEffect(() => {
     if (!card) return;
@@ -92,10 +94,10 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
 
   if (!card) return null;
 
-  const series = SERIES_MAP[card.series];
+  const series = seriesMap[card.series];
   const totalOwned = getBinderCardTotalCount(binderEntry);
 
-  const numberedVars = getCardNumberedVariants(card);
+  const numberedVars = getCardNumberedVariants(card, variantMap);
   const allConfiguredVariants: VariantId[] = [
     'base',
     ...card.availableParallels.filter((v) => v !== 'base'),
@@ -104,7 +106,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
     ...numberedVars.map((v) => v.id),
   ];
 
-  const pvCfg = VARIANT_MAP[previewVariant];
+  const pvCfg = variantMap[previewVariant];
   const matchingNumbered = binderEntry?.numberedCopies.find(
     (nc) => nc.variantId === previewVariant
   );
@@ -128,7 +130,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
   const isVariantOwned = (vId: VariantId): boolean => {
     if (!binderEntry) return false;
     if (vId === 'base') return binderEntry.baseCount > 0;
-    const cfg = VARIANT_MAP[vId];
+    const cfg = variantMap[vId];
     if (cfg?.isNumbered) {
       return binderEntry.numberedCopies.some((nc) => nc.variantId === vId);
     }
@@ -152,6 +154,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
             <div className={`modal-flip-inner ${showCardBack ? 'is-flipped' : ''}`}>
               <div className="modal-flip-face modal-flip-face-front">
                 <ToppsCardFront
+                  collection={collection}
                   card={card}
                   variantId={previewVariant}
                   serialNumber={previewSerial}
@@ -183,8 +186,8 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                     <div className="ed-back-sub">{card.subtitle}</div>
                   </div>
                   <img
-                    src={assetUrl('/assets/fcb-crest.png')}
-                    alt="FC Bayern München"
+                    src={assetUrl(collection.crestAsset)}
+                    alt={collection.crestAlt}
                     className="ed-back-crest"
                   />
                 </div>
@@ -198,11 +201,11 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                         <strong>{card.matchMeta.date}</strong>
                       </div>
                       <div className="ed-stat-cell">
-                        <span>OPPONENT</span>
+                        <span>{labels.momentOppLabel}</span>
                         <strong>{card.matchMeta.opponent}</strong>
                       </div>
                       <div className="ed-stat-cell">
-                        <span>RESULT</span>
+                        <span>{labels.momentResLabel}</span>
                         <strong>{card.matchMeta.score}</strong>
                       </div>
                     </>
@@ -213,12 +216,12 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                         <strong>{card.legendMeta.era.split(',')[0]}</strong>
                       </div>
                       <div className="ed-stat-cell">
-                        <span>POSITION</span>
+                        <span>{labels.specPositionLabel}</span>
                         <strong>{card.legendMeta.position}</strong>
                       </div>
                       <div className="ed-stat-cell">
-                        <span>CLUB</span>
-                        <strong>FC BAYERN</strong>
+                        <span>SERIES</span>
+                        <strong>{labels.cardBackClub}</strong>
                       </div>
                     </>
                   ) : card.trophyMeta ? (
@@ -239,16 +242,16 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   ) : (
                     <>
                       <div className="ed-stat-cell">
-                        <span>{card.jerseyNo ? 'NUMBER' : 'SERIES'}</span>
+                        <span>{card.jerseyNo ? labels.specNumberLabel : 'SERIES'}</span>
                         <strong>{card.jerseyNo ? `#${card.jerseyNo}` : series.name}</strong>
                       </div>
                       <div className="ed-stat-cell">
-                        <span>{card.position ? 'POSITION' : 'SUBJECT'}</span>
+                        <span>{card.position ? labels.specPositionLabel : 'SUBJECT'}</span>
                         <strong>{card.position || card.subject}</strong>
                       </div>
                       <div className="ed-stat-cell">
                         <span>SEASON</span>
-                        <strong>2025–26</strong>
+                        <strong>{labels.specSeasonValue}</strong>
                       </div>
                     </>
                   )}
@@ -257,19 +260,19 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                 {/* Clean Editorial Write-Up with Subtle Crest Watermark */}
                 <div className="ed-back-body">
                   <img
-                    src={assetUrl('/assets/fcb-crest.png')}
+                    src={assetUrl(collection.crestAsset)}
                     alt=""
                     aria-hidden="true"
                     className="ed-back-watermark"
                   />
                   <div className="ed-back-kicker">
                     {card.matchMeta
-                      ? 'TOPPS NOW® MATCH ARCHIVE'
+                      ? labels.momentKicker
                       : card.legendMeta
-                      ? 'CLUB LEGEND PROFILE'
+                      ? labels.legendKicker
                       : card.trophyMeta
-                      ? 'CHAMPIONSHIP RECORD'
-                      : '2025–26 TEAM SET PROFILE'}
+                      ? labels.trophyKicker
+                      : labels.baseKicker}
                   </div>
                   <p className="ed-back-bio">{card.description}</p>
 
@@ -284,15 +287,15 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                           ? 'TOPPS CERTIFIED AUTOGRAPH & RELIC'
                           : showAuto
                           ? 'TOPPS CERTIFIED AUTOGRAPH ISSUE'
-                          : 'MATCH-WORN MEMORABILIA RELIC'}
+                          : 'AUTHENTIC MEMORABILIA RELIC'}
                       </strong>
                       <span>
-                        Congratulations! This card features an authentic FC Bayern{' '}
+                        {labels.certDescPrefix}
                         {showAuto && showRelic
-                          ? 'autograph and match-worn memorabilia piece'
+                          ? labels.certBothDesc
                           : showAuto
-                          ? 'player autograph'
-                          : 'match-worn jersey swatch'}
+                          ? labels.certAutoDesc
+                          : labels.certRelicDesc}
                         .
                       </span>
                     </div>
@@ -302,11 +305,11 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                 {/* Crisp Topps Print Footer */}
                 <div className="ed-back-foot">
                   <img
-                    src={assetUrl('/assets/topps-now-logo.svg')}
-                    alt="topps NOW"
+                    src={assetUrl(collection.logoAsset)}
+                    alt={collection.logoAlt}
                     className="ed-back-foot-logo"
                   />
-                  <span>© FC BAYERN MÜNCHEN · 2025–26</span>
+                  <span>{labels.cardBackFootCopyright}</span>
                 </div>
               </div>
               </div>
@@ -331,7 +334,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
           <div style={{ width: '100%' }}>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
               {allConfiguredVariants.map((vId) => {
-                const v = VARIANT_MAP[vId];
+                const v = variantMap[vId];
                 const isActive = previewVariant === vId;
                 return (
                   <button
@@ -362,7 +365,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', marginBottom: '6px' }}>
                 <span className="badge-code" style={{ position: 'static', fontSize: '0.78rem' }}>
-                  {card.code} / 280
+                  {card.code} / {totalCards}
                 </span>
                 <span
                   className="series-pill"
@@ -439,7 +442,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
           <div className="detail-section">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', gap: '8px', flexWrap: 'wrap' }}>
               <h4 style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 6 }}>
-                <Layers size={14} color="#DC052D" /> 彩虹平行收集 · Rainbow Chase
+                <Layers size={14} color="var(--fcb-red)" /> 彩虹平行收集 · Rainbow Chase
               </h4>
               <span className="tag-chip" style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem' }}>
                 {rainbowOwnedCount} / {allConfiguredVariants.length} 版本点亮
@@ -447,7 +450,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
             </div>
             <div className="rainbow-ladder-row">
               {allConfiguredVariants.map((vId) => {
-                const cfg = VARIANT_MAP[vId];
+                const cfg = variantMap[vId];
                 const owned = isVariantOwned(vId);
                 return (
                   <button
@@ -474,7 +477,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
           {card.matchMeta && (
             <div className="detail-section">
               <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <Calendar size={14} color="#F59E0B" /> 比赛档案
+                <Calendar size={14} color="#F59E0B" /> {labels.momentCompLabel}
               </h4>
               <div className="meta-grid">
                 <div className="meta-item">
@@ -572,7 +575,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
 
           <div className="detail-section">
             <h4 style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-              <Layers size={14} color="#DC052D" /> 已拥有版本与编号
+              <Layers size={14} color="var(--fcb-red)" /> 已拥有版本与编号
             </h4>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '8px', marginBottom: '12px' }}>
@@ -584,14 +587,14 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                   border: '1px solid var(--border-subtle)',
                 }}
               >
-                <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>普通版 Base</div>
+                <div style={{ fontSize: '0.74rem', color: 'var(--text-secondary)' }}>{variantMap.base.name}</div>
                 <div style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '1.05rem', marginTop: '2px' }}>
                   × {binderEntry?.baseCount ?? 0}
                 </div>
               </div>
 
               {specialParallelIds.map((pId) => {
-                const cfg = VARIANT_MAP[pId];
+                const cfg = variantMap[pId];
                 const count = binderEntry?.parallelCounts[pId] ?? 0;
                 return (
                   <div
@@ -647,7 +650,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
                 {binderEntry && binderEntry.numberedCopies.length > 0 ? (
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                     {binderEntry.numberedCopies.map((nc) => {
-                      const cfg = VARIANT_MAP[nc.variantId];
+                      const cfg = variantMap[nc.variantId];
                       return (
                         <div
                           key={nc.instanceId}
@@ -687,7 +690,7 @@ export const CardDetailModal: React.FC<CardDetailModalProps> = ({
               <h4>拆包记录（最近 {Math.min(binderEntry.pullLogs.length, 8)} 次）</h4>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxHeight: '140px', overflowY: 'auto' }}>
                 {binderEntry.pullLogs.slice(0, 8).map((log) => {
-                  const v = VARIANT_MAP[log.variantId];
+                  const v = variantMap[log.variantId];
                   return (
                     <div
                       key={log.instanceId}

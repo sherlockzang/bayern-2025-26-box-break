@@ -1,3 +1,5 @@
+export type CollectionId = 'fcb-2025-26' | 'f1-2025';
+
 export type SeriesId =
   | 'squad'
   | 'moments'
@@ -24,7 +26,16 @@ export type VariantId =
 
 export type NumberedTier = 50 | 25 | 10 | 5 | 1;
 
-export type RelicStyle = 'home_red' | 'away_white' | 'gold_patch' | 'captain_band';
+export type RelicStyle =
+  | 'home_red'
+  | 'away_white'
+  | 'gold_patch'
+  | 'captain_band'
+  | 'suit_red'
+  | 'suit_papaya'
+  | 'suit_teal'
+  | 'suit_blue'
+  | 'carbon_weave';
 
 export type ThemeMode = 'dark' | 'light';
 
@@ -82,6 +93,8 @@ export interface CardDefinition {
   supportsRelic?: boolean;
   signaturePath?: string;
   relicStyle?: RelicStyle;
+  teamColor?: string;
+  isRookie?: boolean;
   matchMeta?: MatchMeta;
   legendMeta?: LegendMeta;
   trophyMeta?: TrophyMeta;
@@ -170,6 +183,7 @@ export interface PoolConfigOverrides {
 
 export interface GameSaveState {
   version: 1;
+  collectionId?: CollectionId;
   currentBox: BoxState;
   activePack: ActivePackState | null;
   binder: Record<number, BinderCardEntry>;

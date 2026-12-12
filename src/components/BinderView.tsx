@@ -1,11 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { BookOpen, CheckCircle2, Search, Sparkles } from 'lucide-react';
-import {
-  formatSerial,
-  SERIES_LIST,
-  SERIES_MAP,
-  VARIANT_MAP,
-} from '../config/poolConfig';
+import type { CollectionDefinition } from '../config/collections';
+import { formatSerial } from '../config/poolConfig';
 import { getBinderCardTotalCount } from '../engine/packEngine';
 import type {
   BinderCardEntry,
@@ -17,6 +13,7 @@ import { TradingCard } from './TradingCard';
 import { assetUrl } from '../utils/assetUrl';
 
 interface BinderViewProps {
+  collection: CollectionDefinition;
   catalog: CardDefinition[];
   binder: Record<number, BinderCardEntry>;
   onInspectCard: (cardNo: number) => void;
@@ -33,47 +30,50 @@ type RarityFilter =
   | 'eligible_1_of_1';
 type SortMode = 'cardNo' | 'count_desc' | 'rarity_desc';
 
-function getHighestOwnedVariant(entry?: BinderCardEntry): VariantId {
-  if (!entry) return 'base';
-  let best: VariantId = 'base';
-  let bestRank = entry.baseCount > 0 ? 1 : 0;
-
-  for (const [vId, cnt] of Object.entries(entry.parallelCounts)) {
-    if (cnt <= 0) continue;
-    const rank = VARIANT_MAP[vId as VariantId]?.rarityRank ?? 0;
-    if (rank > bestRank) {
-      bestRank = rank;
-      best = vId as VariantId;
-    }
-  }
-
-  for (const nc of entry.numberedCopies) {
-    const rank = VARIANT_MAP[nc.variantId]?.rarityRank ?? 0;
-    if (rank > bestRank) {
-      bestRank = rank;
-      best = nc.variantId;
-    }
-  }
-  return best;
-}
-
-function getBestSerialForDisplay(entry?: BinderCardEntry) {
-  if (!entry || entry.numberedCopies.length === 0) return undefined;
-  return [...entry.numberedCopies].sort(
-    (a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank
-  )[0];
-}
-
 export const BinderView: React.FC<BinderViewProps> = ({
+  collection,
   catalog,
   binder,
   onInspectCard,
 }) => {
+  const { seriesList, seriesMap, variantMap, quickFilters, labels } = collection;
   const [search, setSearch] = useState('');
   const [seriesFilter, setSeriesFilter] = useState<SeriesId | 'all'>('all');
   const [ownershipFilter, setOwnershipFilter] = useState<OwnershipFilter>('all');
   const [rarityFilter, setRarityFilter] = useState<RarityFilter>('all');
+  const [rookiesOnly, setRookiesOnly] = useState(false);
   const [sortMode, setSortMode] = useState<SortMode>('cardNo');
+
+  const getHighestOwnedVariant = (entry?: BinderCardEntry): VariantId => {
+    if (!entry) return 'base';
+    let best: VariantId = 'base';
+    let bestRank = entry.baseCount > 0 ? 1 : 0;
+
+    for (const [vId, cnt] of Object.entries(entry.parallelCounts)) {
+      if (cnt <= 0) continue;
+      const rank = variantMap[vId as VariantId]?.rarityRank ?? 0;
+      if (rank > bestRank) {
+        bestRank = rank;
+        best = vId as VariantId;
+      }
+    }
+
+    for (const nc of entry.numberedCopies) {
+      const rank = variantMap[nc.variantId]?.rarityRank ?? 0;
+      if (rank > bestRank) {
+        bestRank = rank;
+        best = nc.variantId;
+      }
+    }
+    return best;
+  };
+
+  const getBestSerialForDisplay = (entry?: BinderCardEntry) => {
+    if (!entry || entry.numberedCopies.length === 0) return undefined;
+    return [...entry.numberedCopies].sort(
+      (a, b) => variantMap[b.variantId].rarityRank - variantMap[a.variantId].rarityRank
+    )[0];
+  };
 
   const uniqueOwnedCount = useMemo(
     () => catalog.filter((c) => Boolean(binder[c.cardNo])).length,
@@ -81,7 +81,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
   );
 
   const seriesProgress = useMemo(() => {
-    return SERIES_LIST.map((s) => {
+    return seriesList.map((s) => {
       const cardsInSeries = catalog.filter((c) => c.series === s.id);
       const ownedInSeries = cardsInSeries.filter((c) => Boolean(binder[c.cardNo]));
       return {
@@ -90,7 +90,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
         owned: ownedInSeries.length,
       };
     });
-  }, [catalog, binder]);
+  }, [seriesList, catalog, binder]);
 
   const filteredCards = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -98,6 +98,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
       const entry = binder[card.cardNo];
       const isOwned = Boolean(entry);
 
+      if (rookiesOnly && !card.isRookie) return false;
       if (seriesFilter !== 'all' && card.series !== seriesFilter) return false;
       if (ownershipFilter === 'owned' && !isOwned) return false;
       if (ownershipFilter === 'missing' && isOwned) return false;
@@ -111,13 +112,13 @@ export const BinderView: React.FC<BinderViewProps> = ({
         const hasA =
           entry &&
           ((entry.parallelCounts.auto ?? 0) > 0 ||
-            entry.numberedCopies.some((nc) => VARIANT_MAP[nc.variantId].isAuto));
+            entry.numberedCopies.some((nc) => variantMap[nc.variantId].isAuto));
         if (!hasA) return false;
       } else if (rarityFilter === 'has_relic') {
         const hasR =
           entry &&
           ((entry.parallelCounts.relic ?? 0) > 0 ||
-            entry.numberedCopies.some((nc) => VARIANT_MAP[nc.variantId].isRelic));
+            entry.numberedCopies.some((nc) => variantMap[nc.variantId].isRelic));
         if (!hasR) return false;
       } else if (rarityFilter === 'has_numbered') {
         if (!entry || entry.numberedCopies.length === 0) return false;
@@ -161,10 +162,10 @@ export const BinderView: React.FC<BinderViewProps> = ({
     } else if (sortMode === 'rarity_desc') {
       list.sort((a, b) => {
         const rA = binder[a.cardNo]
-          ? VARIANT_MAP[getHighestOwnedVariant(binder[a.cardNo])].rarityRank
+          ? variantMap[getHighestOwnedVariant(binder[a.cardNo])].rarityRank
           : 0;
         const rB = binder[b.cardNo]
-          ? VARIANT_MAP[getHighestOwnedVariant(binder[b.cardNo])].rarityRank
+          ? variantMap[getHighestOwnedVariant(binder[b.cardNo])].rarityRank
           : 0;
         if (rB !== rA) return rB - rA;
         return a.cardNo - b.cardNo;
@@ -174,7 +175,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
     }
 
     return list;
-  }, [catalog, binder, search, seriesFilter, ownershipFilter, rarityFilter, sortMode]);
+  }, [catalog, binder, search, seriesFilter, ownershipFilter, rarityFilter, rookiesOnly, sortMode, variantMap]);
 
   const progressPct = catalog.length
     ? Math.round((uniqueOwnedCount / catalog.length) * 1000) / 10
@@ -194,8 +195,8 @@ export const BinderView: React.FC<BinderViewProps> = ({
         >
           <div>
             <h2 style={{ margin: '0 0 4px', fontSize: '1.35rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <BookOpen size={20} color="#DC052D" />
-              全卡册收藏进度（独立卡号）
+              <BookOpen size={20} color="var(--fcb-red)" />
+              {labels.binderTitle}
             </h2>
             <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
               已点亮 <strong style={{ color: 'var(--champ-gold)' }}>{uniqueOwnedCount}</strong> / {catalog.length} 个独立卡号（{progressPct}%），尚缺{' '}
@@ -204,13 +205,28 @@ export const BinderView: React.FC<BinderViewProps> = ({
           </div>
 
           <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-            <button
-              type="button"
-              className={search === 'Harry Kane' ? 'btn-gold' : 'btn-secondary'}
-              onClick={() => setSearch((prev) => (prev === 'Harry Kane' ? '' : 'Harry Kane'))}
-            >
-              凯恩专栏
-            </button>
+            {quickFilters.map((qf) => {
+              const isActive = qf.rookiesOnly
+                ? rookiesOnly
+                : Boolean(qf.searchQuery && search === qf.searchQuery);
+              return (
+                <button
+                  key={qf.id}
+                  type="button"
+                  className={isActive ? 'btn-gold' : 'btn-secondary'}
+                  onClick={() => {
+                    if (qf.rookiesOnly) {
+                      setRookiesOnly((prev) => !prev);
+                    } else if (qf.searchQuery) {
+                      setRookiesOnly(false);
+                      setSearch((prev) => (prev === qf.searchQuery ? '' : qf.searchQuery!));
+                    }
+                  }}
+                >
+                  {qf.label}
+                </button>
+              );
+            })}
             <button
               type="button"
               className={ownershipFilter === 'missing' ? 'btn-primary' : 'btn-secondary'}
@@ -286,7 +302,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
           <input
             type="search"
             className="search-input"
-            placeholder="搜索球员、卡号(如 FCB-001)、比赛对手、年代或夺冠赛事…"
+            placeholder={labels.searchPlaceholder}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
@@ -298,8 +314,8 @@ export const BinderView: React.FC<BinderViewProps> = ({
           onChange={(e) => setSeriesFilter(e.target.value as SeriesId | 'all')}
           aria-label="按系列筛选"
         >
-          <option value="all">全部系列 (280)</option>
-          {SERIES_LIST.map((s) => (
+          <option value="all">全部系列 ({catalog.length})</option>
+          {seriesList.map((s) => (
             <option key={s.id} value={s.id}>
               {s.name}
             </option>
@@ -338,7 +354,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
           onChange={(e) => setSortMode(e.target.value as SortMode)}
           aria-label="排序方式"
         >
-          <option value="cardNo">卡号正序 (001→280)</option>
+          <option value="cardNo">卡号正序 (001→{String(catalog.length).padStart(3, '0')})</option>
           <option value="count_desc">持有总数最多</option>
           <option value="rarity_desc">最高稀有度优先</option>
         </select>
@@ -348,7 +364,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
         <span>
           当前筛选显示 <strong>{filteredCards.length}</strong> 张独立卡号（点击任意卡面可预览平行/签字/物料工艺与高清大图）
         </span>
-        {(search.trim() !== '' || seriesFilter !== 'all' || ownershipFilter !== 'all' || rarityFilter !== 'all') && (
+        {(search.trim() !== '' || seriesFilter !== 'all' || ownershipFilter !== 'all' || rarityFilter !== 'all' || rookiesOnly) && (
           <button
             type="button"
             className="btn-secondary"
@@ -358,6 +374,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
               setSeriesFilter('all');
               setOwnershipFilter('all');
               setRarityFilter('all');
+              setRookiesOnly(false);
             }}
           >
             清空筛选
@@ -378,6 +395,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
               setSeriesFilter('all');
               setOwnershipFilter('all');
               setRarityFilter('all');
+              setRookiesOnly(false);
             }}
           >
             重置所有筛选条件
@@ -388,7 +406,7 @@ export const BinderView: React.FC<BinderViewProps> = ({
           {filteredCards.map((card) => {
             const entry = binder[card.cardNo];
             if (!entry) {
-              const s = SERIES_MAP[card.series];
+              const s = seriesMap[card.series];
               const showDistinctSubject = card.subject.toLowerCase() !== card.title.toLowerCase();
               return (
                 <button
@@ -442,11 +460,12 @@ export const BinderView: React.FC<BinderViewProps> = ({
             const highestVariant = getHighestOwnedVariant(entry);
             const bestSerial = getBestSerialForDisplay(entry);
             const totalCount = getBinderCardTotalCount(entry);
-            const highestCfg = VARIANT_MAP[highestVariant];
+            const highestCfg = variantMap[highestVariant];
 
             return (
               <div key={card.cardNo} className="binder-owned-wrap">
                 <TradingCard
+                  collection={collection}
                   card={card}
                   variantId={highestVariant}
                   serialNumber={bestSerial?.serialNumber}

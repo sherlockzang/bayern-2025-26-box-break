@@ -1,13 +1,16 @@
 import {
+  DEFAULT_POOL_CONFIG,
   getCardNumberedVariants,
   getEffectivePoolConfig,
-  VARIANT_LIST,
+  VARIANT_MAP,
+  type PoolConfig,
   type VariantConfig,
 } from '../config/poolConfig';
 import type {
   ActivePackState,
   BinderCardEntry,
   CardDefinition,
+  CollectionId,
   GameSaveState,
   NumberedTier,
   PackHistoryRecord,
@@ -110,7 +113,7 @@ function getEligibleVariantsForCard(
   }
 
   // 4. Numbered variants (standard numbered, Auto /25, Auto /10, Auto Relic /5, 1/1)
-  for (const vCfg of getCardNumberedVariants(card)) {
+  for (const vCfg of getCardNumberedVariants(card, variantsMap)) {
     const liveCfg = variantsMap[vCfg.id];
     if (!liveCfg || !liveCfg.printRun) continue;
     const remaining = getRemainingSerials(
@@ -158,9 +161,13 @@ function makeInstanceId(
   return `b${boxNumber}-p${packNumber}-s${slotIndex}-${rand}`;
 }
 
-export function createInitialSave(nowIso = new Date().toISOString()): GameSaveState {
+export function createInitialSave(
+  nowIso = new Date().toISOString(),
+  collectionId?: CollectionId
+): GameSaveState {
   return {
     version: 1,
+    ...(collectionId ? { collectionId } : {}),
     currentBox: {
       boxNumber: 1,
       startedAt: nowIso,
@@ -181,16 +188,19 @@ export function createInitialSave(nowIso = new Date().toISOString()): GameSaveSt
   };
 }
 
-export function isCurrentBoxFinished(state: GameSaveState): boolean {
+export function isCurrentBoxFinished(
+  state: GameSaveState,
+  packsPerBox = DEFAULT_POOL_CONFIG.packsPerBox
+): boolean {
   return (
     state.activePack === null &&
-    state.currentBox.openedPackNumbers.length >= 10
+    state.currentBox.openedPackNumbers.length >= packsPerBox
   );
 }
 
 /**
  * Opens a pack (1..10) in the current box.
- * Pre-determines all 5 distinct base card numbers, variants, and unique serial numbers
+ * Pre-determines all distinct base card numbers, variants, and unique serial numbers
  * BEFORE the user flips any card, reserving serials immediately.
  */
 export function openPack(
@@ -198,13 +208,14 @@ export function openPack(
   packNumber: number,
   catalog: CardDefinition[],
   rng: () => number = Math.random,
-  nowIso = new Date().toISOString()
+  nowIso = new Date().toISOString(),
+  basePoolConfig: PoolConfig = DEFAULT_POOL_CONFIG
 ): GameSaveState {
   if (state.activePack !== null) {
     return state;
   }
 
-  const config = getEffectivePoolConfig(state.poolOverrides);
+  const config = getEffectivePoolConfig(state.poolOverrides, basePoolConfig);
   if (packNumber < 1 || packNumber > config.packsPerBox) {
     return state;
   }
@@ -299,7 +310,8 @@ export function openPack(
     const isNewCardNo = !existingEntry;
     const isNewVariant = checkIsNewVariant(
       existingEntry,
-      pickedVariant.variantId
+      pickedVariant.variantId,
+      config.variants
     );
 
     pulledSlots.push({
@@ -373,11 +385,12 @@ export function openPack(
 
 function checkIsNewVariant(
   entry: BinderCardEntry | undefined,
-  variantId: VariantId
+  variantId: VariantId,
+  variantMap: Record<VariantId, VariantConfig> = VARIANT_MAP
 ): boolean {
   if (!entry) return true;
   if (variantId === 'base') return entry.baseCount === 0;
-  const cfg = VARIANT_LIST.find((v) => v.id === variantId);
+  const cfg = variantMap[variantId];
   if (cfg?.isNumbered) {
     return !entry.numberedCopies.some((c) => c.variantId === variantId);
   }
@@ -451,7 +464,8 @@ function commitCardToBinder(
 
 export function revealCardAt(
   state: GameSaveState,
-  slotIndex: number
+  slotIndex: number,
+  variantMap: Record<VariantId, VariantConfig> = VARIANT_MAP
 ): GameSaveState {
   if (!state.activePack) return state;
   const target = state.activePack.cards[slotIndex];
@@ -461,7 +475,8 @@ export function revealCardAt(
   const isNewCardNo = !state.binder[target.cardNo];
   const isNewVariant = checkIsNewVariant(
     state.binder[target.cardNo],
-    target.variantId
+    target.variantId,
+    variantMap
   );
 
   const updatedCard: PulledCard = {
@@ -507,24 +522,28 @@ export function revealCardAt(
   };
 }
 
-export function revealAllInActivePack(state: GameSaveState): GameSaveState {
+export function revealAllInActivePack(
+  state: GameSaveState,
+  variantMap: Record<VariantId, VariantConfig> = VARIANT_MAP
+): GameSaveState {
   if (!state.activePack) return state;
   let next = state;
   for (let i = 0; i < state.activePack.cards.length; i += 1) {
-    next = revealCardAt(next, i);
+    next = revealCardAt(next, i, variantMap);
   }
   return next;
 }
 
 export function dismissActivePack(
   state: GameSaveState,
-  nowIso = new Date().toISOString()
+  nowIso = new Date().toISOString(),
+  basePoolConfig: PoolConfig = DEFAULT_POOL_CONFIG
 ): GameSaveState {
   if (!state.activePack) return state;
   const allRevealed = state.activePack.cards.every((c) => c.revealed);
   if (!allRevealed) return state;
 
-  const config = getEffectivePoolConfig(state.poolOverrides);
+  const config = getEffectivePoolConfig(state.poolOverrides, basePoolConfig);
   const boxComplete =
     state.currentBox.openedPackNumbers.length >= config.packsPerBox;
 
@@ -540,9 +559,10 @@ export function dismissActivePack(
 
 export function startNextBox(
   state: GameSaveState,
-  nowIso = new Date().toISOString()
+  nowIso = new Date().toISOString(),
+  basePoolConfig: PoolConfig = DEFAULT_POOL_CONFIG
 ): GameSaveState {
-  const config = getEffectivePoolConfig(state.poolOverrides);
+  const config = getEffectivePoolConfig(state.poolOverrides, basePoolConfig);
   if (state.activePack !== null) return state;
   if (state.currentBox.openedPackNumbers.length < config.packsPerBox) {
     return state;

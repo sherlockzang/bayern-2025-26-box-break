@@ -1,0 +1,2558 @@
+[
+  {
+    "cardNo": 1,
+    "code": "F1-001",
+    "series": "squad",
+    "title": "MAX VERSTAPPEN",
+    "subtitle": "#1 · RED BULL RACING",
+    "subject": "Max Verstappen",
+    "description": "四届 F1 世界冠军与红牛车队领军人。2025 赛季驾驶 1 号赛车继续以极致单圈速度与强硬轮对轮防守领跑围场。",
+    "photoPath": "/cards-f1/F1-001.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3757_by_Stepro_%28Max_Verstappen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3757_by_Stepro_(Max_Verstappen).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3757 by Stepro (Max Verstappen).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.35,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Max Verstappen",
+      "Red Bull Racing"
+    ],
+    "jerseyNo": 1,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/max-verstappen.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 2,
+    "code": "F1-002",
+    "series": "squad",
+    "title": "LEWIS HAMILTON",
+    "subtitle": "#44 · SCUDERIA FERRARI",
+    "subject": "Lewis Hamilton",
+    "description": "七届世界冠军 2025 赛季震撼转投马拉内罗法拉利车队！身披跃马战袍开启 44 号传奇全新篇章。",
+    "photoPath": "/cards-f1/F1-002.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Ferrari - Lewis Hamilton - Fanzone Stage (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.32,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Lewis Hamilton",
+      "Scuderia Ferrari"
+    ],
+    "jerseyNo": 44,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1/lewis-hamilton.svg",
+    "photoPosition": "50% 0%"
+  },
+  {
+    "cardNo": 3,
+    "code": "F1-003",
+    "series": "squad",
+    "title": "CHARLES LECLERC",
+    "subtitle": "#16 · SCUDERIA FERRARI",
+    "subject": "Charles Leclerc",
+    "description": "「摩纳哥之王」与跃马旗帜车手，兼备排位赛极限飞驰圈天赋与蒙扎、摩纳哥主场高光统治力。",
+    "photoPath": "/cards-f1/F1-003.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gilzetbase",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Charles-Leclerc_%28crop3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Charles-Leclerc_(crop3).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Charles-Leclerc (crop3).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.25,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Charles Leclerc",
+      "Scuderia Ferrari"
+    ],
+    "jerseyNo": 16,
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1/charles-leclerc.svg",
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 4,
+    "code": "F1-004",
+    "series": "squad",
+    "title": "LANDO NORRIS",
+    "subtitle": "#4 · MCLAREN",
+    "subject": "Lando Norris",
+    "description": "木瓜橙军团王牌车手，率迈凯伦夺回年度车队总冠军后于 2025 赛季全面向个人车手总冠军发起冲击。",
+    "photoPath": "/cards-f1/F1-004.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28Lando_Norris%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(Lando_Norris).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3968 by Stepro (Lando Norris).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.28,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Lando Norris",
+      "McLaren"
+    ],
+    "jerseyNo": 4,
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/lando-norris.svg",
+    "photoPosition": "75% 20%"
+  },
+  {
+    "cardNo": 5,
+    "code": "F1-005",
+    "series": "squad",
+    "title": "OSCAR PIASTRI",
+    "subtitle": "#81 · MCLAREN",
+    "subject": "Oscar Piastri",
+    "description": "冷静如冰的澳洲天才车手，2025 赛季持续以精准晚刹车超车与大心脏表现巩固争冠核心地位。",
+    "photoPath": "/cards-f1/F1-005.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Oscar_Piastri_(cropped)_(cropped).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2026 Chinese GP - Oscar Piastri (cropped) (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.18,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Oscar Piastri",
+      "McLaren"
+    ],
+    "jerseyNo": 81,
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/oscar-piastri.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 6,
+    "code": "F1-006",
+    "series": "squad",
+    "title": "GEORGE RUSSELL",
+    "subtitle": "#63 · MERCEDES-AMG",
+    "subject": "George Russell",
+    "description": "银箭军团新任一号队长，排位赛执行力出众，2025 赛季担纲梅赛德斯领军重任。",
+    "photoPath": "/cards-f1/F1-006.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Jen Ross",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:George_Russell,_British_GP_2022_(52381430692)_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:George Russell, British GP 2022 (52381430692) (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "George Russell",
+      "Mercedes-AMG"
+    ],
+    "jerseyNo": 63,
+    "relicStyle": "suit_teal",
+    "signaturePath": "/signatures-f1/george-russell.svg",
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 7,
+    "code": "F1-007",
+    "series": "squad",
+    "title": "KIMI ANTONELLI",
+    "subtitle": "#12 · MERCEDES-AMG",
+    "subject": "Kimi Antonelli",
+    "description": "备受瞩目的 2025 赛季超级新秀！年仅 18 岁接棒梅赛德斯席位，以 12 号战车迎战 F1 首秀赛季。",
+    "photoPath": "/cards-f1/F1-007.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7923%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A7923)_cropped.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Kimi Antonelli at the Melbourne Walk during the 2026 Australian Grand Prix (028A7923) cropped.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.25,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Kimi Antonelli",
+      "Mercedes-AMG"
+    ],
+    "jerseyNo": 12,
+    "isRookie": true,
+    "relicStyle": "suit_teal",
+    "signaturePath": "/signatures-f1/kimi-antonelli.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 8,
+    "code": "F1-008",
+    "series": "squad",
+    "title": "FERNANDO ALONSO",
+    "subtitle": "#14 · ASTON MARTIN",
+    "subject": "Fernando Alonso",
+    "description": "两届世界冠军、围场常青树「头哥」，历经两代以上规则变革仍以老辣赛道阅读与斗志征战 2025 赛季。",
+    "photoPath": "/cards-f1/F1-008.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "United Autosports",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Alonso-05_%2839934697872%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Alonso-05_(39934697872)_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Alonso-05 (39934697872) (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.15,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Fernando Alonso",
+      "Aston Martin"
+    ],
+    "jerseyNo": 14,
+    "relicStyle": "suit_teal",
+    "signaturePath": "/signatures-f1/fernando-alonso.svg",
+    "photoPosition": "21% 20%"
+  },
+  {
+    "cardNo": 9,
+    "code": "F1-009",
+    "series": "squad",
+    "title": "CARLOS SAINZ",
+    "subtitle": "#55 · WILLIAMS RACING",
+    "subject": "Carlos Sainz",
+    "description": "「Smooth Operator」2025 赛季加盟威廉姆斯车队，以分站冠军级经验与细腻轮胎管理带动老牌豪门复兴。",
+    "photoPath": "/cards-f1/F1-009.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Carlos_Sainz_Jr._at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Carlos_Sainz_Jr._at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A7953).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Carlos Sainz Jr. at the Melbourne Walk during the 2026 Australian Grand Prix (028A7953).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Carlos Sainz",
+      "Williams"
+    ],
+    "jerseyNo": 55,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/carlos-sainz.svg",
+    "photoPosition": "70% 20%"
+  },
+  {
+    "cardNo": 10,
+    "code": "F1-010",
+    "series": "squad",
+    "title": "ALEXANDER ALBON",
+    "subtitle": "#23 · WILLIAMS RACING",
+    "subject": "Alexander Albon",
+    "description": "威廉姆斯车队中流砥柱，防守稳健、长距离节奏出色，2025 赛季与塞恩斯组成格罗夫强力搭档。",
+    "photoPath": "/cards-f1/F1-010.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JazzyJoeyD",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Williams_Racing_2024_%28Alexander_Albon%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Williams_Racing_2024_(Alexander_Albon).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Williams Racing 2024 (Alexander Albon).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Alexander Albon",
+      "Williams"
+    ],
+    "jerseyNo": 23,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/alexander-albon.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 11,
+    "code": "F1-011",
+    "series": "squad",
+    "title": "PIERRE GASLY",
+    "subtitle": "#10 · BWT ALPINE",
+    "subject": "Pierre Gasly",
+    "description": "法国名将与蒙扎分站冠军得主，2025 赛季作为阿尔卑车队 10 号核心领衔出战。",
+    "photoPath": "/cards-f1/F1-011.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Morio",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pierre_Gasly_2017_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Pierre_Gasly_2017_Malaysia.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Pierre Gasly 2017 Malaysia.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.98,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Pierre Gasly",
+      "Alpine"
+    ],
+    "jerseyNo": 10,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/pierre-gasly.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 12,
+    "code": "F1-012",
+    "series": "squad",
+    "title": "YUKI TSUNODA",
+    "subtitle": "#22 · RED BULL / RACING BULLS",
+    "subject": "Yuki Tsunoda",
+    "description": "日本闪电车手角田裕毅，以犀利发车进攻与高光排位赛表现持续书写亚洲 F1 车手新纪录。",
+    "photoPath": "/cards-f1/F1-012.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "GOLDNRUSH PODCAST",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yuki_Tsunoda_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Yuki_Tsunoda_2025.png",
+      "licenseOrNote": "CC BY 3.0 · File:Yuki Tsunoda 2025.png"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Yuki Tsunoda",
+      "Racing Bulls"
+    ],
+    "jerseyNo": 22,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/yuki-tsunoda.svg",
+    "photoPosition": "80% 20%"
+  },
+  {
+    "cardNo": 13,
+    "code": "F1-013",
+    "series": "squad",
+    "title": "ESTEBAN OCON",
+    "subtitle": "#31 · HAAS F1 TEAM",
+    "subject": "Esteban Ocon",
+    "description": "匈牙利站冠军得主 2025 赛季转投哈斯车队，为美国车队注入稳定积分收获能力。",
+    "photoPath": "/cards-f1/F1-013.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Rrtb505050",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Esteban_Ocon_2024_Suzuka_(cropped).jpg",
+      "licenseOrNote": "CC0 · File:Esteban Ocon 2024 Suzuka (cropped).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.95,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Esteban Ocon",
+      "Haas F1 Team"
+    ],
+    "jerseyNo": 31,
+    "signaturePath": "/signatures-f1/esteban-ocon.svg",
+    "photoPosition": "35% 20%"
+  },
+  {
+    "cardNo": 14,
+    "code": "F1-014",
+    "series": "squad",
+    "title": "NICO HÜLKENBERG",
+    "subtitle": "#27 · KICK SAUBER",
+    "subject": "Nico Hülkenberg",
+    "description": "排位赛实力派老将 2025 赛季领衔索伯车队，为 2026 奥迪厂队时代铺路。",
+    "photoPath": "/cards-f1/F1-014.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Marc Alvarado",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:2019 Formula One tests Barcelona, Hulkenberg (40287128313).jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#52E252",
+    "position": "Kick Sauber",
+    "players": [
+      "Nico Hülkenberg",
+      "Kick Sauber"
+    ],
+    "jerseyNo": 27,
+    "signaturePath": "/signatures-f1/nico-hulkenberg.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 15,
+    "code": "F1-015",
+    "series": "squad",
+    "title": "LANCE STROLL",
+    "subtitle": "#18 · ASTON MARTIN",
+    "subject": "Lance Stroll",
+    "description": "雨战嗅觉敏锐的加拿大车手，2025 赛季继续驾驶阿斯顿·马丁 18 号战车出赛。",
+    "photoPath": "/cards-f1/F1-015.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Aston Martin - Lance Stroll - Fanzone Stage.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Lance Stroll",
+      "Aston Martin"
+    ],
+    "jerseyNo": 18,
+    "signaturePath": "/signatures-f1/lance-stroll.svg",
+    "photoPosition": "3% 20%"
+  },
+  {
+    "cardNo": 16,
+    "code": "F1-016",
+    "series": "squad",
+    "title": "LIAM LAWSON",
+    "subtitle": "#30 · RED BULL / RACING BULLS",
+    "subject": "Liam Lawson",
+    "description": "新西兰新生代悍将，迎战首个完整赛季并用凌厉防守证明红牛体系接班实力。",
+    "photoPath": "/cards-f1/F1-016.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Honda Racing US",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Liam_Lawson_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Liam_Lawson_2025.png",
+      "licenseOrNote": "CC BY 4.0 · File:Liam Lawson 2025.png"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Liam Lawson",
+      "Red Bull Racing"
+    ],
+    "jerseyNo": 30,
+    "isRookie": true,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/liam-lawson.svg",
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 17,
+    "code": "F1-017",
+    "series": "squad",
+    "title": "OLIVER BEARMAN",
+    "subtitle": "#87 · HAAS F1 TEAM",
+    "subject": "Oliver Bearman",
+    "description": "吉达代班法拉利一战成名后，这位英国 87 号新秀 2025 赛季作为哈斯正式车手迎战全季。",
+    "photoPath": "/cards-f1/F1-017.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Haas - Oliver Bearman - Thursday.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.12,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Oliver Bearman",
+      "Haas F1 Team"
+    ],
+    "jerseyNo": 87,
+    "isRookie": true,
+    "relicStyle": "carbon_weave",
+    "signaturePath": "/signatures-f1/oliver-bearman.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 18,
+    "code": "F1-018",
+    "series": "squad",
+    "title": "ISACK HADJAR",
+    "subtitle": "#6 · RACING BULLS",
+    "subject": "Isack Hadjar",
+    "description": "F2 亚军晋升红牛二队，2025 赛季携 6 号战车踏上 F1 新秀 Debut Patch 焦点舞台。",
+    "photoPath": "/cards-f1/F1-018.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "ZACK",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Isack_Hadjar_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Isack_Hadjar_2025.png",
+      "licenseOrNote": "CC BY 4.0 · File:Isack Hadjar 2025.png"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.06,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Isack Hadjar",
+      "Racing Bulls"
+    ],
+    "jerseyNo": 6,
+    "isRookie": true,
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/isack-hadjar.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 19,
+    "code": "F1-019",
+    "series": "squad",
+    "title": "GABRIEL BORTOLETO",
+    "subtitle": "#5 · KICK SAUBER",
+    "subject": "Gabriel Bortoleto",
+    "description": "背靠背夺得 F3 与 F2 总冠军的巴西超级新星，让巴西国旗在 2025 赛季正式重返 F1 发车格。",
+    "photoPath": "/cards-f1/F1-019.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yu Chu Chin",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8581)_cropped.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Gabriel Bortoleto at the Melbourne Walk during the 2026 Australian Grand Prix (028A8581) cropped.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#52E252",
+    "position": "Kick Sauber",
+    "players": [
+      "Gabriel Bortoleto",
+      "Kick Sauber"
+    ],
+    "jerseyNo": 5,
+    "isRookie": true,
+    "relicStyle": "carbon_weave",
+    "signaturePath": "/signatures-f1/gabriel-bortoleto.svg",
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 20,
+    "code": "F1-020",
+    "series": "squad",
+    "title": "JACK DOOHAN",
+    "subtitle": "#7 · BWT ALPINE",
+    "subject": "Jack Doohan",
+    "description": "名宿之子、澳洲 7 号新秀，在 2025 赛季正式作为阿尔卑车队主力车手出征。",
+    "photoPath": "/cards-f1/F1-020.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Byxelized",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jack_Doohan_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Jack_Doohan_2023.jpg",
+      "licenseOrNote": "CC0 · File:Jack Doohan 2023.jpg"
+    },
+    "isSpecialTheme": false,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Jack Doohan",
+      "Alpine"
+    ],
+    "jerseyNo": 7,
+    "isRookie": true,
+    "signaturePath": "/signatures-f1/jack-doohan.svg",
+    "photoPosition": "50% 39%"
+  },
+  {
+    "cardNo": 21,
+    "code": "F1-021",
+    "series": "moments",
+    "title": "摩纳哥街道巅峰对决",
+    "subtitle": "MONACO GP · MONTE CARLO",
+    "subject": "Monaco Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：地中海畔蒙特卡洛街道赛，一毫米容错率下的传奇角逐。",
+    "photoPath": "/cards-f1/F1-021.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Andrew Locking",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamilton_-_2016_Monaco_GP_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Hamilton_-_2016_Monaco_GP_02.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Hamilton - 2016 Monaco GP 02.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Monaco Grand Prix",
+      "Scuderia Ferrari"
+    ],
+    "signaturePath": "/signatures-f1/monaco-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-05-25",
+      "competition": "Formula 1 Grand Prix de Monaco",
+      "opponent": "Circuit de Monaco",
+      "score": "78 Laps · Street Circuit",
+      "event": "摩纳哥主冠荣誉争夺战，贴墙极限走线彰显顶尖控车艺术。"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 22,
+    "code": "F1-022",
+    "series": "moments",
+    "title": "银石主场雨战突围",
+    "subtitle": "BRITISH GP · SILVERSTONE",
+    "subject": "British Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：1950 年首届 F1 举办地银石迎战 75 周年，英国车迷狂欢见证主场胜利。",
+    "photoPath": "/cards-f1/F1-022.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Jen Ross",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2024_British_Grand_Prix%2C_Verstappen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Verstappen_(1).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:2024 British Grand Prix, Verstappen (1).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "British Grand Prix",
+      "McLaren"
+    ],
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/british-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-07-06",
+      "competition": "Formula 1 British Grand Prix",
+      "opponent": "Silverstone Circuit",
+      "score": "52 Laps · High-Speed",
+      "event": "赛车起源地银石赛道，Maggotts 与 Becketts 高速连弯上演极限下压力较量。"
+    },
+    "photoPosition": "64% 20%"
+  },
+  {
+    "cardNo": 23,
+    "code": "F1-023",
+    "series": "moments",
+    "title": "蒙扎红海极速狂飙",
+    "subtitle": "ITALIAN GP · TEMPLE OF SPEED",
+    "subject": "Italian Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：速度圣殿蒙扎，法拉利主场红色Tifosi海洋淹没发车直道。",
+    "photoPath": "/cards-f1/F1-023.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Gzzz",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ferrari_fans_at_Monza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Ferrari_fans_at_Monza.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Ferrari fans at Monza.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.05,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Italian Grand Prix",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1/italian-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-09-07",
+      "competition": "Formula 1 Gran Premio d'Italia",
+      "opponent": "Autodromo Nazionale Monza",
+      "score": "53 Laps · 350+ km/h",
+      "event": "低风阻尾翼搭配Tifosi红色浪潮，350公里时速直道尾流博弈。"
+    },
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 24,
+    "code": "F1-024",
+    "series": "moments",
+    "title": "铃鹿 S 弯极速节奏",
+    "subtitle": "JAPANESE GP · SUZUKA CIRCUIT",
+    "subject": "Japanese Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：全球车手最钟爱的铃鹿 8 字形赛道，樱花季上演高速缠斗。",
+    "photoPath": "/cards-f1/F1-024.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_FP1.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Ferrari - Lewis Hamilton - FP1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.98,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Japanese Grand Prix",
+      "Red Bull Racing"
+    ],
+    "signaturePath": "/signatures-f1/japanese-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-04-06",
+      "competition": "Formula 1 Japanese Grand Prix",
+      "opponent": "Suzuka International Racing Course",
+      "score": "53 Laps · Figure-8",
+      "event": "穿越第一赛段连续 S 弯与 130R 高速左弯，测试空气动力学终极水准。"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 25,
+    "code": "F1-025",
+    "series": "moments",
+    "title": "拉斯维加斯霓虹夜战",
+    "subtitle": "LAS VEGAS GP · THE STRIP",
+    "subject": "Las Vegas Grand Prix",
+    "description": "Topps Chrome 主题特卡（Vegas at Night）：沙漠夜幕灯光倒映在碳纤维鼻锥上的科幻级速度大片。",
+    "photoPath": "/cards-f1/F1-025.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Nascar9919",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday%2C_November_23%2C_Orbi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024_Las_Vegas_Grand_Prix_at_the_Sphere_-_Saturday,_November_23,_Orbi.jpg",
+      "licenseOrNote": "CC BY 4.0 · File:2024 Las Vegas Grand Prix at the Sphere - Saturday, November 23, Orbi.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.0,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Las Vegas Grand Prix",
+      "Mercedes-AMG"
+    ],
+    "signaturePath": "/signatures-f1/las-vegas-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-11-22",
+      "competition": "Formula 1 Las Vegas Grand Prix",
+      "opponent": "Las Vegas Strip Circuit",
+      "score": "50 Laps · Night Race",
+      "event": "霓虹大道直道极速突破 345 km/h，尾流多重超车精彩纷呈。"
+    },
+    "photoPosition": "28% 20%"
+  },
+  {
+    "cardNo": 26,
+    "code": "F1-026",
+    "series": "moments",
+    "title": "斯帕雨林冲刺突袭",
+    "subtitle": "BELGIAN GP · SPA-FRANCORCHAMPS",
+    "subject": "Belgian Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：阿登森林暴雨与晴天瞬间切换，只有勇者敢全油门通过红水弯。",
+    "photoPath": "/cards-f1/F1-026.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Mr Rowlie",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Belgian_GP_%2820228609714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Belgian_GP_(20228609714).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Belgian GP (20228609714).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Belgian Grand Prix",
+      "McLaren"
+    ],
+    "matchMeta": {
+      "date": "2025-07-27",
+      "competition": "Formula 1 Belgian Grand Prix",
+      "opponent": "Circuit de Spa-Francorchamps",
+      "score": "44 Laps · Ardennes",
+      "event": "穿越海拔落差巨大的 Eau Rouge / Raidillon 爬坡弯，全油门挑战地球重力。"
+    },
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 27,
+    "code": "F1-027",
+    "series": "moments",
+    "title": "英特拉格斯雨中逆袭",
+    "subtitle": "SÃO PAULO GP · INTERLAGOS",
+    "subject": "São Paulo Grand Prix",
+    "description": "Topps Chrome 主题特卡（Dancing in the Rain）：巴西英特拉格斯向来出戏剧性雨战奇迹。",
+    "photoPath": "/cards-f1/F1-027.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Governo do Estado de São Paulo",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/F%C3%B3rmula_1_%E2%80%93_Grande_Pr%C3%AAmio_do_Brasil_de_F1_2019_%2849080039653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:F%C3%B3rmula_1_%E2%80%93_Grande_Pr%C3%AAmio_do_Brasil_de_F1_2019_(49080039653).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Fórmula 1 – Grande Prêmio do Brasil de F1 2019 (49080039653).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "São Paulo Grand Prix",
+      "Red Bull Racing"
+    ],
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/são-paulo-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-11-09",
+      "competition": "Formula 1 Grande Prêmio de São Paulo",
+      "opponent": "Autódromo José Carlos Pace",
+      "score": "71 Laps · Classic Track",
+      "event": "「Dancing in the Rain」湿地轮胎搏杀与塞纳 S 弯外线绝杀。"
+    },
+    "photoPosition": "43% 20%"
+  },
+  {
+    "cardNo": 28,
+    "code": "F1-028",
+    "series": "moments",
+    "title": "赞德沃特橙海主场",
+    "subtitle": "DUTCH GP · CIRCUIT ZANDVOORT",
+    "subject": "Dutch Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：荷兰沙丘赛道橙色看台翻涌，车手挑战罕见高倾角倾斜弯道。",
+    "photoPath": "/cards-f1/F1-028.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3857_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3857_by_Stepro.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3857 by Stepro.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.94,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Dutch Grand Prix",
+      "Red Bull Racing"
+    ],
+    "matchMeta": {
+      "date": "2025-08-31",
+      "competition": "Formula 1 Dutch Grand Prix",
+      "opponent": "Circuit Zandvoort",
+      "score": "72 Laps · Banked Corners",
+      "event": "18度倾角倾斜弯道与北海沙丘橙色烟火的感官盛宴。"
+    },
+    "photoPosition": "42% 20%"
+  },
+  {
+    "cardNo": 29,
+    "code": "F1-029",
+    "series": "moments",
+    "title": "新加坡滨海湾夜赛",
+    "subtitle": "SINGAPORE GP · MARINA BAY",
+    "subject": "Singapore Grand Prix",
+    "description": "Topps Chrome 比赛高光卡：高湿度夜赛与紧密街道护墙带来围场最耗体能的 2 小时鏖战。",
+    "photoPath": "/cards-f1/F1-029.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Benjamin Goetzinger",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Formula_One_Grand_Prix_Singapore_2013_-_Toro_Rosso_Ferrari_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Formula_One_Grand_Prix_Singapore_2013_-_Toro_Rosso_Ferrari_1.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Formula One Grand Prix Singapore 2013 - Toro Rosso Ferrari 1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.96,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Singapore Grand Prix",
+      "McLaren"
+    ],
+    "matchMeta": {
+      "date": "2025-10-05",
+      "competition": "Formula 1 Singapore Grand Prix",
+      "opponent": "Marina Bay Street Circuit",
+      "score": "62 Laps · Night Endurance",
+      "event": "高湿高温夜赛 62 圈体能极限考验，刹车碟火光划破城市天际线。"
+    },
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 30,
+    "code": "F1-030",
+    "series": "moments",
+    "title": "阿布扎比收官黄昏",
+    "subtitle": "ABU DHABI GP · YAS MARINA",
+    "subject": "Abu Dhabi Grand Prix",
+    "description": "Topps Chrome 主题特卡（Abu Dhabi At Night）：亚斯码头从日暮过渡到璀璨灯光下的赛季最终章。",
+    "photoPath": "/cards-f1/F1-030.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JiteshJagadish",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Yas_Marina_circuit_by_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Yas_Marina_circuit_by_night.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Yas Marina circuit by night.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Abu Dhabi Grand Prix",
+      "McLaren"
+    ],
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/abu-dhabi-grand-prix.svg",
+    "matchMeta": {
+      "date": "2025-12-07",
+      "competition": "Formula 1 Etihad Airways Abu Dhabi GP",
+      "opponent": "Yas Marina Circuit",
+      "score": "58 Laps · Season Finale",
+      "event": "从沙漠日落开跑到华灯夜幕收官，决定年度王座归属的终极战场。"
+    },
+    "photoPosition": "49% 20%"
+  },
+  {
+    "cardNo": 31,
+    "code": "F1-031",
+    "series": "duos_team",
+    "title": "SCUDERIA FERRARI SF",
+    "subtitle": "PRANCING HORSE · MARANELLO",
+    "subject": "Scuderia Ferrari Car",
+    "description": "跃马猩红厂队赛车与双星组合——勒克莱尔与汉密尔顿携手驾驶法拉利战车驰骋赛道。",
+    "photoPath": "/cards-f1/F1-031.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/2025_Japan_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Ferrari - Charles Leclerc - FP1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.1,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Scuderia Ferrari Car",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 32,
+    "code": "F1-032",
+    "series": "duos_team",
+    "title": "ORACLE RED BULL RACING",
+    "subtitle": "MILTON KEYNES · F1 MACHINE",
+    "subject": "Red Bull Racing Car",
+    "description": "极致的地面效应空气动力学杰作——深蓝磨砂哑光涂装搭配经典黄红公牛徽章。",
+    "photoPath": "/cards-f1/F1-032.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Red Bull - Max Verstappen - FP1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Red Bull Racing Car",
+      "Red Bull Racing"
+    ],
+    "relicStyle": "suit_blue",
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 33,
+    "code": "F1-033",
+    "series": "duos_team",
+    "title": "MCLAREN PAPAYA CHARGER",
+    "subtitle": "WOKING · CHAMPIONS CONSTRUCTORS",
+    "subject": "McLaren F1 Car",
+    "description": "沃金卫冕车队总冠军木瓜橙战车，诺里斯与皮亚斯特里联袂打造围场最快长距离速度。",
+    "photoPath": "/cards-f1/F1-033.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2025_Japan_GP_-_McLaren_-_Lando_Norris_-_FP1_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_McLaren_-_Lando_Norris_-_FP1_(2).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - McLaren - Lando Norris - FP1 (2).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 1.08,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "McLaren F1 Car",
+      "McLaren"
+    ],
+    "relicStyle": "suit_papaya",
+    "photoPosition": "36% 20%"
+  },
+  {
+    "cardNo": 34,
+    "code": "F1-034",
+    "series": "duos_team",
+    "title": "MERCEDES SILVER ARROW",
+    "subtitle": "BRACKLEY · PETRONAS F1",
+    "subject": "Mercedes-AMG F1 Car",
+    "description": "银黑涂装点缀碧青腰线，拉塞尔与超新星安东内利驾驶的布拉克利银箭战车。",
+    "photoPath": "/cards-f1/F1-034.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "MrWalkr",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/2023_Mercedes-AMG_W14_SCD_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_W14_SCD_24.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2023 Mercedes-AMG W14 SCD 24.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 1.02,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Mercedes-AMG F1 Car",
+      "Mercedes-AMG"
+    ],
+    "relicStyle": "suit_teal",
+    "photoPosition": "47% 20%"
+  },
+  {
+    "cardNo": 35,
+    "code": "F1-035",
+    "series": "duos_team",
+    "title": "ASTON MARTIN ARAMCO",
+    "subtitle": "SILVERSTONE · BRITISH RACING GREEN",
+    "subject": "Aston Martin F1 Car",
+    "description": "经典英国赛车绿涂装搭配青柠荧光拉花，汇聚顶级银石风洞基地心血。",
+    "photoPath": "/cards-f1/F1-035.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "TaurusEmerald",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fernando_Alonso_Aston_Martin_AM23_Petersen_Automotive_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Fernando_Alonso_Aston_Martin_AM23_Petersen_Automotive_Museum.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Fernando Alonso Aston Martin AM23 Petersen Automotive Museum.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.94,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#006F62",
+    "position": "Aston Martin",
+    "players": [
+      "Aston Martin F1 Car",
+      "Aston Martin"
+    ],
+    "relicStyle": "suit_teal",
+    "photoPosition": "42% 20%"
+  },
+  {
+    "cardNo": 36,
+    "code": "F1-036",
+    "series": "duos_team",
+    "title": "WILLIAMS RACING",
+    "subtitle": "GROVE · HERITAGE CONSTRUCTORS",
+    "subject": "Williams F1 Car",
+    "description": "手握 9 座车队总冠军的传统豪门，2025 赛季集结阿尔本与塞恩斯全面提速。",
+    "photoPath": "/cards-f1/F1-036.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2025_Japan_GP_-_Williams_-_Carlos_Sainz_-_FP1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Williams_-_Carlos_Sainz_-_FP1.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Williams - Carlos Sainz - FP1.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.95,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Williams F1 Car",
+      "Williams"
+    ],
+    "relicStyle": "suit_blue",
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 37,
+    "code": "F1-037",
+    "series": "duos_team",
+    "title": "BWT ALPINE F1 TEAM",
+    "subtitle": "ENSTONE · FRENCH TRICOLORE",
+    "subject": "Alpine F1 Car",
+    "description": "恩斯通与维里引擎部门合力打造的蓝粉战车，巴西站双车登台震撼围场。",
+    "photoPath": "/cards-f1/F1-037.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Calreyn88",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/2024_Alpine_A524_Show_car.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024_Alpine_A524_Show_car.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024 Alpine A524 Show car.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#0093CC",
+    "position": "Alpine",
+    "players": [
+      "Alpine F1 Car",
+      "Alpine"
+    ],
+    "photoPosition": "43% 20%"
+  },
+  {
+    "cardNo": 38,
+    "code": "F1-038",
+    "series": "duos_team",
+    "title": "MONEYGRAM HAAS F1",
+    "subtitle": "KANNAPOLIS · AMERICAN TEAM",
+    "subject": "Haas F1 Car",
+    "description": "碳黑与白红撞色涂装，小松礼雄执掌下的哈斯车队在中游集团效率大增。",
+    "photoPath": "/cards-f1/F1-038.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liauzh",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2025_Japan_GP_-_Haas_VF-25_Show_Car_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_VF-25_Show_Car_-_2.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2025 Japan GP - Haas VF-25 Show Car - 2.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#B6BABD",
+    "position": "Haas F1 Team",
+    "players": [
+      "Haas F1 Car",
+      "Haas F1 Team"
+    ],
+    "photoPosition": "58% 20%"
+  },
+  {
+    "cardNo": 39,
+    "code": "F1-039",
+    "series": "duos_team",
+    "title": "VISA CASH APP RACING BULLS",
+    "subtitle": "FAENZA · ITALIAN SQUAD",
+    "subject": "Racing Bulls F1 Car",
+    "description": "意大利法恩扎青年近卫军，以醒目金属亮蓝涂装培养出一批批顶尖年轻车手。",
+    "photoPath": "/cards-f1/F1-039.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Jen Ross",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/2024_British_Grand_Prix%2C_Tsunoda_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Tsunoda_(1).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:2024 British Grand Prix, Tsunoda (1).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#6692FF",
+    "position": "Racing Bulls",
+    "players": [
+      "Racing Bulls F1 Car",
+      "Racing Bulls"
+    ],
+    "photoPosition": "37% 20%"
+  },
+  {
+    "cardNo": 40,
+    "code": "F1-040",
+    "series": "duos_team",
+    "title": "STAKE F1 KICK SAUBER",
+    "subtitle": "HINWIL · FUTURE AUDI WORKS",
+    "subject": "Kick Sauber F1 Car",
+    "description": "源自瑞士欣维尔的荧光绿黑涂装战车，由霍肯伯格与新秀博托莱托携手驾驶。",
+    "photoPath": "/cards-f1/F1-040.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Liyicheng2004",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kick_Sauber_C44_No.77_Chinese_GP_2024_8bb23439e19440b01bb288686811636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kick_Sauber_C44_No.77_Chinese_GP_2024_8bb23439e19440b01bb288686811636.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Kick Sauber C44 No.77 Chinese GP 2024 8bb23439e19440b01bb288686811636.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#52E252",
+    "position": "Kick Sauber",
+    "players": [
+      "Kick Sauber F1 Car",
+      "Kick Sauber"
+    ],
+    "photoPosition": "52% 20%"
+  },
+  {
+    "cardNo": 41,
+    "code": "F1-041",
+    "series": "legends",
+    "title": "AYRTON SENNA",
+    "subtitle": "1984–1994 · 3× WORLD CHAMPION",
+    "subject": "Ayrton Senna",
+    "description": "「车神」埃尔顿·塞纳，黄绿蓝头盔与极致雨战控制成为世界赛车史永恒的精神图腾。",
+    "photoPath": "/cards-f1/F1-041.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "madagascarica from Verneuil Grand, France",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ayrton_Senna_1989_Belgian_GP_podium_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_1989_Belgian_GP_podium_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Ayrton Senna 1989 Belgian GP podium (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.95,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Ayrton Senna",
+      "McLaren"
+    ],
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/ayrton-senna.svg",
+    "legendMeta": {
+      "era": "1984–1994 · 黄金时代",
+      "position": "3届F1世界冠军 (1988, 1990, 1991)",
+      "honors": "41座分站冠军 · 65个杆位 · 雨神与摩纳哥六冠王传奇"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 42,
+    "code": "F1-042",
+    "series": "legends",
+    "title": "MICHAEL SCHUMACHER",
+    "subtitle": "1991–2012 · 7× WORLD CHAMPION",
+    "subject": "Michael Schumacher",
+    "description": "「车王」舒马赫，带领法拉利终结 21 年冠军荒并缔造史无前例的车手五连冠王朝。",
+    "photoPath": "/cards-f1/F1-042.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Original:  Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work:  F1fans, FMSky",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Michael Schumacher, September 2005.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.95,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Michael Schumacher",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1/michael-schumacher.svg",
+    "legendMeta": {
+      "era": "1991–2012 · 红魔王朝",
+      "position": "7届F1世界冠军 (94–95, 2000–2004五连冠)",
+      "honors": "91座分站冠军 · 开创法拉利世纪初五连冠黄金霸业"
+    },
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 43,
+    "code": "F1-043",
+    "series": "legends",
+    "title": "NIKI LAUDA",
+    "subtitle": "1971–1985 · 3× WORLD CHAMPION",
+    "subject": "Niki Lauda",
+    "description": "1976 年纽伯格林重伤仅六周后奇迹重返蒙扎赛场，集工程头脑与无畏勇气于一身的传奇。",
+    "photoPath": "/cards-f1/F1-043.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Unknown authorUnknown author",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/1975_Italian_GP_-_Niki_Lauda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:1975_Italian_GP_-_Niki_Lauda.jpg",
+      "licenseOrNote": "Public domain · File:1975 Italian GP - Niki Lauda.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Niki Lauda",
+      "Scuderia Ferrari"
+    ],
+    "signaturePath": "/signatures-f1/niki-lauda.svg",
+    "legendMeta": {
+      "era": "1971–1985 · 铁血时代",
+      "position": "3届F1世界冠军 (1975, 1977, 1984)",
+      "honors": "代表法拉利与迈凯伦两度封王 · 浴火重生重返赛道的钢铁意志化身"
+    },
+    "photoPosition": "50% 20%"
+  },
+  {
+    "cardNo": 44,
+    "code": "F1-044",
+    "series": "legends",
+    "title": "ALAIN PROST",
+    "subtitle": "1980–1993 · THE PROFESSOR",
+    "subject": "Alain Prost",
+    "description": "法国首位 F1 世界冠军「教授」阿兰·普罗斯特，用冷静计算与细腻走线四度捧起年度奖杯。",
+    "photoPath": "/cards-f1/F1-044.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Mark McArdle from Canada",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alain_Prost_2008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Alain_Prost_2008_(cropped).jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Alain Prost 2008 (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.85,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Alain Prost",
+      "McLaren"
+    ],
+    "signaturePath": "/signatures-f1/alain-prost.svg",
+    "legendMeta": {
+      "era": "1980–1993 · 四届冠军",
+      "position": "4届F1世界冠军 (85, 86, 89, 93)",
+      "honors": "51座分站冠军 · 外号「教授」，以精准策略与机械顺滑驾驶闻名"
+    },
+    "photoPosition": "66% 20%"
+  },
+  {
+    "cardNo": 45,
+    "code": "F1-045",
+    "series": "legends",
+    "title": "SEBASTIAN VETTEL",
+    "subtitle": "2007–2022 · 4× WORLD CHAMPION",
+    "subject": "Sebastian Vettel",
+    "description": "德国天才车手维特尔，2010–2013 年率红牛车队完成四连冠壮举，夺冠指天手势深入人心。",
+    "photoPath": "/cards-f1/F1-045.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Pranavian",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sebastian_Vettel_Red_Bull_Home_Run_2011_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_Red_Bull_Home_Run_2011_005.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Sebastian Vettel Red Bull Home Run 2011 005.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.92,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Sebastian Vettel",
+      "Red Bull Racing"
+    ],
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/sebastian-vettel.svg",
+    "legendMeta": {
+      "era": "2007–2022 · 四冠王朝",
+      "position": "4届F1世界冠军 (2010–2013四连冠)",
+      "honors": "53座分站冠军 · 最年轻世界冠军纪录保持者 · 单季九连胜"
+    },
+    "photoPosition": "50% 87%"
+  },
+  {
+    "cardNo": 46,
+    "code": "F1-046",
+    "series": "legends",
+    "title": "KIMI RÄIKKÖNEN",
+    "subtitle": "2001–2021 · THE ICEMAN",
+    "subject": "Kimi Räikkönen",
+    "description": "寡言少语却速度飞快的芬兰「冰人」，2007 年收官站一分逆转夺冠写就法拉利绝唱。",
+    "photoPath": "/cards-f1/F1-046.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Yuki Shimazu",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kimi_Raikkonen_portrait_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Kimi_Raikkonen_portrait_2008.jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:Kimi Raikkonen portrait 2008.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10,
+      5
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Kimi Räikkönen",
+      "Scuderia Ferrari"
+    ],
+    "signaturePath": "/signatures-f1/kimi-raikkonen.svg",
+    "legendMeta": {
+      "era": "2001–2021 · 冰人传奇",
+      "position": "2007年F1世界冠军",
+      "honors": "法拉利迄今最近一位车手世界冠军 · 出战349场大奖赛"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 47,
+    "code": "F1-047",
+    "series": "legends",
+    "title": "NIGEL MANSELL",
+    "subtitle": "1980–1995 · RED FIVE",
+    "subject": "Nigel Mansell",
+    "description": "「红5」奈杰尔·曼塞尔以极具侵略性的贴身超车风靡英国乃至全球赛车迷。",
+    "photoPath": "/cards-f1/F1-047.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Stuart Seeger",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/NigelMansell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:NigelMansell.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:NigelMansell.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#005AFF",
+    "position": "Williams",
+    "players": [
+      "Nigel Mansell",
+      "Williams"
+    ],
+    "signaturePath": "/signatures-f1/nigel-mansell.svg",
+    "legendMeta": {
+      "era": "1980–1995 · 雄狮红5",
+      "position": "1992年F1世界冠军",
+      "honors": "31座分站冠军 · 威廉姆斯主动悬挂时代绝对王者 · 人气雄狮"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 48,
+    "code": "F1-048",
+    "series": "legends",
+    "title": "MIKA HÄKKINEN",
+    "subtitle": "1991–2001 · FLYING FINN",
+    "subject": "Mika Häkkinen",
+    "description": "令车王舒马赫都肃然起敬的「芬兰飞人」，2000 年斯帕直道左右套圈超越佐塔名垂青史。",
+    "photoPath": "/cards-f1/F1-048.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Sven Mandel",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mika_H%C3%A4kkinen_Champions_for_Charity_2016-07-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Mika_H%C3%A4kkinen_Champions_for_Charity_2016-07-27.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:Mika Häkkinen Champions for Charity 2016-07-27.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Mika Häkkinen",
+      "McLaren"
+    ],
+    "signaturePath": "/signatures-f1/mika-hakkinen.svg",
+    "legendMeta": {
+      "era": "1991–2001 · 芬兰飞人",
+      "position": "2届F1世界冠军 (1998, 1999)",
+      "honors": "迈凯伦银箭双冠王 · 舒马赫公认最强宿敌"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 49,
+    "code": "F1-049",
+    "series": "culture",
+    "title": "蒙特卡洛发卡弯奇观",
+    "subtitle": "FAIRMOUNT HAIRPIN · MONACO",
+    "subject": "Monaco Hairpin",
+    "description": "F1 全年赛历最慢却最具标志性的弯角——赛车以仅约 50 km/h 的速度绕过费尔蒙特酒店门前。",
+    "photoPath": "/cards-f1/F1-049.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Agence Rol. Agence photographique (commanditaire)",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/14-4-29%2C_Grand_Prix_%28automobile%29_de_Monaco%2C_Williams_%28sur_Bugatti%29_suivi_de_Caracciola_sur_Mercedes_et_Rigal_sur_Alfa-Rom%C3%A9o_%C3%A0_la_descente_de_la_gare_de_Monte-Carlo_-_btv1b53212462n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:14-4-29,_Grand_Prix_(automobile)_de_Monaco,_Williams_(sur_Bugatti)_suivi_de_Caracciola_sur_Mercedes_et_Rigal_sur_Alfa-Rom%C3%A9o_%C3%A0_la_descente_de_la_gare_de_Monte-Carlo_-_btv1b53212462n.jpg",
+      "licenseOrNote": "Public domain · File:14-4-29, Grand Prix (automobile) de Monaco, Williams (sur Bugatti) suivi de Caracciola sur Mercedes et Rigal sur Alfa-Roméo à la descente de la gare de Monte-Carlo - btv1b53212462n.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Monaco Hairpin",
+      "Scuderia Ferrari"
+    ],
+    "photoPosition": "51% 20%"
+  },
+  {
+    "cardNo": 50,
+    "code": "F1-050",
+    "series": "culture",
+    "title": "2 秒极速进站换胎",
+    "subtitle": "PIT LANE · LIGHTS OUT STOP",
+    "subject": "F1 Pit Stop",
+    "description": "18 位技师在不到 2 秒时间内完成四轮拆装，将团队协作精准度推向人类工业极限。",
+    "photoPath": "/cards-f1/F1-050.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Bert van Dijk from Shanghai, China",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/McLaren_pitstop_China_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:McLaren_pitstop_China_2008.jpg",
+      "licenseOrNote": "CC BY-SA 2.0 · File:McLaren pitstop China 2008.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "F1 Pit Stop",
+      "Red Bull Racing"
+    ],
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 51,
+    "code": "F1-051",
+    "series": "culture",
+    "title": "五盏红灯熄灭发车",
+    "subtitle": "LIGHTS OUT & AWAY WE GO",
+    "subject": "F1 Starting Grid",
+    "description": "全场心跳静止的三秒钟！五盏红灯依次点亮又骤然熄灭，20 台混动猛兽齐声咆哮冲向一号弯。",
+    "photoPath": "/cards-f1/F1-051.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Starting_grid_of_2010_Malaysian_GP.jpg: Morio\nderivative work: SilkTork (talk)",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Starting_grid_of_2010_Malaysian_GP_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Starting_grid_of_2010_Malaysian_GP_crop.jpg",
+      "licenseOrNote": "CC BY-SA 3.0 · File:Starting grid of 2010 Malaysian GP crop.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.9,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "F1 Starting Grid",
+      "Red Bull Racing"
+    ],
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 52,
+    "code": "F1-052",
+    "series": "culture",
+    "title": "斯帕红水弯全景",
+    "subtitle": "EAU ROUGE · RAIDILLON",
+    "subject": "Eau Rouge Spa",
+    "description": "顺坡俯冲再急剧抬升的经典连续组合弯，赛车贴地火花四溅，检验胆量与车架极限。",
+    "photoPath": "/cards-f1/F1-052.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "JCD44",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Virage_du_Raidillon_Spa_Francorchamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Virage_du_Raidillon_Spa_Francorchamps.jpg",
+      "licenseOrNote": "CC BY-SA 3.0 · File:Virage du Raidillon Spa Francorchamps.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": false,
+    "supportsRelic": false,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "Eau Rouge Spa",
+      "McLaren"
+    ],
+    "photoPosition": "71% 20%"
+  },
+  {
+    "cardNo": 53,
+    "code": "F1-053",
+    "series": "culture",
+    "title": "TOTO WOLFF · 领队运筹",
+    "subtitle": "TEAM PRINCIPAL · MERCEDES-AMG",
+    "subject": "Toto Wolff",
+    "description": "围场传奇车队领队，运筹车队策略与车手阵容变革，打造现代 F1 车队八连冠管理哲学。",
+    "photoPath": "/cards-f1/F1-053.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Web Summit",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Toto_Wolff_2022_%2852474843183%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_2022_(52474843183)_(cropped).jpg",
+      "licenseOrNote": "CC BY 2.0 · File:Toto Wolff 2022 (52474843183) (cropped).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.84,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Toto Wolff",
+      "Mercedes-AMG"
+    ],
+    "signaturePath": "/signatures-f1/toto-wolff.svg",
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 54,
+    "code": "F1-054",
+    "series": "culture",
+    "title": "FRÉDÉRIC VASSEUR · 红色统帅",
+    "subtitle": "TEAM PRINCIPAL · SCUDERIA FERRARI",
+    "subject": "Frédéric Vasseur",
+    "description": "法拉利车队掌门人，亲手促成汉密尔顿转会并大幅提升马拉内罗进站执行与策略水准。",
+    "photoPath": "/cards-f1/F1-054.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Original:  Race Service for Ferrari Spa / Derivative work:  Danyele",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_%28close-up%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:MJXKPW_240117_SF_F1_FVasseur_Red_PR_AN_076161-1920x0_YRHUGH_(close-up).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:MJXKPW 240117 SF F1 FVasseur Red PR AN 076161-1920x0 YRHUGH (close-up).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      50,
+      25,
+      10
+    ],
+    "baseWeight": 0.84,
+    "supportsAuto": true,
+    "supportsRelic": false,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Frédéric Vasseur",
+      "Scuderia Ferrari"
+    ],
+    "signaturePath": "/signatures-f1/frederic-vasseur.svg",
+    "photoPosition": "36% 20%"
+  },
+  {
+    "cardNo": 55,
+    "code": "F1-055",
+    "series": "trophies",
+    "title": "F1 四连冠荣耀时刻",
+    "subtitle": "WORLD DRIVERS' CHAMPION · 4×",
+    "subject": "Max Verstappen Champion",
+    "description": "Topps Chrome 高光追逐卡：锁定连续四座世界冠军的荣耀瞬间，主打低编折射与 1/1 Superfractor。",
+    "photoPath": "/cards-f1/F1-055.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Hullian111",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/World_Drivers%27_Championship_Trophy_at_Formula_1_Exhibition%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:World_Drivers%27_Championship_Trophy_at_Formula_1_Exhibition,_London.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:World Drivers' Championship Trophy at Formula 1 Exhibition, London.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.88,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#1E41FF",
+    "position": "Red Bull Racing",
+    "players": [
+      "Max Verstappen Champion",
+      "Red Bull Racing"
+    ],
+    "relicStyle": "suit_blue",
+    "signaturePath": "/signatures-f1/max-verstappen-champion.svg",
+    "trophyMeta": {
+      "competition": "FIA Formula One World Drivers' Championship",
+      "season": "Champion Era · Red Bull #1",
+      "liftDate": "2024–2025",
+      "venue": "FIA Prize Giving & Podium"
+    },
+    "photoPosition": "50% 100%"
+  },
+  {
+    "cardNo": 56,
+    "code": "F1-056",
+    "series": "trophies",
+    "title": "迈凯伦年度车队王座",
+    "subtitle": "CONSTRUCTORS' CHAMPIONS · PAPAYA",
+    "subject": "McLaren Podium Celebration",
+    "description": "时隔 26 年重夺 F1 车队总冠军奖杯！木瓜橙军团迎战 2025 赛季卫冕之旅。",
+    "photoPath": "/cards-f1/F1-056.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3975_by_Stepro_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3975_by_Stepro_(cropped2).jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3975 by Stepro (cropped2).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.86,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#FF8000",
+    "position": "McLaren",
+    "players": [
+      "McLaren Podium Celebration",
+      "McLaren"
+    ],
+    "relicStyle": "suit_papaya",
+    "signaturePath": "/signatures-f1/mclaren-podium-celebration.svg",
+    "trophyMeta": {
+      "competition": "FIA Formula One Constructors' Championship",
+      "season": "Defending Champions",
+      "liftDate": "2024–2025",
+      "venue": "Yas Marina Podium"
+    },
+    "photoPosition": "100% 20%"
+  },
+  {
+    "cardNo": 57,
+    "code": "F1-057",
+    "series": "trophies",
+    "title": "领奖台香槟礼赞",
+    "subtitle": "PODIUM CELEBRATION · CHAMPAGNE",
+    "subject": "F1 Podium Champagne",
+    "description": "格纹旗挥舞后的最欢腾一幕——冠军车手站上最高台阶喷洒气泡香槟。",
+    "photoPath": "/cards-f1/F1-057.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Steffen Prößdorf",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_4002_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_4002_by_Stepro.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 4002 by Stepro.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.82,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "F1 Podium Champagne",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "trophyMeta": {
+      "competition": "Grand Prix Victory Podium",
+      "season": "Formula 1 75th",
+      "liftDate": "Grand Prix Sunday",
+      "venue": "Podium Stage"
+    },
+    "photoPosition": "0% 20%"
+  },
+  {
+    "cardNo": 58,
+    "code": "F1-058",
+    "series": "trophies",
+    "title": "红魔领奖台登顶时刻",
+    "subtitle": "LECLERC GRAND PRIX VICTORY",
+    "subject": "Charles Leclerc Podium",
+    "description": "法拉利 16 号车手站上大奖赛最高领奖台高举双臂，与台下跃马红海共同庆祝酣畅淋漓的胜利。",
+    "photoPath": "/cards-f1/F1-058.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Lukas Raich",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/FIA_F1_Austria_2022_Podium_Race_Winner_Leclerc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2022_Podium_Race_Winner_Leclerc.jpg",
+      "licenseOrNote": "CC BY-SA 4.0 · File:FIA F1 Austria 2022 Podium Race Winner Leclerc.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.84,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "Charles Leclerc Podium",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "signaturePath": "/signatures-f1/charles-leclerc-podium.svg",
+    "trophyMeta": {
+      "competition": "Formula 1 Grand Prix Victory",
+      "season": "Scuderia Ferrari",
+      "liftDate": "Grand Prix Sunday",
+      "venue": "FIA Podium Stage"
+    },
+    "photoPosition": "48% 20%"
+  },
+  {
+    "cardNo": 59,
+    "code": "F1-059",
+    "series": "trophies",
+    "title": "F1 75 周年银石盛典",
+    "subtitle": "75TH ANNIVERSARY · 1950–2025",
+    "subject": "F1 75th Heritage",
+    "description": "致敬世界一级方程式锦标赛 75 周年！从 1950 年银石首战驶向 2025 混合动力新时代。",
+    "photoPath": "/cards-f1/F1-059.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "David Merrett from Daventry, England",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1950_Alfa_Romeo_158_%2854834195044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:1950_Alfa_Romeo_158_(54834195044).jpg",
+      "licenseOrNote": "CC BY 4.0 · File:1950 Alfa Romeo 158 (54834195044).jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.8,
+    "supportsAuto": false,
+    "supportsRelic": true,
+    "teamColor": "#E8002D",
+    "position": "Scuderia Ferrari",
+    "players": [
+      "F1 75th Heritage",
+      "Scuderia Ferrari"
+    ],
+    "relicStyle": "suit_red",
+    "trophyMeta": {
+      "competition": "Formula 1 75th Anniversary",
+      "season": "1950–2025 Diamond Jubilee",
+      "liftDate": "May 13, 1950 → 2025",
+      "venue": "Silverstone Heritage"
+    },
+    "photoPosition": "44% 20%"
+  },
+  {
+    "cardNo": 60,
+    "code": "F1-060",
+    "series": "trophies",
+    "title": "THE GRAIL · 冠军三巨头",
+    "subtitle": "75TH DIAMOND CHASE · SUPERFRACTOR",
+    "subject": "Lewis Hamilton Podium",
+    "description": "Topps Chrome 终极圣杯「The Grail」追逐档！105 胜、104 杆历史纪录保持者高捧银石冠军奖杯。",
+    "photoPath": "/cards-f1/F1-060.jpg",
+    "photoSource": {
+      "provider": "Wikimedia Commons",
+      "credit": "Drew Bates",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2014_Chinese_Grand_Prix_-_Lewis_Hamilton_holding_winners%27_trophy_with_Nico_Rosberg_and_Fernando_Alonso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originPage": "https://commons.wikimedia.org/wiki/File:2014_Chinese_Grand_Prix_-_Lewis_Hamilton_holding_winners%27_trophy_with_Nico_Rosberg_and_Fernando_Alonso.jpg",
+      "licenseOrNote": "CC BY 2.0 · File:2014 Chinese Grand Prix - Lewis Hamilton holding winners' trophy with Nico Rosberg and Fernando Alonso.jpg"
+    },
+    "isSpecialTheme": true,
+    "availableParallels": [
+      "silver_prism",
+      "red_refractor",
+      "allianz_diamond"
+    ],
+    "numberedTiers": [
+      25,
+      10,
+      5,
+      1
+    ],
+    "baseWeight": 0.78,
+    "supportsAuto": true,
+    "supportsRelic": true,
+    "teamColor": "#00D2BE",
+    "position": "Mercedes-AMG",
+    "players": [
+      "Lewis Hamilton Podium",
+      "Mercedes-AMG"
+    ],
+    "relicStyle": "suit_teal",
+    "signaturePath": "/signatures-f1/lewis-hamilton-podium.svg",
+    "trophyMeta": {
+      "competition": "Silverstone 9× King & 75th Chase",
+      "season": "Formula 1 75th · The Grail",
+      "liftDate": "105+ Career Victories",
+      "venue": "Silverstone & All Circuits"
+    },
+    "photoPosition": "47% 20%"
+  }
+]

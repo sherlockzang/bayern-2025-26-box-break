@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import {
   BookOpen,
+  ChevronDown,
   History,
   Moon,
   PackageOpen,
@@ -9,6 +10,7 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
+import type { CollectionDefinition } from '../config/collections';
 import type { ThemeMode } from '../types/game';
 import { assetUrl } from '../utils/assetUrl';
 
@@ -17,8 +19,10 @@ export type ActiveTab = 'break' | 'binder' | 'history' | 'config';
 const TAB_ORDER: ActiveTab[] = ['break', 'binder', 'history', 'config'];
 
 interface HeaderNavProps {
+  collection: CollectionDefinition;
   activeTab: ActiveTab;
   onTabChange: (tab: ActiveTab) => void;
+  onOpenSwitcher: () => void;
   uniqueOwned: number;
   totalCatalog: number;
   currentBoxNumber: number;
@@ -30,8 +34,10 @@ interface HeaderNavProps {
 }
 
 export const HeaderNav: React.FC<HeaderNavProps> = ({
+  collection,
   activeTab,
   onTabChange,
+  onOpenSwitcher,
   uniqueOwned,
   totalCatalog,
   currentBoxNumber,
@@ -311,32 +317,40 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
       <div className="header-inner">
         <div className="header-glass-surface" aria-hidden="true" />
 
-        <div className="brand-block">
+        <button
+          type="button"
+          className="brand-block brand-switcher-btn"
+          onClick={onOpenSwitcher}
+          aria-label="切换卡盒系列"
+          title="点击切换其他球队或赛季卡盒"
+        >
           <img
-            src={assetUrl('/assets/fcb-crest.png')}
-            alt="FC Bayern München"
+            src={assetUrl(collection.crestAsset)}
+            alt={collection.crestAlt}
             className="club-crest-img"
           />
           <div className="brand-titles">
             <h1>
-              <span className="brand-title-full">拜仁慕尼黑队盒拆卡</span>
-              <span className="brand-title-short">拜仁队盒</span>
-              <span className="season-tag">2025–26</span>
+              <span className="brand-title-full">{collection.labels.brandTitleFull}</span>
+              <span className="brand-title-short">{collection.labels.brandTitleShort}</span>
+              <span className="season-tag">{collection.labels.seasonTag}</span>
+              <ChevronDown size={15} className="brand-switch-chevron" aria-hidden="true" />
             </h1>
             <div className="brand-sub">
               <img
-                src={assetUrl('/assets/topps-now-logo.svg')}
-                alt="topps NOW"
+                src={assetUrl(collection.logoAsset)}
+                alt={collection.logoAlt}
                 className="header-topps-pill"
               />
               <span className="brand-sub-divider" aria-hidden="true" />
               <span>
-                <span className="brand-sub-club">FC BAYERN </span>2025–26
-                <span className="brand-sub-team"> TEAM SET</span>
+                <span className="brand-sub-club">{collection.labels.brandSubClub}</span>
+                {collection.labels.brandSubSeason}
+                <span className="brand-sub-team">{collection.labels.brandSubTeam}</span>
               </span>
             </div>
           </div>
-        </div>
+        </button>
 
         <nav
           ref={navRef}

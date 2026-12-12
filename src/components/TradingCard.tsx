@@ -1,13 +1,11 @@
 import React from 'react';
-import {
-  formatSerial,
-  SERIES_MAP,
-  VARIANT_MAP,
-} from '../config/poolConfig';
+import type { CollectionDefinition } from '../config/collections';
+import { formatSerial } from '../config/poolConfig';
 import type { CardDefinition, NumberedTier, VariantId } from '../types/game';
 import { assetUrl } from '../utils/assetUrl';
 
 interface ToppsCardFrontProps {
+  collection: CollectionDefinition;
   card: CardDefinition;
   variantId: VariantId;
   serialNumber?: number;
@@ -20,6 +18,7 @@ interface ToppsCardFrontProps {
 }
 
 export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
+  collection,
   card,
   variantId,
   serialNumber,
@@ -30,7 +29,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
   onClick,
   titleHint,
 }) => {
-  const variant = VARIANT_MAP[variantId];
+  const variant = collection.variantMap[variantId];
 
   const serialLabel =
     printRun && serialNumber !== undefined
@@ -105,15 +104,16 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
         {interactive && !compact && <div className="card-reveal-sheen" aria-hidden="true" />}
         {enableTilt && <div className="card-glare-layer" aria-hidden="true" />}
 
-        {/* Top Photo Header: Topps NOW Lockup (Left) + Foil Stamp Serial (Right) */}
+        {/* Top Photo Header: Topps Lockup (Left) + Foil Stamp Serial (Right) */}
         <div className="topps-front-header">
           <img
-            src={assetUrl('/assets/topps-now-logo.svg')}
-            alt="topps NOW"
+            src={assetUrl(collection.logoAsset)}
+            alt={collection.logoAlt}
             className="topps-front-logo"
           />
 
           <div className="topps-front-right">
+            {card.isRookie && <span className="topps-rookie-badge">RC</span>}
             {serialLabel && (
               <span
                 className="topps-foil-stamp"
@@ -126,7 +126,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
           </div>
         </div>
 
-        {/* Bottom Hits + Layered White/Red Topps NOW Nameplate */}
+        {/* Bottom Hits + Layered White/Team-Color Topps Nameplate */}
         <div className="topps-front-bottom-stack">
           {(showAuto || showRelic) && (
             <div className="topps-hits-row">
@@ -148,11 +148,18 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
             </div>
           )}
 
-          <div className={`topps-now-bar ${isTrophyOrOne ? 'is-gold-bar' : ''}`}>
+          <div
+            className={`topps-now-bar ${isTrophyOrOne ? 'is-gold-bar' : ''}`}
+            style={
+              card.teamColor
+                ? { ['--card-team-color' as string]: card.teamColor }
+                : undefined
+            }
+          >
             <div className="topps-bar-crest-wrap">
               <img
-                src={assetUrl('/assets/fcb-crest.png')}
-                alt="FC Bayern München"
+                src={assetUrl(collection.crestAsset)}
+                alt={collection.crestAlt}
                 className="topps-bar-crest"
               />
             </div>
@@ -173,6 +180,7 @@ export const ToppsCardFront: React.FC<ToppsCardFrontProps> = ({
 };
 
 interface TradingCardProps {
+  collection: CollectionDefinition;
   card: CardDefinition;
   variantId: VariantId;
   serialNumber?: number;
@@ -186,6 +194,7 @@ interface TradingCardProps {
 }
 
 export const TradingCard: React.FC<TradingCardProps> = ({
+  collection,
   card,
   variantId,
   serialNumber,
@@ -197,7 +206,7 @@ export const TradingCard: React.FC<TradingCardProps> = ({
   compact = false,
   spotlight = false,
 }) => {
-  const series = SERIES_MAP[card.series];
+  const series = collection.seriesMap[card.series];
 
   return (
     <div
@@ -215,33 +224,34 @@ export const TradingCard: React.FC<TradingCardProps> = ({
           <div className="topps-back-inner">
             <div className="topps-back-header">
               <img
-                src={assetUrl('/assets/topps-now-logo.svg')}
-                alt="topps NOW"
+                src={assetUrl(collection.logoAsset)}
+                alt={collection.logoAlt}
                 className="topps-back-logo"
               />
-              <span className="topps-back-season">2025–26</span>
+              <span className="topps-back-season">{collection.labels.brandSubSeason}</span>
             </div>
 
             <div className="topps-back-center">
               <div className="topps-back-ring">
                 <img
-                  src={assetUrl('/assets/fcb-crest.png')}
-                  alt="FC Bayern München"
+                  src={assetUrl(collection.crestAsset)}
+                  alt={collection.crestAlt}
                   className="topps-back-crest"
                 />
               </div>
-              <div className="topps-back-club">FC BAYERN MÜNCHEN</div>
-              <div className="topps-back-set">TEAM SET · MIA SAN MIA</div>
+              <div className="topps-back-club">{collection.labels.cardBackClub}</div>
+              <div className="topps-back-set">{collection.labels.cardBackSet}</div>
             </div>
 
             <div className="topps-back-footer">
-              <span>OFFICIAL TRADING CARD</span>
-              <span>TOPPS AUTHENTIC</span>
+              <span>{collection.labels.cardBackFooterLeft}</span>
+              <span>{collection.labels.cardBackFooterRight}</span>
             </div>
           </div>
         </button>
 
         <ToppsCardFront
+          collection={collection}
           card={card}
           variantId={variantId}
           serialNumber={serialNumber}

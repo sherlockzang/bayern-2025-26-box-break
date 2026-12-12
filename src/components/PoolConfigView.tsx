@@ -6,12 +6,10 @@ import {
   SlidersHorizontal,
   Upload,
 } from 'lucide-react';
+import type { CollectionDefinition } from '../config/collections';
 import {
   getEffectivePoolConfig,
   getTotalNumberedCapacityByVariant,
-  NUMBERED_VARIANT_LIST,
-  SERIES_LIST,
-  VARIANT_LIST,
 } from '../config/poolConfig';
 import type {
   CardDefinition,
@@ -22,15 +20,17 @@ import type {
 } from '../types/game';
 
 interface PoolConfigViewProps {
+  collection: CollectionDefinition;
   save: GameSaveState;
   catalog: CardDefinition[];
   onUpdateOverrides: (overrides: PoolConfigOverrides) => void;
   onExportSave: () => void;
-  onImportSave: (jsonText: string) => boolean;
+  onImportSave: (jsonText: string) => { ok: boolean; error?: string };
   onResetSave: () => void;
 }
 
 export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
+  collection,
   save,
   catalog,
   onUpdateOverrides,
@@ -38,13 +38,17 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
   onImportSave,
   onResetSave,
 }) => {
-  const config = getEffectivePoolConfig(save.poolOverrides);
+  const config = getEffectivePoolConfig(save.poolOverrides, collection.defaultPoolConfig);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const [importNotice, setImportNotice] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
 
   const numberedStats = useMemo(() => {
-    const totals = getTotalNumberedCapacityByVariant(catalog);
+    const totals = getTotalNumberedCapacityByVariant(
+      catalog,
+      collection.numberedVariantList,
+      collection.variantMap
+    );
     const issuedCounts: Record<string, number> = {};
     for (const [key, arr] of Object.entries(save.issuedSerials)) {
       const [, vId] = key.split(':');
@@ -52,13 +56,13 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
         issuedCounts[vId] = (issuedCounts[vId] ?? 0) + arr.length;
       }
     }
-    return NUMBERED_VARIANT_LIST.map((v) => ({
+    return collection.numberedVariantList.map((v) => ({
       variant: v,
       total: totals[v.id] ?? 0,
       issued: issuedCounts[v.id] ?? 0,
       remaining: (totals[v.id] ?? 0) - (issuedCounts[v.id] ?? 0),
     }));
-  }, [catalog, save.issuedSerials]);
+  }, [catalog, collection.numberedVariantList, collection.variantMap, save.issuedSerials]);
 
   const handleMinSpecialChange = (val: number) => {
     onUpdateOverrides({
@@ -95,8 +99,12 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
     const file = e.target.files?.[0];
     if (!file) return;
     const text = await file.text();
-    const ok = onImportSave(text);
-    setImportNotice(ok ? '存档导入成功！已恢复卡册与编号记录。' : '导入失败：文件格式不是有效的队盒存档。');
+    const res = onImportSave(text);
+    setImportNotice(
+      res.ok
+        ? '存档导入成功！已恢复当前卡盒图鉴与编号记录。'
+        : res.error ?? '导入失败：文件格式不是有效的卡盒存档。'
+    );
     e.target.value = '';
   };
 
@@ -107,10 +115,10 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
           <div>
             <h2 style={{ margin: '0 0 4px', fontSize: '1.25rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
               <ShieldCheck size={20} color="var(--status-success)" />
-              本地自动存档与 Topps 编号池状态
+              {collection.labels.brandTitleShort} · 独立本地存档与编号池
             </h2>
             <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
-              当前为第 {save.currentBox.boxNumber} 盒 · 累计已拆 {save.totalPacksOpened} 包 · 已入册 {Object.keys(save.binder).length}/280 独立卡号。每次拆包与翻卡都会即时写入浏览器本地存档。
+              当前为第 {save.currentBox.boxNumber} 盒 · 累计已拆 {save.totalPacksOpened} 包 · 已入册 {Object.keys(save.binder).length}/{catalog.length} 独立卡号。本系列数据与其他卡盒完全隔离。
             </p>
           </div>
 
@@ -153,7 +161,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
                   setConfirmReset(false);
                 }}
               >
-                确认清空并从第 1 盒重开
+                确认清空「{collection.labels.brandTitleShort}」并从第 1 盒重开
               </button>
             )}
           </div>
@@ -190,11 +198,11 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '16px' }}>
           <div>
             <h2 style={{ margin: '0 0 4px', fontSize: '1.25rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <SlidersHorizontal size={20} color="#D8B05B" />
-              Topps 队盒卡池与抽取权重配置
+              <SlidersHorizontal size={20} color="var(--champ-gold)" />
+              {collection.labels.poolTitle}
             </h2>
             <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
-              Topps Hobby 队盒配置：支持自由调节各系列权重、签字卡/物料卡/带编折射掉率与保底规则，下一包生效。
+              {collection.labels.poolDesc}
             </p>
           </div>
           <button
@@ -230,7 +238,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
           <div className="detail-section">
             <h4>6 大系列抽取权重</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-              {SERIES_LIST.map((s) => {
+              {collection.seriesList.map((s) => {
                 const currentWeight = config.series[s.id].weight;
                 const count = catalog.filter((c) => c.series === s.id).length;
                 return (
@@ -267,7 +275,7 @@ export const PoolConfigView: React.FC<PoolConfigViewProps> = ({
               <span>高光位</span>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-              {VARIANT_LIST.map((v) => {
+              {collection.variantList.map((v) => {
                 const cur = config.variants[v.id];
                 return (
                   <div key={v.id} className="pool-weight-row">

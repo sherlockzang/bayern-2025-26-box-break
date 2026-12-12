@@ -1,7 +1,15 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, beforeEach } from 'vitest';
+import { COLLECTIONS, F1_COLLECTION, FCB_COLLECTION } from '../../config/collections';
 import { getEffectivePoolConfig } from '../../config/poolConfig';
 import { CARD_CATALOG } from '../../data/catalog';
 import type { CardDefinition, NumberedTier, SeriesId, VariantId } from '../../types/game';
+import {
+  clearSaveState,
+  COLLECTION_STORAGE_KEYS,
+  loadSaveState,
+  parseImportedSaveStrict,
+  persistSaveState,
+} from '../storage';
 import {
   createInitialSave,
   dismissActivePack,
@@ -322,5 +330,123 @@ describe('packEngine', () => {
     expect(save.currentBox.boxNumber).toBe(2);
     expect(save.currentBox.openedPackNumbers).toEqual([]);
     expect(save.history).toHaveLength(10);
+  });
+});
+
+describe('Multi-collection F1 2025 & strict save isolation', () => {
+  beforeEach(() => {
+    const store = new Map<string, string>();
+    const memoryStorage = {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => {
+        store.set(k, String(v));
+      },
+      removeItem: (k: string) => {
+        store.delete(k);
+      },
+      clear: () => {
+        store.clear();
+      },
+    };
+    Object.defineProperty(globalThis, 'window', {
+      value: { localStorage: memoryStorage },
+      configurable: true,
+      writable: true,
+    });
+  });
+
+  it('loads the 60-card F1 2025 Topps Chrome catalog with drivers, teams, and rookies', () => {
+    expect(F1_COLLECTION.catalog).toHaveLength(60);
+    expect(COLLECTIONS.map((c) => c.id)).toEqual(['fcb-2025-26', 'f1-2025']);
+    const nos = new Set(F1_COLLECTION.catalog.map((c) => c.cardNo));
+    expect(nos.size).toBe(60);
+    expect(F1_COLLECTION.catalog[0].code).toBe('F1-001');
+    expect(F1_COLLECTION.catalog[59].code).toBe('F1-060');
+
+    const rookies = F1_COLLECTION.catalog.filter((c) => c.isRookie);
+    expect(rookies.length).toBeGreaterThanOrEqual(5);
+    expect(F1_COLLECTION.catalog.every((c) => Boolean(c.teamColor && c.photoPosition))).toBe(true);
+  });
+
+  it('pulls valid F1 packs and enforces global serial uniqueness using F1 pool config', () => {
+    const rng = makeSeededRng(202575);
+    const f1Config = F1_COLLECTION.defaultPoolConfig;
+    let save = createInitialSave(undefined, 'f1-2025');
+    const seenSerials = new Set<string>();
+
+    for (let box = 0; box < 20; box += 1) {
+      for (let packNo = 1; packNo <= 10; packNo += 1) {
+        save = openPack(save, packNo, F1_COLLECTION.catalog, rng, undefined, f1Config);
+        const cards = save.activePack!.cards;
+        expect(cards).toHaveLength(5);
+        expect(new Set(cards.map((c) => c.cardNo)).size).toBe(5);
+
+        const specialCount = cards.filter((c) => {
+          const def = F1_COLLECTION.catalogMap.get(c.cardNo)!;
+          return isCardSpecialHit(def, c.variantId, f1Config.variants);
+        }).length;
+        expect(specialCount).toBeGreaterThanOrEqual(1);
+
+        for (const c of cards) {
+          if (c.printRun && c.serialNumber !== undefined) {
+            const key = `${c.cardNo}:${c.variantId}:${c.serialNumber}`;
+            expect(seenSerials.has(key)).toBe(false);
+            seenSerials.add(key);
+          }
+        }
+
+        save = revealAllInActivePack(save, f1Config.variants);
+        save = dismissActivePack(save, undefined, f1Config);
+      }
+      save = startNextBox(save, undefined, f1Config);
+    }
+
+    expect(save.totalPacksOpened).toBe(200);
+    expect(save.totalCardsPulled).toBe(1000);
+  });
+
+  it('isolates Bayern and F1 localStorage saves, resets, and JSON imports', () => {
+    const rng = makeSeededRng(909);
+    expect(COLLECTION_STORAGE_KEYS['fcb-2025-26']).toBe('fcb_2526_box_break_v1');
+    expect(COLLECTION_STORAGE_KEYS['f1-2025']).toBe('f1_2025_box_break_v1');
+
+    // Open and save 1 pack in Bayern
+    let fcbSave = loadSaveState('fcb-2025-26');
+    fcbSave = openPack(fcbSave, 1, FCB_COLLECTION.catalog, rng, undefined, FCB_COLLECTION.defaultPoolConfig);
+    fcbSave = revealAllInActivePack(fcbSave, FCB_COLLECTION.variantMap);
+    fcbSave = dismissActivePack(fcbSave, undefined, FCB_COLLECTION.defaultPoolConfig);
+    persistSaveState(fcbSave, 'fcb-2025-26');
+
+    // F1 must still start fresh (0 packs, 0 binder)
+    let f1Save = loadSaveState('f1-2025');
+    expect(f1Save.totalPacksOpened).toBe(0);
+    expect(Object.keys(f1Save.binder)).toHaveLength(0);
+
+    // Open and save 1 pack in F1
+    f1Save = openPack(f1Save, 1, F1_COLLECTION.catalog, rng, undefined, F1_COLLECTION.defaultPoolConfig);
+    f1Save = revealAllInActivePack(f1Save, F1_COLLECTION.variantMap);
+    f1Save = dismissActivePack(f1Save, undefined, F1_COLLECTION.defaultPoolConfig);
+    persistSaveState(f1Save, 'f1-2025');
+
+    // Clearing F1 must NOT affect Bayern
+    const clearedF1 = clearSaveState('f1-2025');
+    expect(clearedF1.totalPacksOpened).toBe(0);
+    const reloadedFcb = loadSaveState('fcb-2025-26');
+    expect(reloadedFcb.totalPacksOpened).toBe(1);
+    expect(Object.keys(reloadedFcb.binder)).toHaveLength(5);
+
+    // Reject cross-collection save import
+    const badF1IntoFcb = parseImportedSaveStrict(JSON.stringify(f1Save), 'fcb-2025-26');
+    expect(badF1IntoFcb.save).toBeNull();
+    expect(badF1IntoFcb.error).toBeTruthy();
+
+    const badFcbIntoF1 = parseImportedSaveStrict(JSON.stringify(fcbSave), 'f1-2025');
+    expect(badFcbIntoF1.save).toBeNull();
+    expect(badFcbIntoF1.error).toBeTruthy();
+
+    // Legacy Bayern JSON without collectionId imports into Bayern but is rejected by F1
+    const legacyFcbJson = JSON.stringify({ ...fcbSave, collectionId: undefined });
+    expect(parseImportedSaveStrict(legacyFcbJson, 'fcb-2025-26').save).not.toBeNull();
+    expect(parseImportedSaveStrict(legacyFcbJson, 'f1-2025').save).toBeNull();
   });
 });

@@ -1,16 +1,19 @@
 import React, { useMemo, useState } from 'react';
 import { CalendarClock, History, PackageCheck } from 'lucide-react';
-import { formatSerial, SERIES_MAP, VARIANT_MAP } from '../config/poolConfig';
+import type { CollectionDefinition } from '../config/collections';
+import { formatSerial } from '../config/poolConfig';
 import type { CardDefinition, PackHistoryRecord } from '../types/game';
 import { assetUrl } from '../utils/assetUrl';
 
 interface HistoryViewProps {
+  collection: CollectionDefinition;
   history: PackHistoryRecord[];
   catalogMap: Map<number, CardDefinition>;
   onInspectCard: (cardNo: number) => void;
 }
 
 export const HistoryView: React.FC<HistoryViewProps> = ({
+  collection,
   history,
   catalogMap,
   onInspectCard,
@@ -38,7 +41,7 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
       <div className="panel-card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
         <div>
           <h2 style={{ margin: '0 0 4px', fontSize: '1.3rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <History size={20} color="#DC052D" />
+            <History size={20} color="var(--fcb-red)" />
             拆盒与拆包追溯记录
           </h2>
           <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
@@ -93,8 +96,8 @@ export const HistoryView: React.FC<HistoryViewProps> = ({
               {pack.cards.map((item) => {
                 const def = catalogMap.get(item.cardNo);
                 if (!def) return null;
-                const variant = VARIANT_MAP[item.variantId];
-                const series = SERIES_MAP[def.series];
+                const variant = collection.variantMap[item.variantId];
+                const series = collection.seriesMap[def.series];
 
                 if (!item.revealed) {
                   return (

@@ -9,11 +9,10 @@ import {
   Sparkles,
   Trophy,
 } from 'lucide-react';
+import type { CollectionDefinition } from '../config/collections';
 import {
   formatSerial,
   getEffectivePoolConfig,
-  SERIES_MAP,
-  VARIANT_MAP,
 } from '../config/poolConfig';
 import { isCurrentBoxFinished } from '../engine/packEngine';
 import { playPackTearSound } from '../engine/sound';
@@ -35,6 +34,7 @@ const CONFETTI_SHARDS = Array.from({ length: 18 }, (_, i) => {
 });
 
 interface BoxStageViewProps {
+  collection: CollectionDefinition;
   save: GameSaveState;
   catalogMap: Map<number, CardDefinition>;
   onOpenPack: (packNumber: number) => void;
@@ -46,6 +46,7 @@ interface BoxStageViewProps {
 }
 
 export const BoxStageView: React.FC<BoxStageViewProps> = ({
+  collection,
   save,
   catalogMap,
   onOpenPack,
@@ -55,7 +56,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
   onStartNextBox,
   onInspectCard,
 }) => {
-  const config = getEffectivePoolConfig(save.poolOverrides);
+  const { seriesMap, variantMap, labels } = collection;
+  const config = getEffectivePoolConfig(save.poolOverrides, collection.defaultPoolConfig);
   const packsPerBox = config.packsPerBox;
   const openedSet = new Set(save.currentBox.openedPackNumbers);
   const remainingPacks = packsPerBox - openedSet.size;
@@ -63,7 +65,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     (p) => !openedSet.has(p)
   );
 
-  const boxFinished = isCurrentBoxFinished(save);
+  const boxFinished = isCurrentBoxFinished(save, packsPerBox);
   const boxHistory = save.history.filter(
     (h) => h.boxNumber === save.currentBox.boxNumber
   );
@@ -184,7 +186,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
       const idx = Math.min(spotlightIndex, cards.length - 1);
       const currentPulled = cards[idx];
       const def = catalogMap.get(currentPulled.cardNo);
-      const vCfg = VARIANT_MAP[currentPulled.variantId];
+      const vCfg = variantMap[currentPulled.variantId];
       const nextUnrevealedAfterCurrent = cards.findIndex(
         (c, i) => i > idx && !c.revealed
       );
@@ -235,7 +237,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div className="rip-header">
             <div className="rip-header-meta">
               <div className="rip-header-kicker">
-                <span className="rip-header-brand-prefix">TOPPS TEAM SET · </span>
+                <span className="rip-header-brand-prefix">{collection.logoAlt.toUpperCase()} · </span>
                 第 {boxNumber} 盒 · 第 {packNumber} 包
               </div>
               <h2 className="rip-header-title">
@@ -321,6 +323,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 <div key={`deal-${currentPulled.instanceId}`} className="spotlight-card-deal">
                   <TradingCard
                     key={currentPulled.instanceId}
+                    collection={collection}
                     card={def}
                     variantId={currentPulled.variantId}
                     serialNumber={currentPulled.serialNumber}
@@ -378,7 +381,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             <div className="spotlight-strip">
               {cards.map((slotCard, sIdx) => {
                 const sDef = catalogMap.get(slotCard.cardNo);
-                const sVar = VARIANT_MAP[slotCard.variantId];
+                const sVar = variantMap[slotCard.variantId];
                 const isCurrent = sIdx === idx;
                 return (
                   <button
@@ -408,7 +411,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       </>
                     ) : (
                       <div className="slot-unflipped-mini">
-                        <img src={assetUrl('/assets/fcb-crest.png')} alt="" />
+                        <img src={assetUrl(collection.crestAsset)} alt="" />
                         <span>#{sIdx + 1}</span>
                       </div>
                     )}
@@ -438,7 +441,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 letterSpacing: '0.08em',
               }}
             >
-              TOPPS TEAM SET · 第 {boxNumber} 盒 · 第 {packNumber} 包
+              {labels.boxHeroKicker} · 第 {boxNumber} 盒 · 第 {packNumber} 包
             </div>
             <h2
               className="rip-review-title"
@@ -484,6 +487,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                 }}
               >
                 <TradingCard
+                  collection={collection}
                   card={def}
                   variantId={pulled.variantId}
                   serialNumber={pulled.serialNumber}
@@ -533,8 +537,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               <div className="rip-next-pack-watermark" aria-hidden="true" />
               <div className="rip-next-pack-top">
                 <img
-                  src={assetUrl('/assets/topps-now-logo.svg')}
-                  alt="topps NOW"
+                  src={assetUrl(collection.logoAsset)}
+                  alt={collection.logoAlt}
                   className="rip-next-pack-logo"
                 />
                 <span className="rip-next-pack-badge">
@@ -544,8 +548,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
               <div className="rip-next-pack-center">
                 <img
-                  src={assetUrl('/assets/fcb-crest.png')}
-                  alt="FC Bayern"
+                  src={assetUrl(collection.crestAsset)}
+                  alt={collection.crestAlt}
                   className="rip-next-pack-crest"
                 />
                 <span className="rip-next-pack-kicker">PACK COMPLETE</span>
@@ -591,21 +595,21 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
     );
     const numberedHits = allBoxCards.filter((c) => c.serialNumber !== undefined);
     const autoOrRelicHits = allBoxCards.filter(
-      (c) => VARIANT_MAP[c.variantId].isAuto || VARIANT_MAP[c.variantId].isRelic
+      (c) => variantMap[c.variantId].isAuto || variantMap[c.variantId].isRelic
     );
     const parallelHits = allBoxCards.filter(
       (c) =>
         c.variantId !== 'base' &&
         c.serialNumber === undefined &&
-        !VARIANT_MAP[c.variantId].isAuto &&
-        !VARIANT_MAP[c.variantId].isRelic
+        !variantMap[c.variantId].isAuto &&
+        !variantMap[c.variantId].isRelic
     );
     const uniqueInBox = new Set(allBoxCards.map((c) => c.cardNo)).size;
     const majorHits = allBoxCards.filter(
       (c) =>
         c.serialNumber !== undefined ||
-        VARIANT_MAP[c.variantId].isAuto ||
-        VARIANT_MAP[c.variantId].isRelic
+        variantMap[c.variantId].isAuto ||
+        variantMap[c.variantId].isRelic
     );
 
     return (
@@ -623,13 +627,13 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           }}
         >
           <div>
-            <div className="box-hero-kicker">TOPPS HOBBY BOX COMPLETE</div>
+            <div className="box-hero-kicker">{labels.boxHeroKicker}</div>
             <h2 style={{ margin: '6px 0 4px', fontSize: '1.65rem', display: 'flex', alignItems: 'center', gap: '10px' }}>
-              <Trophy size={24} color="#D8B05B" />
+              <Trophy size={24} color="var(--champ-gold)" />
               第 {save.currentBox.boxNumber} 盒已全部拆完！
             </h2>
             <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-              10 包共 {allBoxCards.length} 张卡已收入卡册：{uniqueInBox} 个独立卡号 · {autoOrRelicHits.length} 张签字/物料特卡 · {numberedHits.length} 张带编卡 · {parallelHits.length} 张折射平行卡。
+              {packsPerBox} 包共 {allBoxCards.length} 张卡已收入卡册：{uniqueInBox} 个独立卡号 · {autoOrRelicHits.length} 张签字/物料特卡 · {numberedHits.length} 张带编卡 · {parallelHits.length} 张折射平行卡。
             </p>
           </div>
           <button type="button" className="btn-gold" onClick={onStartNextBox}>
@@ -640,12 +644,12 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '12px', marginBottom: '22px' }}>
           <div className="detail-section">
-            <h4>签字与球衣物料</h4>
+            <h4>{labels.stat3Label} 特卡</h4>
             <div style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: '#60A5FA' }}>
               {autoOrRelicHits.length} 张
             </div>
             <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-              Topps Certified Autograph & Match-Worn Relic
+              Topps Certified Autograph & Authentic Relic
             </div>
           </div>
 
@@ -670,7 +674,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div className="detail-section">
             <h4>全图鉴进度</h4>
             <div style={{ fontSize: '1.6rem', fontWeight: 800, fontFamily: 'var(--font-mono)', color: 'var(--status-success)' }}>
-              {Object.keys(save.binder).length} / 280
+              {Object.keys(save.binder).length} / {collection.catalog.length}
             </div>
             <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
               累计已拆 {save.totalPacksOpened} 包 · 共 {save.totalCardsPulled} 张卡
@@ -685,7 +689,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               {majorHits.map((h) => {
                 const def = catalogMap.get(h.cardNo);
                 if (!def) return null;
-                const variant = VARIANT_MAP[h.variantId];
+                const variant = variantMap[h.variantId];
                 return (
                   <button
                     key={h.instanceId}
@@ -707,7 +711,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                         {def.title}
                       </div>
                       <div style={{ fontSize: '0.72rem', color: 'var(--text-secondary)' }}>
-                        {def.code} · {SERIES_MAP[def.series].name}
+                        {def.code} · {seriesMap[def.series].name}
                       </div>
                     </div>
                   </button>
@@ -725,34 +729,24 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
   );
   const currentBoxHits = currentBoxAllCards
     .filter((c) => c.variantId !== 'base')
-    .sort((a, b) => VARIANT_MAP[b.variantId].rarityRank - VARIANT_MAP[a.variantId].rarityRank)
+    .sort((a, b) => variantMap[b.variantId].rarityRank - variantMap[a.variantId].rarityRank)
     .slice(0, 8);
 
   const boxStaticFoilCount = currentBoxAllCards.filter((c) => {
-    const v = VARIANT_MAP[c.variantId];
+    const v = variantMap[c.variantId];
     return v.isSpecial && !v.isNumbered && !v.isAuto && !v.isRelic;
   }).length;
   const boxNumberedCount = currentBoxAllCards.filter(
-    (c) => VARIANT_MAP[c.variantId].isNumbered
+    (c) => variantMap[c.variantId].isNumbered
   ).length;
   const boxAutoRelicCount = currentBoxAllCards.filter(
-    (c) => VARIANT_MAP[c.variantId].isAuto || VARIANT_MAP[c.variantId].isRelic
+    (c) => variantMap[c.variantId].isAuto || variantMap[c.variantId].isRelic
   ).length;
   const boxOneOfOneCount = currentBoxAllCards.filter(
     (c) => c.printRun === 1
   ).length;
 
-  const RAINBOW_LADDER = [
-    { label: 'BASE', color: '#94A3B8' },
-    { label: 'STATIC', color: '#CBD5E1' },
-    { label: 'RED', color: '#EF4444' },
-    { label: 'HALO', color: '#38BDF8' },
-    { label: '/50', color: '#D8B05B' },
-    { label: '/25', color: '#F97316' },
-    { label: '/10', color: '#F59E0B' },
-    { label: '/5', color: '#F43F5E' },
-    { label: '1/1', color: '#FDE047' },
-  ];
+  const boxConfigLines = labels.boxConfigLines(config.minSpecialCardsPerPack, collection.catalog.length);
 
   return (
     <>
@@ -780,11 +774,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             <div className="rip-foil-body">
               <div className="pack-foil-seam" aria-hidden="true" />
               <div className="rip-foil-center">
-                <img src={assetUrl('/assets/fcb-crest.png')} alt="" className="rip-foil-crest" />
-                <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" className="rip-foil-logo" />
-                <div className="rip-foil-sub">2025–26 FC BAYERN TEAM SET</div>
+                <img src={assetUrl(collection.crestAsset)} alt="" className="rip-foil-crest" />
+                <img src={assetUrl(collection.logoAsset)} alt={collection.logoAlt} className="rip-foil-logo" />
+                <div className="rip-foil-sub">{labels.ripFoilSub}</div>
               </div>
-              <div className="rip-foil-footer">5 CARDS PER PACK</div>
+              <div className="rip-foil-footer">{config.cardsPerPack} CARDS PER PACK</div>
               <div className="pack-crimp-bottom" />
             </div>
             <div className="pack-rip-skip-hint">正在拆开第 {rippingPackNo} 包 · 点击可立即揭晓</div>
@@ -798,14 +792,14 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
           <div className="box-hero-glint" aria-hidden="true" />
           <div className="box-hero-watermark" aria-hidden="true" />
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', position: 'relative', zIndex: 1 }}>
-            <img src={assetUrl('/assets/topps-now-logo.svg')} alt="topps NOW" style={{ height: '24px', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }} />
-            <img src={assetUrl('/assets/fcb-crest.png')} alt="FC Bayern" style={{ width: '36px', height: '36px', filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.55))' }} />
+            <img src={assetUrl(collection.logoAsset)} alt={collection.logoAlt} style={{ height: '24px', filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.5))' }} />
+            <img src={assetUrl(collection.crestAsset)} alt={collection.crestAlt} style={{ width: '36px', height: '36px', filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.55))' }} />
           </div>
-          <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>OFFICIAL TEAM SET · HOBBY</div>
-          <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>2025–26 FC BAYERN HOBBY BOX</div>
+          <div className="box-hero-seal" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroSeal}</div>
+          <div className="box-hero-kicker" style={{ position: 'relative', zIndex: 1 }}>{labels.boxHeroKicker}</div>
           <h2 className="box-hero-title" style={{ position: 'relative', zIndex: 1 }}>BOX #{String(save.currentBox.boxNumber).padStart(2, '0')} · 第 {save.currentBox.boxNumber} 盒</h2>
           <p className="box-hero-sub" style={{ position: 'relative', zIndex: 1 }}>
-            10 包 × 5 张 · Static Silver / Halo 冰钻折射 · 认证签字与 1/1 Foilfractor。
+            {labels.boxHeroDesc}
           </p>
 
           <div className="box-progress-bar" style={{ position: 'relative', zIndex: 1 }}>
@@ -834,29 +828,29 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         )}
 
         <div className="detail-section" style={{ marginBottom: '14px' }}>
-          <h4>INSIDE THIS BOX · 本盒出货追踪</h4>
+          <h4>{labels.boxTrackerTitle}</h4>
           <div className="box-hit-tracker-grid">
             <div className="box-hit-stat">
-              <span>STATIC / FOIL</span>
+              <span>{labels.stat1Label}</span>
               <strong style={{ color: '#38BDF8' }}>{boxStaticFoilCount}</strong>
             </div>
             <div className="box-hit-stat">
-              <span>NUMBERED</span>
-              <strong className="variant-accent" data-variant="num_50" style={{ ['--v-accent' as string]: '#D8B05B' }}>{boxNumberedCount}</strong>
+              <span>{labels.stat2Label}</span>
+              <strong className="variant-accent" data-variant="num_50" style={{ ['--v-accent' as string]: 'var(--champ-gold)' }}>{boxNumberedCount}</strong>
             </div>
             <div className="box-hit-stat">
-              <span>AUTO / RELIC</span>
+              <span>{labels.stat3Label}</span>
               <strong style={{ color: '#60A5FA' }}>{boxAutoRelicCount}</strong>
             </div>
             <div className="box-hit-stat">
-              <span>1/1 CHASE</span>
+              <span>{labels.stat4Label}</span>
               <strong className="variant-accent" data-variant="num_1" style={{ ['--v-accent' as string]: boxOneOfOneCount > 0 ? '#FDE047' : 'var(--status-success)' }}>
                 {boxOneOfOneCount > 0 ? boxOneOfOneCount : 'LIVE'}
               </strong>
             </div>
           </div>
           <div className="rainbow-guide-strip" aria-label="平行版本彩虹阶梯">
-            {RAINBOW_LADDER.map((tier) => (
+            {collection.rainbowLadder.map((tier) => (
               <span
                 key={tier.label}
                 className="rainbow-guide-pill"
@@ -872,9 +866,9 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         <div className="detail-section" style={{ marginBottom: '14px' }}>
           <h4>盒内配置</h4>
           <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '0.8rem', color: 'var(--text-secondary)', lineHeight: 1.65 }}>
-            <li>280 张独立基础卡号 · First Squad / Pitch Pursuits / Die Bayern</li>
-            <li>每包保底 ≥ {config.minSpecialCardsPerPack} 张特卡（Static / Halo 折射）</li>
-            <li>限量编号：<code style={{ color: 'var(--champ-gold)' }}>/50 /25 /10 /5 1/1</code></li>
+            {boxConfigLines.map((line, lineIdx) => (
+              <li key={lineIdx}>{line}</li>
+            ))}
           </ul>
         </div>
 
@@ -889,7 +883,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
               {currentBoxHits.map((hit) => {
                 const def = catalogMap.get(hit.cardNo);
                 if (!def) return null;
-                const v = VARIANT_MAP[hit.variantId];
+                const v = variantMap[hit.variantId];
                 return (
                   <button
                     key={hit.instanceId}
@@ -928,8 +922,8 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
         <div className="tray-header">
           <div>
             <h3 style={{ margin: 0, fontSize: '1.2rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <Box size={20} color="#DC052D" />
-              盒内卡包托盘（10 包）
+              <Box size={20} color="var(--fcb-red)" />
+              盒内卡包托盘（{packsPerBox} 包）
             </h3>
             <p style={{ margin: '4px 0 0', fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
               点击任意未拆铝箔包，逐张揭晓本包 5 张卡片。
@@ -946,7 +940,7 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
             const isOpened = openedSet.has(packNo);
             const record = boxHistory.find((h) => h.packNumber === packNo);
             const bestCard = record?.cards[record.cards.length - 1];
-            const bestVariant = bestCard ? VARIANT_MAP[bestCard.variantId] : null;
+            const bestVariant = bestCard ? variantMap[bestCard.variantId] : null;
 
             return (
               <button
@@ -962,18 +956,18 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                   <div className="pack-top-row">
                     <div className="pack-num-label">PACK {String(packNo).padStart(2, '0')}</div>
                     {!isOpened && (
-                      <img src={assetUrl('/assets/fcb-crest.png')} alt="" className="pack-mini-crest" />
+                      <img src={assetUrl(collection.crestAsset)} alt="" className="pack-mini-crest" />
                     )}
                   </div>
                   <div className="pack-center-brand">
                     {!isOpened ? (
                       <>
                         <img
-                          src={assetUrl('/assets/topps-now-logo.svg')}
-                          alt="TOPPS NOW"
+                          src={assetUrl(collection.logoAsset)}
+                          alt={collection.logoAlt}
                           className="pack-topps-logo"
                         />
-                        <div className="pack-series-tag">FC BAYERN 25–26</div>
+                        <div className="pack-series-tag">{labels.packSeriesTag}</div>
                       </>
                     ) : (
                       <div className="pack-opened-mark">
@@ -997,11 +991,11 @@ export const BoxStageView: React.FC<BoxStageViewProps> = ({
                       {bestCard.serialNumber && bestCard.printRun
                         ? formatSerial(bestCard.serialNumber, bestCard.printRun)
                         : bestVariant.id === 'base'
-                        ? SERIES_MAP[catalogMap.get(bestCard.cardNo)?.series ?? 'squad'].name
+                        ? seriesMap[catalogMap.get(bestCard.cardNo)?.series ?? 'squad'].name
                         : bestVariant.shortLabel}
                     </span>
                   ) : (
-                    <span className="pack-tap-cta">5 CARDS · 撕开铝箔包</span>
+                    <span className="pack-tap-cta">{config.cardsPerPack} CARDS · 撕开铝箔包</span>
                   )}
                 </div>
                 <div className="pack-crimp-bottom" />

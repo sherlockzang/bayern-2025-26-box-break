@@ -2493,6 +2493,25 @@ textarea {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
+.topps-rookie-badge {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: linear-gradient(135deg, #f8fafc 0%, #e10600 48%, #9e0400 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.is-compact .topps-rookie-badge {
+  font-size: 0.52rem;
+  padding: 0 4px;
+}
+
 .topps-front-bottom-stack {
   position: absolute;
   left: 0;
@@ -2788,6 +2807,42 @@ textarea {
 .relic-captain_band {
   background:
     linear-gradient(180deg, #dc052d 0 33%, #ffffff 33% 66%, #0066b2 66% 100%);
+}
+
+/* Formula 1 Fireproof Nomex Race-Suit & Carbon Weave Relics */
+.relic-suit_red {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.08) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.14) 0 2px, transparent 2px 5px),
+    linear-gradient(135deg, #e8002d 0%, #8f001b 100%);
+}
+
+.relic-suit_papaya {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.09) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.14) 0 2px, transparent 2px 5px),
+    linear-gradient(135deg, #ff8000 0%, #b45309 100%);
+}
+
+.relic-suit_teal {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.08) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.16) 0 2px, transparent 2px 5px),
+    linear-gradient(135deg, #00d2be 0%, #065f46 100%);
+}
+
+.relic-suit_blue {
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.08) 0 2px, transparent 2px 5px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.18) 0 2px, transparent 2px 5px),
+    linear-gradient(135deg, #1e41ff 0%, #0f172a 100%);
+}
+
+.relic-carbon_weave {
+  background:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(-45deg, rgba(0, 0, 0, 0.45) 0 2px, transparent 2px 4px),
+    linear-gradient(135deg, #334155 0%, #090b10 100%);
 }
 
 .is-compact .topps-auto-strip {
@@ -4074,6 +4129,446 @@ textarea {
   .spotlight-strip {
     gap: 8px;
   }
+}
+
+/* ============================================================================
+   MULTI-COLLECTION SWITCHER & FORMULA 1 2025 TOPPS CHROME THEME
+   ============================================================================ */
+.brand-switcher-btn {
+  text-align: left;
+  padding: 4px 10px 4px 4px;
+  border-radius: 14px;
+  transition: background-color 0.18s ease, transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand-switcher-btn:hover {
+  background: var(--glass-tint-hover);
+}
+
+.brand-switcher-btn:active {
+  transform: scale(0.97);
+}
+
+.brand-switch-chevron {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.18s ease;
+}
+
+.brand-switcher-btn:hover .brand-switch-chevron {
+  color: var(--text-primary);
+  transform: translateY(1px);
+}
+
+@media (max-width: 960px) {
+  .brand-switcher-btn {
+    padding: 2px 6px 2px 2px;
+    border-radius: 10px;
+  }
+}
+
+/* Liquid Glass Collection Switcher Modal */
+.switcher-backdrop {
+  padding: 16px;
+}
+
+.switcher-panel {
+  width: 100%;
+  max-width: 780px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--lg-sheet-bg);
+  -webkit-backdrop-filter: blur(26px) saturate(190%);
+  backdrop-filter: blur(26px) saturate(190%);
+  border: 1px solid var(--lg-ctrl-border);
+  border-radius: 22px;
+  box-shadow: var(--lg-ctrl-rim), 0 28px 80px rgba(0, 0, 0, 0.48);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.switcher-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.switcher-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--champ-gold);
+}
+
+.switcher-heading {
+  margin: 4px 0;
+  font-size: 1.35rem;
+}
+
+.switcher-sub {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.switcher-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 680px) {
+  .switcher-panel {
+    padding: 16px;
+    border-radius: 20px;
+  }
+
+  .switcher-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.switcher-box-card {
+  position: relative;
+  text-align: left;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--lg-tile-bg);
+  border: 1.5px solid var(--lg-ctrl-border);
+  box-shadow: var(--lg-ctrl-rim), var(--lg-ctrl-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: hidden;
+  transition:
+    transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+    border-color 0.16s ease,
+    background-color 0.16s ease,
+    box-shadow 0.2s ease;
+}
+
+.switcher-box-card:hover {
+  transform: translateY(-2px);
+  background: var(--lg-ctrl-hover);
+  border-color: var(--col-accent, var(--border-strong));
+}
+
+.switcher-box-card:active {
+  transform: scale(0.98);
+}
+
+.switcher-box-card.is-active {
+  border-color: var(--col-accent, var(--fcb-red));
+  background: var(--lg-ctrl-hover);
+  box-shadow:
+    var(--lg-ctrl-rim),
+    0 12px 28px rgba(0, 0, 0, 0.24),
+    0 0 0 1px var(--col-accent, var(--fcb-red));
+}
+
+.switcher-box-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.switcher-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.switcher-crest {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+.switcher-brand-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.switcher-sport-badge {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--col-accent, var(--champ-gold));
+}
+
+.switcher-topps-logo {
+  height: 15px;
+  width: auto;
+  display: block;
+}
+
+.switcher-active-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(74, 222, 128, 0.38);
+  white-space: nowrap;
+}
+
+:root[data-theme='light'] .switcher-active-pill {
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.1);
+  border-color: rgba(21, 128, 61, 0.32);
+}
+
+.switcher-box-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.switcher-box-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.switcher-box-desc {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.switcher-box-stats {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.switcher-progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+.switcher-progress-row strong {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.switcher-box-num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.switcher-progress-track {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border-subtle);
+  overflow: hidden;
+}
+
+.switcher-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.switcher-footer-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  padding-top: 6px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Formula 1 2025 Topps Chrome Visual Theme */
+:root[data-collection='f1-2025'] {
+  --fcb-red: #e10600;
+  --fcb-red-dark: #9e0400;
+  --fcb-red-glow: rgba(225, 6, 0, 0.44);
+  --champ-gold: #f5c542;
+}
+
+:root[data-collection='f1-2025'][data-theme='light'] {
+  --champ-gold: #a16207;
+}
+
+/* Carbon-checkered subtle motorsport texture on background */
+:root[data-collection='f1-2025'] body::before {
+  opacity: 0.025;
+  background-image:
+    linear-gradient(45deg, var(--diamond-color) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--diamond-color) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--diamond-color) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--diamond-color) 75%);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+}
+
+/* F1 Box Visual Hero & Foil Pack Surfaces */
+:root[data-collection='f1-2025'] .box-visual-hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(245, 197, 66, 0.24), transparent 52%),
+    radial-gradient(circle at 12% 88%, rgba(225, 6, 0, 0.34), transparent 56%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.03) 0 4px, transparent 4px 8px),
+    linear-gradient(150deg, #1b1e29 0%, #0f1119 52%, #07080d 100%);
+  border-color: rgba(225, 6, 0, 0.56);
+}
+
+:root[data-collection='f1-2025'] .box-hero-watermark,
+:root[data-collection='f1-2025'] .rip-next-pack-watermark {
+  background-image:
+    linear-gradient(45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(-45deg, #ffffff 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #ffffff 75%),
+    linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+:root[data-collection='f1-2025'] .foil-pack:not(.opened) {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.46) 0%,
+      rgba(255, 255, 255, 0.2) 14%,
+      rgba(225, 6, 0, 0.14) 30%,
+      rgba(255, 255, 255, 0.22) 50%,
+      rgba(0, 0, 0, 0.16) 68%,
+      rgba(255, 255, 255, 0.16) 84%,
+      rgba(0, 0, 0, 0.5) 100%
+    ),
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.04) 0 3px, transparent 3px 6px),
+    linear-gradient(178deg, #e10600 0%, #6b0200 44%, #10131c 100%);
+}
+
+:root[data-collection='f1-2025'] .rip-foil-body {
+  background:
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.035) 0 4px, transparent 4px 8px),
+    linear-gradient(175deg, #e10600 0%, #6b0200 46%, #11141e 100%);
+}
+
+:root[data-collection='f1-2025'] .rip-next-pack-card {
+  background:
+    radial-gradient(circle at 82% 16%, rgba(245, 197, 66, 0.28), transparent 52%),
+    radial-gradient(circle at 18% 88%, rgba(225, 6, 0, 0.42), transparent 58%),
+    linear-gradient(155deg, #1b1e29 0%, #0f1119 52%, #07080d 100%);
+  border-color: rgba(225, 6, 0, 0.58);
+}
+
+/* Aerodynamic Topps Chrome F1 Nameplate with Constructor Team Color */
+:root[data-collection='f1-2025'] .topps-now-bar:not(.is-gold-bar) .topps-bar-crest-wrap {
+  background: #0c0e15;
+  border-color: var(--card-team-color, #e10600);
+}
+
+:root[data-collection='f1-2025'] .topps-now-bar:not(.is-gold-bar) .topps-bar-upper {
+  background: linear-gradient(180deg, #1a1e2b 0%, #0d1018 100%);
+  border-top: 2px solid var(--card-team-color, #e10600);
+  border-right: 6px solid var(--card-team-color, #e10600);
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 100%, 0 100%);
+}
+
+:root[data-collection='f1-2025'] .is-compact .topps-now-bar:not(.is-gold-bar) .topps-bar-upper {
+  border-top-width: 1.5px;
+  border-right-width: 4px;
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 0 100%);
+}
+
+:root[data-collection='f1-2025'] .topps-now-bar:not(.is-gold-bar) .topps-headline {
+  color: #f8fafc;
+}
+
+:root[data-collection='f1-2025'] .topps-now-bar:not(.is-gold-bar) .topps-bar-lower {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--card-team-color, #e10600) 78%, #000000) 0%,
+    var(--card-team-color, #e10600) 65%,
+    color-mix(in srgb, var(--card-team-color, #e10600) 85%, #ffffff) 100%
+  );
+}
+
+/* F1 Card Back & Unrevealed Sleeve: Carbon-Titanium Racing Print */
+:root[data-collection='f1-2025'] .ed-back-band {
+  background: linear-gradient(135deg, #11131c 0%, #07080d 100%);
+  border-bottom-color: #e10600;
+}
+
+:root[data-collection='f1-2025'] .card-back {
+  background: linear-gradient(145deg, #0b0d14 0%, #151926 100%);
+  border-color: #e10600;
+}
+
+:root[data-collection='f1-2025'] .topps-back-inner {
+  background:
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.03) 0 4px, transparent 4px 8px),
+    linear-gradient(160deg, #11141f 0%, #080a10 100%);
+  border-color: rgba(225, 6, 0, 0.35);
+}
+
+:root[data-collection='f1-2025'] .topps-back-ring {
+  background: #0d1018;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+:root[data-collection='f1-2025'] .topps-back-club {
+  color: #f8fafc;
+}
+
+:root[data-collection='f1-2025'] .topps-back-set,
+:root[data-collection='f1-2025'] .topps-back-footer {
+  color: #94a3b8;
+}
+
+:root[data-collection='f1-2025'] .stack-shadow-card {
+  background: #141824;
+  border-color: #e10600;
+}
+
+:root[data-collection='f1-2025'] .slot-unflipped-mini {
+  background: #131622;
+  color: #f8fafc;
+}
+
+/* F1 Chrome Refractor Textures (RayWave & Checkered Flag) */
+:root[data-collection='f1-2025'] .foil-silver_prism {
+  background:
+    repeating-linear-gradient(
+      118deg,
+      rgba(255, 255, 255, 0) 0 12px,
+      rgba(255, 255, 255, 0.2) 12px 16px,
+      rgba(15, 23, 42, 0.14) 16px 20px
+    ),
+    linear-gradient(125deg, transparent 22%, rgba(255, 255, 255, 0.36) 50%, transparent 78%);
+  background-size: 180% 180%;
+}
+
+:root[data-collection='f1-2025'] .foil-red_refractor {
+  background:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%),
+    linear-gradient(120deg, transparent 20%, rgba(225, 6, 0, 0.34) 48%, transparent 76%);
+  background-size: 16px 16px, 16px 16px, 200% 200%;
 }
 
 @media (prefers-reduced-motion: reduce) {

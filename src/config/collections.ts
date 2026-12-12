@@ -1,0 +1,574 @@
+import f1CardsJson from '../data/f1-cards.json';
+import { CARD_CATALOG, CATALOG_MAP } from '../data/catalog';
+import {
+  DEFAULT_POOL_CONFIG,
+  NUMBERED_VARIANT_LIST,
+  SERIES_LIST,
+  SERIES_MAP,
+  VARIANT_LIST,
+  VARIANT_MAP,
+  type PoolConfig,
+  type SeriesConfig,
+  type VariantConfig,
+} from './poolConfig';
+import type {
+  CardDefinition,
+  CollectionId,
+  SeriesId,
+  VariantId,
+} from '../types/game';
+
+export interface RainbowTierSpec {
+  label: string;
+  color: string;
+}
+
+export interface CollectionQuickFilter {
+  id: string;
+  label: string;
+  searchQuery?: string;
+  rookiesOnly?: boolean;
+}
+
+export interface CollectionLabels {
+  pageTitle: string;
+  brandTitleFull: string;
+  brandTitleShort: string;
+  seasonTag: string;
+  brandSubClub: string;
+  brandSubSeason: string;
+  brandSubTeam: string;
+  cardBackClub: string;
+  cardBackSet: string;
+  cardBackFootCopyright: string;
+  cardBackFooterLeft: string;
+  cardBackFooterRight: string;
+  packSeriesTag: string;
+  ripFoilSub: string;
+  boxHeroSeal: string;
+  boxHeroKicker: string;
+  boxHeroDesc: string;
+  boxTrackerTitle: string;
+  stat1Label: string;
+  stat2Label: string;
+  stat3Label: string;
+  stat4Label: string;
+  boxConfigLines: (minSpecial: number, totalCards: number) => string[];
+  binderTitle: string;
+  searchPlaceholder: string;
+  poolTitle: string;
+  poolDesc: string;
+  specNumberLabel: string;
+  specPositionLabel: string;
+  specSeasonValue: string;
+  momentCompLabel: string;
+  momentOppLabel: string;
+  momentResLabel: string;
+  momentKicker: string;
+  legendKicker: string;
+  trophyKicker: string;
+  baseKicker: string;
+  certDescPrefix: string;
+  certAutoDesc: string;
+  certRelicDesc: string;
+  certBothDesc: string;
+  heroSummaryDesc: string;
+  switcherSubtitle: string;
+  switcherBadge: string;
+}
+
+export interface CollectionDefinition {
+  id: CollectionId;
+  storageKey: string;
+  crestAsset: string;
+  crestAlt: string;
+  logoAsset: string;
+  logoAlt: string;
+  accentColor: string;
+  catalog: CardDefinition[];
+  catalogMap: Map<number, CardDefinition>;
+  seriesList: SeriesConfig[];
+  seriesMap: Record<SeriesId, SeriesConfig>;
+  variantList: VariantConfig[];
+  variantMap: Record<VariantId, VariantConfig>;
+  numberedVariantList: VariantConfig[];
+  defaultPoolConfig: PoolConfig;
+  rainbowLadder: RainbowTierSpec[];
+  quickFilters: CollectionQuickFilter[];
+  labels: CollectionLabels;
+}
+
+// ===== 1. FC BAYERN MÜNCHEN 2025–26 TEAM SET =====
+export const FCB_COLLECTION: CollectionDefinition = {
+  id: 'fcb-2025-26',
+  storageKey: 'fcb_2526_box_break_v1',
+  crestAsset: '/assets/fcb-crest.png',
+  crestAlt: 'FC Bayern München',
+  logoAsset: '/assets/topps-now-logo.svg',
+  logoAlt: 'topps NOW',
+  accentColor: '#DC052D',
+  catalog: CARD_CATALOG,
+  catalogMap: CATALOG_MAP,
+  seriesList: SERIES_LIST,
+  seriesMap: SERIES_MAP,
+  variantList: VARIANT_LIST,
+  variantMap: VARIANT_MAP,
+  numberedVariantList: NUMBERED_VARIANT_LIST,
+  defaultPoolConfig: DEFAULT_POOL_CONFIG,
+  rainbowLadder: [
+    { label: 'BASE', color: '#94A3B8' },
+    { label: 'STATIC', color: '#CBD5E1' },
+    { label: 'RED', color: '#EF4444' },
+    { label: 'HALO', color: '#38BDF8' },
+    { label: '/50', color: '#D8B05B' },
+    { label: '/25', color: '#F97316' },
+    { label: '/10', color: '#F59E0B' },
+    { label: '/5', color: '#F43F5E' },
+    { label: '1/1', color: '#FDE047' },
+  ],
+  quickFilters: [
+    { id: 'kane', label: '凯恩专栏', searchQuery: 'Harry Kane' },
+  ],
+  labels: {
+    pageTitle: '拜仁慕尼黑 2025–26 队盒拆卡 · FC Bayern Team Box',
+    brandTitleFull: '拜仁慕尼黑队盒拆卡',
+    brandTitleShort: '拜仁队盒',
+    seasonTag: '2025–26',
+    brandSubClub: 'FC BAYERN ',
+    brandSubSeason: '2025–26',
+    brandSubTeam: ' TEAM SET',
+    cardBackClub: 'FC BAYERN MÜNCHEN',
+    cardBackSet: 'TEAM SET · MIA SAN MIA',
+    cardBackFootCopyright: '© FC BAYERN MÜNCHEN · 2025–26',
+    cardBackFooterLeft: 'OFFICIAL TRADING CARD',
+    cardBackFooterRight: 'TOPPS AUTHENTIC',
+    packSeriesTag: 'FC BAYERN 25–26',
+    ripFoilSub: '2025–26 FC BAYERN TEAM SET',
+    boxHeroSeal: 'OFFICIAL TEAM SET · HOBBY',
+    boxHeroKicker: '2025–26 FC BAYERN HOBBY BOX',
+    boxHeroDesc: '10 包 × 5 张 · Static Silver / Halo 冰钻折射 · 认证签字与 1/1 Foilfractor。',
+    boxTrackerTitle: 'INSIDE THIS BOX · 本盒出货追踪',
+    stat1Label: 'STATIC / FOIL',
+    stat2Label: 'NUMBERED',
+    stat3Label: 'AUTO / RELIC',
+    stat4Label: '1/1 CHASE',
+    boxConfigLines: (minSpecial, totalCards) => [
+      `${totalCards} 张独立基础卡号 · First Squad / Pitch Pursuits / Die Bayern`,
+      `每包保底 ≥ ${minSpecial} 张特卡（Static / Halo 折射）`,
+      '限量编号：/50 /25 /10 /5 1/1',
+    ],
+    binderTitle: '全卡册收藏进度（独立卡号）',
+    searchPlaceholder: '搜索球员、卡号(如 FCB-001)、比赛对手、年代或夺冠赛事…',
+    poolTitle: 'Topps 队盒卡池与抽取权重配置',
+    poolDesc: 'Topps Hobby 队盒配置：支持自由调节各系列权重、签字卡/物料卡/带编折射掉率与保底规则，下一包生效。',
+    specNumberLabel: 'NUMBER',
+    specPositionLabel: 'POSITION',
+    specSeasonValue: '2025–26',
+    momentCompLabel: '比赛档案',
+    momentOppLabel: 'OPPONENT',
+    momentResLabel: 'RESULT',
+    momentKicker: 'TOPPS NOW® MATCH ARCHIVE',
+    legendKicker: 'CLUB LEGEND PROFILE',
+    trophyKicker: 'CHAMPIONSHIP RECORD',
+    baseKicker: '2025–26 TEAM SET PROFILE',
+    certDescPrefix: 'Congratulations! This card features an authentic FC Bayern ',
+    certAutoDesc: 'player autograph',
+    certRelicDesc: 'match-worn jersey swatch',
+    certBothDesc: 'autograph and match-worn memorabilia piece',
+    heroSummaryDesc: '德甲第35冠 · 德国杯冠军 · 安联传承 280 卡完整收官大盒',
+    switcherSubtitle: '足球队盒 · 280 卡独立编号池',
+    switcherBadge: 'FOOTBALL · 2025–26',
+  },
+};
+
+// ===== 2. FORMULA 1 2025 75TH ANNIVERSARY TOPPS CHROME =====
+const F1_SERIES_LIST: SeriesConfig[] = [
+  {
+    id: 'squad',
+    name: '现役车手',
+    englishName: '2025 F1 Grid Drivers',
+    subsetTag: 'F1 GRID 2025',
+    description: '2025 赛季 F1 正式车手（维斯塔潘、汉密尔顿转会法拉利、安东内利等超级新秀 RC），含银浪、棋盘与车手签字',
+    accentColor: '#E10600',
+    isSpecialTheme: false,
+    weight: 1.15,
+  },
+  {
+    id: 'moments',
+    name: '大奖赛瞬间',
+    englishName: 'Grand Prix Winners',
+    subsetTag: 'GRAND PRIX',
+    description: '摩纳哥、银石、蒙扎、铃鹿、拉斯维加斯夜赛等分站高光与雨战经典瞬间',
+    accentColor: '#F59E0B',
+    isSpecialTheme: true,
+    weight: 0.92,
+  },
+  {
+    id: 'duos_team',
+    name: '十大车队赛车',
+    englishName: 'Constructors & Cars',
+    subsetTag: 'CONSTRUCTORS',
+    description: '法拉利、红牛、迈凯伦、梅赛德斯等 10 支围场车队战车涂装与空气动力学摄影特辑',
+    accentColor: '#38BDF8',
+    isSpecialTheme: true,
+    weight: 0.9,
+  },
+  {
+    id: 'legends',
+    name: 'F1 名宿堂',
+    englishName: 'F1 Legends',
+    subsetTag: 'HALL OF FAME',
+    description: '塞纳、舒马赫、劳达、普罗斯特、维特尔、莱科宁等传世世界冠军名宿',
+    accentColor: '#A78BFA',
+    isSpecialTheme: true,
+    weight: 0.84,
+  },
+  {
+    id: 'culture',
+    name: '围场与传奇赛道',
+    englishName: 'Paddock & Circuits',
+    subsetTag: 'THE PADDOCK',
+    description: '2 秒极速进站、五盏红灯熄灭发车、斯帕红水弯、摩纳哥发卡弯及车队领队策略席',
+    accentColor: '#34D399',
+    isSpecialTheme: true,
+    weight: 0.78,
+  },
+  {
+    id: 'trophies',
+    name: '冠军领奖台',
+    englishName: 'Podium & 75th Chase',
+    subsetTag: 'THE GRAIL',
+    description: 'F1 75 周年纪念、世界冠军捧杯与香槟礼赞，主打低编与 1/1 Superfractor',
+    accentColor: '#F5C542',
+    isSpecialTheme: true,
+    weight: 0.76,
+  },
+];
+
+const F1_SERIES_MAP: Record<SeriesId, SeriesConfig> = Object.fromEntries(
+  F1_SERIES_LIST.map((s) => [s.id, s])
+) as Record<SeriesId, SeriesConfig>;
+
+const F1_VARIANT_LIST: VariantConfig[] = [
+  {
+    id: 'base',
+    name: '铬亮基础 Chrome Base',
+    englishName: 'Topps Chrome Base',
+    shortLabel: 'CHROME',
+    isSpecial: false,
+    isNumbered: false,
+    isAuto: false,
+    isRelic: false,
+    rarityRank: 1,
+    standardWeight: 670,
+    specialSlotWeight: 140,
+    badgeColor: '#94A3B8',
+  },
+  {
+    id: 'silver_prism',
+    name: '黑白银浪 RayWave',
+    englishName: 'B&W RayWave Refractor',
+    shortLabel: 'RAYWAVE',
+    isSpecial: true,
+    isNumbered: false,
+    isAuto: false,
+    isRelic: false,
+    rarityRank: 2,
+    standardWeight: 138,
+    specialSlotWeight: 255,
+    badgeColor: '#E2E8F0',
+  },
+  {
+    id: 'red_refractor',
+    name: '黑白格纹旗 Checker',
+    englishName: 'Checker Flag Refractor',
+    shortLabel: 'CHECKER',
+    isSpecial: true,
+    isNumbered: false,
+    isAuto: false,
+    isRelic: false,
+    rarityRank: 3,
+    standardWeight: 82,
+    specialSlotWeight: 195,
+    badgeColor: '#EF4444',
+  },
+  {
+    id: 'allianz_diamond',
+    name: '75 周年钻纹 75th',
+    englishName: '75th Anniversary Refractor',
+    shortLabel: '75TH DIA',
+    isSpecial: true,
+    isNumbered: false,
+    isAuto: false,
+    isRelic: false,
+    rarityRank: 4,
+    standardWeight: 38,
+    specialSlotWeight: 105,
+    badgeColor: '#38BDF8',
+  },
+  {
+    id: 'relic',
+    name: '赛服切片 Suit Relic',
+    englishName: 'Race-Worn Suit Relic',
+    shortLabel: 'RELIC',
+    isSpecial: true,
+    isNumbered: false,
+    isAuto: false,
+    isRelic: true,
+    rarityRank: 5,
+    standardWeight: 20,
+    specialSlotWeight: 86,
+    badgeColor: '#FB923C',
+  },
+  {
+    id: 'num_50',
+    name: '金框折射 /50',
+    englishName: 'Gold Refractor /50',
+    shortLabel: 'GOLD /50',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: false,
+    isRelic: false,
+    printRun: 50,
+    rarityRank: 6,
+    standardWeight: 16,
+    specialSlotWeight: 72,
+    badgeColor: '#F5C542',
+  },
+  {
+    id: 'num_25',
+    name: '木瓜橙折射 /25',
+    englishName: 'Orange Refractor /25',
+    shortLabel: 'ORANGE /25',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: false,
+    isRelic: false,
+    printRun: 25,
+    rarityRank: 7,
+    standardWeight: 7.5,
+    specialSlotWeight: 46,
+    badgeColor: '#F97316',
+  },
+  {
+    id: 'auto',
+    name: 'Chrome 认证签字 Auto',
+    englishName: 'Chrome Autograph',
+    shortLabel: 'AUTO',
+    isSpecial: true,
+    isNumbered: false,
+    isAuto: true,
+    isRelic: false,
+    rarityRank: 8,
+    standardWeight: 9,
+    specialSlotWeight: 52,
+    badgeColor: '#60A5FA',
+  },
+  {
+    id: 'auto_25',
+    name: '橙折签字 /25',
+    englishName: 'Orange Auto /25',
+    shortLabel: 'AUTO /25',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: true,
+    isRelic: false,
+    printRun: 25,
+    rarityRank: 9,
+    standardWeight: 3.6,
+    specialSlotWeight: 25,
+    badgeColor: '#38BDF8',
+  },
+  {
+    id: 'num_10',
+    name: '黑金碳纤 /10',
+    englishName: 'Black Carbon Refractor /10',
+    shortLabel: 'CARBON /10',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: false,
+    isRelic: false,
+    printRun: 10,
+    rarityRank: 10,
+    standardWeight: 2.6,
+    specialSlotWeight: 18,
+    badgeColor: '#F59E0B',
+  },
+  {
+    id: 'auto_10',
+    name: '碳纤签字 /10',
+    englishName: 'Black Carbon Auto /10',
+    shortLabel: 'AUTO /10',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: true,
+    isRelic: false,
+    printRun: 10,
+    rarityRank: 11,
+    standardWeight: 1.7,
+    specialSlotWeight: 12,
+    badgeColor: '#C084FC',
+  },
+  {
+    id: 'num_5',
+    name: '跃马红低编 /5',
+    englishName: 'Red Refractor /5',
+    shortLabel: 'RED /5',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: false,
+    isRelic: false,
+    printRun: 5,
+    rarityRank: 12,
+    standardWeight: 1.1,
+    specialSlotWeight: 8,
+    badgeColor: '#F43F5E',
+  },
+  {
+    id: 'auto_relic_5',
+    name: '首秀徽章双特 /5',
+    englishName: 'Debut Patch Auto Relic /5',
+    shortLabel: 'PATCH AUTO /5',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: true,
+    isRelic: true,
+    printRun: 5,
+    rarityRank: 13,
+    standardWeight: 0.75,
+    specialSlotWeight: 6.5,
+    badgeColor: '#FB7185',
+  },
+  {
+    id: 'num_1',
+    name: '超折孤品 1/1',
+    englishName: 'Superfractor Gold Vinyl 1/1',
+    shortLabel: 'SUPER 1/1',
+    isSpecial: true,
+    isNumbered: true,
+    isAuto: true,
+    isRelic: false,
+    printRun: 1,
+    rarityRank: 14,
+    standardWeight: 0.35,
+    specialSlotWeight: 3.2,
+    badgeColor: '#FDE047',
+  },
+];
+
+const F1_VARIANT_MAP: Record<VariantId, VariantConfig> = Object.fromEntries(
+  F1_VARIANT_LIST.map((v) => [v.id, v])
+) as Record<VariantId, VariantConfig>;
+
+const F1_NUMBERED_VARIANT_LIST: VariantConfig[] = F1_VARIANT_LIST.filter(
+  (v) => v.isNumbered && v.printRun !== undefined
+);
+
+const F1_CARDS = f1CardsJson as CardDefinition[];
+
+const F1_POOL_CONFIG: PoolConfig = {
+  totalUniqueCards: F1_CARDS.length,
+  packsPerBox: 10,
+  cardsPerPack: 5,
+  minSpecialCardsPerPack: 1,
+  series: F1_SERIES_MAP,
+  variants: F1_VARIANT_MAP,
+};
+
+export const F1_COLLECTION: CollectionDefinition = {
+  id: 'f1-2025',
+  storageKey: 'f1_2025_box_break_v1',
+  crestAsset: '/assets/f1-emblem.svg',
+  crestAlt: 'Formula 1 75th',
+  logoAsset: '/assets/topps-chrome-f1-logo.svg',
+  logoAlt: 'topps CHROME',
+  accentColor: '#E10600',
+  catalog: F1_CARDS,
+  catalogMap: new Map(F1_CARDS.map((card) => [card.cardNo, card])),
+  seriesList: F1_SERIES_LIST,
+  seriesMap: F1_SERIES_MAP,
+  variantList: F1_VARIANT_LIST,
+  variantMap: F1_VARIANT_MAP,
+  numberedVariantList: F1_NUMBERED_VARIANT_LIST,
+  defaultPoolConfig: F1_POOL_CONFIG,
+  rainbowLadder: [
+    { label: 'CHROME', color: '#94A3B8' },
+    { label: 'RAYWAVE', color: '#CBD5E1' },
+    { label: 'CHECKER', color: '#EF4444' },
+    { label: '75TH', color: '#38BDF8' },
+    { label: '/50', color: '#F5C542' },
+    { label: '/25', color: '#F97316' },
+    { label: '/10', color: '#F59E0B' },
+    { label: '/5', color: '#F43F5E' },
+    { label: '1/1', color: '#FDE047' },
+  ],
+  quickFilters: [
+    { id: 'verstappen', label: 'Verstappen', searchQuery: 'Max Verstappen' },
+    { id: 'hamilton', label: 'Hamilton 红衣', searchQuery: 'Lewis Hamilton' },
+    { id: 'rookie', label: '新秀 RC', rookiesOnly: true },
+  ],
+  labels: {
+    pageTitle: 'F1 2025 75周年 Topps Chrome 拆卡盒 · Formula 1 Box',
+    brandTitleFull: 'F1 2025 Chrome 拆卡盒',
+    brandTitleShort: 'F1 2025',
+    seasonTag: '75TH CHROME',
+    brandSubClub: 'FORMULA 1 · ',
+    brandSubSeason: '2025',
+    brandSubTeam: ' 75TH ANNIVERSARY',
+    cardBackClub: 'FORMULA 1® RACING',
+    cardBackSet: 'TOPPS CHROME · 75TH ANNIVERSARY',
+    cardBackFootCopyright: '© FORMULA 1 · TOPPS CHROME 2025',
+    cardBackFooterLeft: 'FIA F1 WORLD CHAMPIONSHIP',
+    cardBackFooterRight: 'TOPPS CHROME',
+    packSeriesTag: 'F1 2025 · 75TH',
+    ripFoilSub: '2025 TOPPS CHROME FORMULA 1',
+    boxHeroSeal: '75TH ANNIVERSARY · HOBBY BOX',
+    boxHeroKicker: '2025 TOPPS CHROME FORMULA 1',
+    boxHeroDesc: '10 包 × 5 张 · 银浪 RayWave / 格纹旗 Checker / 新秀首秀徽章与 1/1 Superfractor。',
+    boxTrackerTitle: 'IN THE PADDOCK · 本盒出货追踪',
+    stat1Label: 'REFRACTORS',
+    stat2Label: 'NUMBERED',
+    stat3Label: 'AUTO / SUIT',
+    stat4Label: 'SUPER 1/1',
+    boxConfigLines: (minSpecial, totalCards) => [
+      `${totalCards} 张独立卡号 · 20 车手 / 10 车队战车 / 传世名宿与大奖赛`,
+      `每包保底 ≥ ${minSpecial} 张特卡（RayWave / 格纹旗 / 75 周年折射）`,
+      '追逐档：新秀 RC · /50 /25 /10 /5 · 1/1 Superfractor',
+    ],
+    binderTitle: 'F1 围场全图鉴收集进度',
+    searchPlaceholder: '搜索车手(如 Verstappen)、车号、F1-001、车队或大奖赛分站…',
+    poolTitle: 'F1 2025 Chrome 卡池与掉率配置',
+    poolDesc: 'Topps Chrome F1 专属卡池：自由调整 6 大主题系列与 RayWave/Checker/Superfractor 权重，与拜仁完全独立。',
+    specNumberLabel: 'CAR #',
+    specPositionLabel: 'CONSTRUCTOR',
+    specSeasonValue: '2025 F1',
+    momentCompLabel: '大奖赛分站档案',
+    momentOppLabel: 'CIRCUIT',
+    momentResLabel: 'RACE SPEC',
+    momentKicker: 'TOPPS CHROME® GRAND PRIX',
+    legendKicker: 'HALL OF FAME LEGEND',
+    trophyKicker: 'WORLD CHAMPIONSHIP GLORY',
+    baseKicker: '2025 F1 CHROME PROFILE',
+    certDescPrefix: 'This card certifies an authentic Formula 1 ',
+    certAutoDesc: 'driver autograph',
+    certRelicDesc: 'race-worn Nomex suit swatch',
+    certBothDesc: 'driver autograph & Debut Patch memorabilia',
+    heroSummaryDesc: '汉密尔顿加盟法拉利 · 6 大超新星 RC · 10 支车队赛车与 75 周年金钻折射',
+    switcherSubtitle: 'F1 赛车 · 60 卡 Chrome 纪念盒',
+    switcherBadge: 'FORMULA 1 · 2025',
+  },
+};
+
+export const COLLECTIONS: CollectionDefinition[] = [
+  FCB_COLLECTION,
+  F1_COLLECTION,
+];
+
+export const COLLECTION_MAP: Record<CollectionId, CollectionDefinition> = {
+  'fcb-2025-26': FCB_COLLECTION,
+  'f1-2025': F1_COLLECTION,
+};
+
+export function getCollection(id: CollectionId): CollectionDefinition {
+  return COLLECTION_MAP[id] ?? FCB_COLLECTION;
+}

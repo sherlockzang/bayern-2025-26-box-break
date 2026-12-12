@@ -341,10 +341,13 @@ export const DEFAULT_POOL_CONFIG: PoolConfig = {
   variants: VARIANT_MAP,
 };
 
-export function getEffectivePoolConfig(overrides?: PoolConfigOverrides): PoolConfig {
-  if (!overrides) return DEFAULT_POOL_CONFIG;
+export function getEffectivePoolConfig(
+  overrides?: PoolConfigOverrides,
+  baseConfig: PoolConfig = DEFAULT_POOL_CONFIG
+): PoolConfig {
+  if (!overrides) return baseConfig;
 
-  const series = { ...SERIES_MAP };
+  const series = { ...baseConfig.series };
   if (overrides.seriesWeights) {
     for (const key of Object.keys(overrides.seriesWeights) as SeriesId[]) {
       const w = overrides.seriesWeights[key];
@@ -354,7 +357,7 @@ export function getEffectivePoolConfig(overrides?: PoolConfigOverrides): PoolCon
     }
   }
 
-  const variants = { ...VARIANT_MAP };
+  const variants = { ...baseConfig.variants };
   if (overrides.variantWeightsStandard) {
     for (const key of Object.keys(overrides.variantWeightsStandard) as VariantId[]) {
       const w = overrides.variantWeightsStandard[key];
@@ -374,11 +377,14 @@ export function getEffectivePoolConfig(overrides?: PoolConfigOverrides): PoolCon
 
   const minSpecial =
     typeof overrides.minSpecialCardsPerPack === 'number'
-      ? Math.max(1, Math.min(5, Math.round(overrides.minSpecialCardsPerPack)))
-      : DEFAULT_POOL_CONFIG.minSpecialCardsPerPack;
+      ? Math.max(
+          1,
+          Math.min(baseConfig.cardsPerPack, Math.round(overrides.minSpecialCardsPerPack))
+        )
+      : baseConfig.minSpecialCardsPerPack;
 
   return {
-    ...DEFAULT_POOL_CONFIG,
+    ...baseConfig,
     minSpecialCardsPerPack: minSpecial,
     series,
     variants,
@@ -395,29 +401,34 @@ export function formatCardCode(cardNo: number): string {
   return `FCB-${String(cardNo).padStart(3, '0')}`;
 }
 
-export function getCardNumberedVariants(card: CardDefinition): VariantConfig[] {
+export function getCardNumberedVariants(
+  card: CardDefinition,
+  variantMap: Record<VariantId, VariantConfig> = VARIANT_MAP
+): VariantConfig[] {
   const out: VariantConfig[] = [];
   for (const tier of card.numberedTiers) {
-    const baseVar = VARIANT_MAP[NUMBERED_TIER_TO_VARIANT[tier]];
+    const baseVar = variantMap[NUMBERED_TIER_TO_VARIANT[tier]];
     if (baseVar) out.push(baseVar);
-    if (tier === 25 && card.supportsAuto) out.push(VARIANT_MAP.auto_25);
-    if (tier === 10 && card.supportsAuto) out.push(VARIANT_MAP.auto_10);
+    if (tier === 25 && card.supportsAuto) out.push(variantMap.auto_25);
+    if (tier === 10 && card.supportsAuto) out.push(variantMap.auto_10);
     if (tier === 5 && card.supportsAuto && card.supportsRelic) {
-      out.push(VARIANT_MAP.auto_relic_5);
+      out.push(variantMap.auto_relic_5);
     }
   }
   return out;
 }
 
 export function getTotalNumberedCapacityByVariant(
-  cards: CardDefinition[]
+  cards: CardDefinition[],
+  numberedVariantList: VariantConfig[] = NUMBERED_VARIANT_LIST,
+  variantMap: Record<VariantId, VariantConfig> = VARIANT_MAP
 ): Record<string, number> {
   const totals: Record<string, number> = {};
-  for (const v of NUMBERED_VARIANT_LIST) {
+  for (const v of numberedVariantList) {
     totals[v.id] = 0;
   }
   for (const c of cards) {
-    for (const v of getCardNumberedVariants(c)) {
+    for (const v of getCardNumberedVariants(c, variantMap)) {
       if (v.printRun) {
         totals[v.id] = (totals[v.id] ?? 0) + v.printRun;
       }
