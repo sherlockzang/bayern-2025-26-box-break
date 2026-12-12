@@ -360,13 +360,13 @@ describe('Multi-collection F1 2025 & strict save isolation', () => {
     });
   });
 
-  it('loads the 60-card F1 2025 Topps Chrome catalog with drivers, teams, and rookies', () => {
-    expect(F1_COLLECTION.catalog).toHaveLength(60);
+  it('loads the 160-card F1 2025 Topps Chrome catalog with drivers, teams, and rookies', () => {
+    expect(F1_COLLECTION.catalog).toHaveLength(160);
     expect(COLLECTIONS.map((c) => c.id)).toEqual(['fcb-2025-26', 'f1-2026-tin', 'f1-2025']);
     const nos = new Set(F1_COLLECTION.catalog.map((c) => c.cardNo));
-    expect(nos.size).toBe(60);
+    expect(nos.size).toBe(160);
     expect(F1_COLLECTION.catalog[0].code).toBe('F1-001');
-    expect(F1_COLLECTION.catalog[59].code).toBe('F1-060');
+    expect(F1_COLLECTION.catalog[159].code).toBe('F1-160');
 
     const rookies = F1_COLLECTION.catalog.filter((c) => c.isRookie);
     expect(rookies.length).toBeGreaterThanOrEqual(5);
@@ -456,7 +456,7 @@ describe('Multi-collection F1 2025 & strict save isolation', () => {
   });
 });
 
-describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
+describe('F1 2026 Topps NOW Collector Tin (200 cards) & 3-way isolation', () => {
   beforeEach(() => {
     const store = new Map<string, string>();
     const memoryStorage = {
@@ -478,18 +478,18 @@ describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
     });
   });
 
-  it('loads the 80-card F1 2026 Tin catalog covering all 11 constructors & 22 2026 drivers', () => {
+  it('loads the 200-card F1 2026 Tin catalog covering all 11 constructors & 22 2026 drivers', () => {
     const catalog = F1_2026_TIN_COLLECTION.catalog;
-    expect(catalog).toHaveLength(80);
-    expect(new Set(catalog.map((c) => c.cardNo)).size).toBe(80);
+    expect(catalog).toHaveLength(200);
+    expect(new Set(catalog.map((c) => c.cardNo)).size).toBe(200);
     expect(catalog[0].code).toBe('F26-001');
-    expect(catalog[79].code).toBe('F26-080');
+    expect(catalog[199].code).toBe('F26-200');
 
     const seriesSet = new Set(catalog.map((c) => c.series));
     expect(seriesSet.size).toBe(6);
 
     const squad = catalog.filter((c) => c.series === 'squad');
-    expect(squad).toHaveLength(22);
+    expect(squad).toHaveLength(66);
 
     const squadNames = new Set(squad.map((c) => c.subject));
     for (const driver of [
@@ -608,9 +608,9 @@ describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
     expect(parseImportedSaveStrict(JSON.stringify(tinSave), 'f1-2026-tin').save).not.toBeNull();
   });
 
-  it('validates orientation and photoFit metadata across all 140 F1 cards', () => {
+  it('validates orientation and photoFit metadata across all 360 F1 cards', () => {
     const f1All = [...F1_COLLECTION.catalog, ...F1_2026_TIN_COLLECTION.catalog];
-    expect(f1All).toHaveLength(140);
+    expect(f1All).toHaveLength(360);
     for (const c of f1All) {
       expect(['portrait', 'landscape']).toContain(c.orientation);
       if (c.photoFit !== undefined) {
@@ -619,5 +619,86 @@ describe('F1 2026 Topps NOW Collector Tin (80 cards) & 3-way isolation', () => {
     }
     const landscapeCars = f1All.filter((c) => c.series === 'duos_team');
     expect(landscapeCars.every((c) => c.orientation === 'landscape')).toBe(true);
+  });
+
+  it('inlines official logos cleanly, unifies container labels, deduplicates F1 assets, and preserves legacy saves', () => {
+    for (const col of COLLECTIONS) {
+      expect(col.crestAsset).toBeTruthy();
+      expect(col.logoAsset).toBeTruthy();
+      if (col.compactCrestAsset) {
+        expect(col.compactCrestAsset).toBeTruthy();
+      }
+      expect(col.labels.containerUnit).toBe('盒');
+    }
+
+    for (const col of [F1_2026_TIN_COLLECTION, F1_COLLECTION]) {
+      const seenPaths = new Set<string>();
+      const seenOrigins = new Set<string>();
+      for (const card of col.catalog) {
+        expect(seenPaths.has(card.photoPath)).toBe(false);
+        seenPaths.add(card.photoPath);
+
+        const origin = card.photoSource?.originPage;
+        expect(Boolean(origin)).toBe(true);
+        expect(seenOrigins.has(origin!)).toBe(false);
+        seenOrigins.add(origin!);
+      }
+    }
+
+    // Legacy 60-card (f1-2025) & 80-card (f1-2026-tin) saves must still resolve cleanly after expansion
+    const legacyF125 = createInitialSave(undefined, 'f1-2025');
+    legacyF125.binder['1'] = { cardNo: 1, baseCount: 2, parallelCounts: {}, numberedCopies: [], pullLogs: [] };
+    legacyF125.binder['9'] = { cardNo: 9, baseCount: 1, parallelCounts: {}, numberedCopies: [], pullLogs: [] };
+    legacyF125.binder['60'] = {
+      cardNo: 60,
+      baseCount: 0,
+      parallelCounts: {},
+      numberedCopies: [{
+        instanceId: 'legacy-f1-60',
+        serialNumber: 7,
+        printRun: 50,
+        variantId: 'num_50',
+        boxNumber: 1,
+        packNumber: 1,
+        pulledAt: '2026-01-01T00:00:00.000Z',
+      }],
+      pullLogs: [],
+    };
+    persistSaveState(legacyF125, 'f1-2025');
+
+    const loaded25 = loadSaveState('f1-2025');
+    expect(Object.keys(loaded25.binder)).toHaveLength(3);
+    expect(getBinderCardTotalCount(loaded25.binder['60'])).toBe(1);
+    for (const no of [1, 9, 60]) {
+      expect(F1_COLLECTION.catalogMap.get(no)).toBeDefined();
+    }
+
+    const legacyTin = createInitialSave(undefined, 'f1-2026-tin');
+    legacyTin.binder['1'] = { cardNo: 1, baseCount: 1, parallelCounts: {}, numberedCopies: [], pullLogs: [] };
+    legacyTin.binder['17'] = { cardNo: 17, baseCount: 1, parallelCounts: {}, numberedCopies: [], pullLogs: [] };
+    legacyTin.binder['22'] = { cardNo: 22, baseCount: 1, parallelCounts: {}, numberedCopies: [], pullLogs: [] };
+    legacyTin.binder['80'] = {
+      cardNo: 80,
+      baseCount: 0,
+      parallelCounts: {},
+      numberedCopies: [{
+        instanceId: 'legacy-f26-80',
+        serialNumber: 3,
+        printRun: 25,
+        variantId: 'num_25',
+        boxNumber: 1,
+        packNumber: 1,
+        pulledAt: '2026-01-01T00:00:00.000Z',
+      }],
+      pullLogs: [],
+    };
+    persistSaveState(legacyTin, 'f1-2026-tin');
+
+    const loaded26 = loadSaveState('f1-2026-tin');
+    expect(Object.keys(loaded26.binder)).toHaveLength(4);
+    expect(getBinderCardTotalCount(loaded26.binder['80'])).toBe(1);
+    for (const no of [1, 17, 22, 80]) {
+      expect(F1_2026_TIN_COLLECTION.catalogMap.get(no)).toBeDefined();
+    }
   });
 });

@@ -1,5 +1,9 @@
 import f1CardsJson from '../data/f1-cards.json';
 import f12026TinCardsJson from '../data/f1-2026-tin-cards.json';
+import fcbCrestAsset from '../assets/fcb-crest.png?inline';
+import f1OfficialAsset from '../assets/f1-official.svg?inline';
+import f175OfficialAsset from '../assets/f1-75-official.svg?inline';
+import toppsOfficialAsset from '../assets/topps-official.svg?inline';
 import { CARD_CATALOG, CATALOG_MAP } from '../data/catalog';
 import {
   DEFAULT_POOL_CONFIG,
@@ -108,10 +112,10 @@ export interface CollectionDefinition {
 export const FCB_COLLECTION: CollectionDefinition = {
   id: 'fcb-2025-26',
   storageKey: 'fcb_2526_box_break_v1',
-  crestAsset: '/assets/fcb-crest.png',
+  crestAsset: fcbCrestAsset,
   crestShape: 'circle',
   crestAlt: 'FC Bayern München',
-  logoAsset: '/assets/topps-official.svg',
+  logoAsset: toppsOfficialAsset,
   logoAlt: 'Topps',
   accentColor: '#DC052D',
   catalog: CARD_CATALOG,
@@ -137,11 +141,11 @@ export const FCB_COLLECTION: CollectionDefinition = {
     { id: 'kane', label: '凯恩专栏', searchQuery: 'Harry Kane' },
   ],
   labels: {
-    pageTitle: '拜仁慕尼黑 2025–26 队盒拆卡 · FC Bayern Team Box',
-    brandTitleFull: '拜仁慕尼黑队盒拆卡',
+    pageTitle: 'CardVault · 拜仁慕尼黑 2025–26 队盒',
+    brandTitleFull: '拜仁慕尼黑 2025–26 队盒',
     brandTitleShort: '拜仁队盒',
-    seasonTag: '2025–26',
-    brandSubClub: 'FC BAYERN ',
+    seasonTag: 'TEAM SET',
+    brandSubClub: 'FC BAYERN · ',
     brandSubSeason: '2025–26',
     brandSubTeam: ' TEAM SET',
     cardBackClub: 'FC BAYERN MÜNCHEN',
@@ -182,9 +186,10 @@ export const FCB_COLLECTION: CollectionDefinition = {
     certAutoDesc: 'player autograph',
     certRelicDesc: 'match-worn jersey swatch',
     certBothDesc: 'autograph and match-worn memorabilia piece',
-    heroSummaryDesc: '德甲第35冠 · 德国杯冠军 · 安联传承 280 卡完整收官大盒',
-    switcherSubtitle: '足球队盒 · 280 卡独立编号池',
-    switcherBadge: 'FOOTBALL · 2025–26',
+    heroSummaryDesc: '德甲第 35 冠 · 德国杯冠军 · 280 卡完整赛季队盒',
+    switcherSubtitle: '足球 · 280 卡 Topps 队盒',
+    switcherBadge: 'FOOTBALL · 2025–26 · TEAM SET',
+    containerUnit: '盒',
   },
 };
 
@@ -485,11 +490,11 @@ const F1_POOL_CONFIG: PoolConfig = {
 export const F1_COLLECTION: CollectionDefinition = {
   id: 'f1-2025',
   storageKey: 'f1_2025_box_break_v1',
-  crestAsset: '/assets/f1-75-official.svg',
-  compactCrestAsset: '/assets/f1-official.svg',
+  crestAsset: f175OfficialAsset,
+  compactCrestAsset: f1OfficialAsset,
   crestShape: 'wide',
   crestAlt: 'Formula 1 75th Anniversary',
-  logoAsset: '/assets/topps-official.svg',
+  logoAsset: toppsOfficialAsset,
   logoAlt: 'Topps',
   accentColor: '#E10600',
   catalog: F1_CARDS,
@@ -517,13 +522,13 @@ export const F1_COLLECTION: CollectionDefinition = {
     { id: 'rookie', label: '新秀 RC', rookiesOnly: true },
   ],
   labels: {
-    pageTitle: 'F1 2025 75周年 Topps Chrome 拆卡盒 · Formula 1 Box',
-    brandTitleFull: 'F1 2025 Chrome 拆卡盒',
-    brandTitleShort: 'F1 2025',
-    seasonTag: '75TH CHROME',
+    pageTitle: 'CardVault · F1 2025 75周年卡盒',
+    brandTitleFull: 'F1 2025 75周年卡盒',
+    brandTitleShort: 'F1 2025 卡盒',
+    seasonTag: 'CHROME 75TH',
     brandSubClub: 'FORMULA 1 · ',
     brandSubSeason: '2025',
-    brandSubTeam: ' 75TH ANNIVERSARY',
+    brandSubTeam: ' TOPPS CHROME 75TH',
     cardBackClub: 'FORMULA 1® RACING',
     cardBackSet: 'TOPPS CHROME · 75TH ANNIVERSARY',
     cardBackFootCopyright: '© FORMULA 1 · TOPPS CHROME 2025',
@@ -540,7 +545,7 @@ export const F1_COLLECTION: CollectionDefinition = {
     stat3Label: 'AUTO / SUIT',
     stat4Label: 'SUPER 1/1',
     boxConfigLines: (minSpecial, totalCards) => [
-      `${totalCards} 张独立卡号 · 20 车手 / 10 车队战车 / 传世名宿与大奖赛`,
+      `${totalCards} 张全赛季独立卡号 · 20 车手 / 10 车队战车 / 24 站大奖赛与名宿`,
       `每包保底 ≥ ${minSpecial} 张特卡（RayWave / 格纹旗 / 75 周年折射）`,
       '追逐档：新秀 RC · /50 /25 /10 /5 · 1/1 Superfractor',
     ],
@@ -562,13 +567,14 @@ export const F1_COLLECTION: CollectionDefinition = {
     certAutoDesc: 'driver autograph',
     certRelicDesc: 'race-worn Nomex suit swatch',
     certBothDesc: 'driver autograph & Debut Patch memorabilia',
-    heroSummaryDesc: '汉密尔顿加盟法拉利 · 6 大超新星 RC · 10 支车队赛车与 75 周年金钻折射',
-    switcherSubtitle: 'F1 赛车 · 60 卡 Chrome 纪念盒',
-    switcherBadge: 'FORMULA 1 · 2025',
+    heroSummaryDesc: '诺里斯首冠与汉密尔顿红衣首秀 · 10 支车队 20 位车手 · 160 卡 75 周年纪念盒',
+    switcherSubtitle: 'F1 · 160 卡 Topps Chrome 盒',
+    switcherBadge: 'FORMULA 1 · 2025 · CHROME 75TH',
+    containerUnit: '盒',
   },
 };
 
-// ===== 3. FORMULA 1 2026 TOPPS NOW COLLECTOR TIN (80 CARDS) =====
+// ===== 3. FORMULA 1 2026 TOPPS NOW COLLECTOR TIN (200 CARDS) =====
 const F1_2026_TIN_SERIES_LIST: SeriesConfig[] = [
   {
     id: 'squad',
@@ -865,11 +871,11 @@ const F1_2026_TIN_POOL_CONFIG: PoolConfig = {
 export const F1_2026_TIN_COLLECTION: CollectionDefinition = {
   id: 'f1-2026-tin',
   storageKey: 'f1_2026_now_tin_box_break_v1',
-  crestAsset: '/assets/f1-official.svg',
-  compactCrestAsset: '/assets/f1-official.svg',
+  crestAsset: f1OfficialAsset,
+  compactCrestAsset: f1OfficialAsset,
   crestShape: 'wide',
   crestAlt: 'Formula 1',
-  logoAsset: '/assets/topps-official.svg',
+  logoAsset: toppsOfficialAsset,
   logoAlt: 'Topps',
   accentColor: '#E10600',
   catalog: F1_2026_TIN_CARDS,
@@ -900,13 +906,13 @@ export const F1_2026_TIN_COLLECTION: CollectionDefinition = {
     { id: 'rookies', label: '新秀 RC', rookiesOnly: true },
   ],
   labels: {
-    pageTitle: 'F1 2026 Topps NOW 典藏铁盒拆卡 · Collector Tin',
-    brandTitleFull: 'F1 2026 Topps NOW 铁盒',
+    pageTitle: 'CardVault · F1 2026 典藏铁盒',
+    brandTitleFull: 'F1 2026 典藏铁盒',
     brandTitleShort: 'F1 2026 铁盒',
-    seasonTag: 'NOW TIN 2026',
-    brandSubClub: 'TOPPS NOW · ',
+    seasonTag: 'TOPPS NOW',
+    brandSubClub: 'FORMULA 1 · ',
     brandSubSeason: '2026',
-    brandSubTeam: ' COLLECTOR TIN EDITION',
+    brandSubTeam: ' TOPPS NOW TIN',
     cardBackClub: 'FORMULA 1® 2026 ERA',
     cardBackSet: 'TOPPS NOW · DIAMOND COLLECTOR TIN',
     cardBackFootCopyright: '© FORMULA 1 · TOPPS NOW 2026 TIN',
@@ -924,7 +930,7 @@ export const F1_2026_TIN_COLLECTION: CollectionDefinition = {
     stat3Label: 'AUTO / RELIC',
     stat4Label: '1/1 FOIL',
     boxConfigLines: (minSpecial, totalCards) => [
-      `${totalCards} 张 2026 全赛季精粹 · 11 支车队 22 位车手 / Topps NOW 分站名画`,
+      `${totalCards} 张 2026 全赛季精粹 · 11 支车队 22 位车手 / Topps NOW 分站实录`,
       `每包保底 ≥ ${minSpecial} 张铁盒特卡（Diamond 折 / LE 限量 / 100 Club）`,
       '追逐档：Antonelli 冠军金卡 · Lindblad RC · /50~/5 · 1/1 Foilfractor',
     ],
@@ -948,12 +954,12 @@ export const F1_2026_TIN_COLLECTION: CollectionDefinition = {
     certRelicDesc: 'race-worn suit & carbon chassis relic',
     certBothDesc: 'autograph & championship memorabilia piece',
     heroSummaryDesc:
-      '安东内利最年轻总冠军 · 22 位车手与 Audi / Cadillac 新队 · 复刻 2025 Topps 铁盒折光体系',
-    switcherSubtitle: 'F1 铁盒 · 80 卡 2026 典藏大合集',
-    switcherBadge: 'FORMULA 1 · 2026 TIN',
+      '安东内利最年轻总冠军 · 11 支车队 22 位车手 · 200 卡完整赛季铁盒',
+    switcherSubtitle: 'F1 · 200 卡 Topps NOW 铁盒',
+    switcherBadge: 'FORMULA 1 · 2026 · TOPPS NOW',
     containerCode: 'TIN',
-    containerUnit: '铁盒',
-    switcherPillTag: '2026 铁盒 · NEW',
+    containerUnit: '盒',
+    switcherPillTag: '2026 新赛季',
   },
 };
 
